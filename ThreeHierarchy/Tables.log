@@ -1,0 +1,3 @@
+'QuantCover.limit_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantCover.Lattice.mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantCover.Lattice.tests' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'OpenConvexCodes.three_undecidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.neither_enumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.uniform_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.uniform_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OpenConvexCodes.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]

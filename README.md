@@ -1,10 +1,27 @@
-# Undecidability of open convex neural codes
+# Open convex neural codes from dimension three on
 
-**Can an algorithm decide whether a finite neural code can be realized by open convex sets in some finite dimension? No.** This repository contains a Lean proof for the exact-word formulation with the empty word included.
+**Even in three dimensions, no algorithm decides whether a finite code can be realized by open convex sets.** For each fixed dimension $d \ge 3$ and with no dimension bound, neither the positive nor the negative instances are computably enumerable. Recognition is $\Sigma^0_2$-complete under **disjunctive truth-table reductions**.
 
-A point determines a word by listing *all* sets that contain it. A realization must produce exactly the input words, with no extra words. The dimension is allowed to depend on the code. This distinction matters because the planar problem is decidable.
+A point gives a word by listing all the sets that contain it. A realization must produce exactly the prescribed words. We include the empty word in every input. The known decidability result in the plane is due to [Bukh and Jeffs](https://arxiv.org/abs/2207.06290).
 
-## What Lean verifies
+## The classification in Lean
+
+[Read the proof](ThreeHierarchy/ProofGuide.md) · [Inspect the statements](ThreeHierarchy/Statements.lean) · [Check the seven modules](ThreeHierarchy/README.md) · [Download the proof package](ThreeHierarchy.zip)
+
+For every predicate of the form $\exists a\,\forall b\,R(e,a,b)$ with computable $R$, a primitive recursive function produces a finite list of codes from $e$. On a true input, at least one code on that list has a three-dimensional realization. On a false input, every code on the list fails in every finite dimension. A single computable test supplies the matching upper bound uniformly in the dimension. The list may have more than one member.
+
+| Result | Lean declaration in `OpenConvexCodes` |
+| --- | --- |
+| Undecidability in dimension three | `three_undecidable` |
+| Neither side is computably enumerable for fixed $d \ge 3$ | `neither_enumerable` |
+| Uniform upper bound and finite-list reduction | `uniform_upper`, `uniform_lower` |
+| Completeness for fixed dimensions and unrestricted dimension | `classification`, `three`, `unrestricted` |
+
+All seven modules compiled under Lean 4.33.1 and passed separate kernel replay relative to their imports. The [verification record](ThreeHierarchy/Verification.md) includes the [axiom report](ThreeHierarchy/Statements.log) and [checksums](ThreeHierarchy/SHA256SUMS). Use the build instructions **inside** [ThreeHierarchy](ThreeHierarchy/README.md). The development includes an adaptation of [Math_XMUM's simplex fixed-point theorem](https://github.com/math-xmum/Brouwer/tree/0733484a2d5abc562d22dadd403e8a9006730448) under its [MIT license](ThreeHierarchy/third-party/Brouwer-LICENSE).
+
+## Earlier proof of unrestricted undecidability
+
+Left to Solve merged [PR #390359](https://github.com/lefttosolve2/open-math-agents/pull/390359) for the unrestricted decision problem. Its checker verdict applies to the [single submitted file](Submission.md). The seven-module extension above was checked separately in a local Lean installation.
 
 - **Non-enumerability.** No program can enumerate exactly the positive instances. The theorem is `OMA.S_neural_code_convexity_decidable.not_re`.
 - **Undecidability.** Consequently no algorithm can always decide the problem. The theorem `OMA.S_neural_code_convexity_decidable.main` negates the proposed decidability statement in the [Left to Solve problem](https://lefttosolve.com/p/neural-code-convexity-decidable).
@@ -32,13 +49,13 @@ The modular and standalone files define the same declarations. Compile them sepa
 
 ## Scope of the manuscript
 
-The [23-page manuscript](OpenConvexCodes.pdf) is an English research draft for independent review. It uses a different calibration and computation from the Lean proof. The formal construction uses six coordinates in the positive direction and handles arbitrary finite ambient dimension in the reverse direction. The manuscript's fixed-dimension results, the non-enumerability of negative instances, and the classifications by computational complexity and effectiveness **are outside the scope of the checked Lean theorems**.
+The [23-page manuscript](OpenConvexCodes.pdf) uses a different calibration and computation. The newer Lean development establishes the fixed-dimension undecidability and non-enumerability claims and the disjunctive classification. The manuscript's stronger single-instance many-one reductions, claims on definability and results on effective presentations remain outside the verified scope.
 
 See the [manuscript notes](Manuscript.md) for the proposed stronger results, reproduction instructions for the finite tests, and a page-by-page guide. [Markdown](Undecidability.md) and [Typst](OpenConvexCodes.typ) sources are provided.
 
 ## Context and credit
 
-Published by [holy-liu](https://github.com/holy-liu) with substantial AI assistance from OpenAI Codex. This work is offered for independent scrutiny. No priority, platform acceptance or peer review is claimed.
+Published by [holy-liu](https://github.com/holy-liu) with substantial AI assistance from OpenAI Codex. This work is offered for independent scrutiny. Historical priority and peer review remain separate questions.
 
 - [Chen, Frick and Shiu, Question 4.5](https://arxiv.org/abs/1803.11516) and [Kunin, Lienkaemper and Rosen](https://arxiv.org/abs/2002.03542) give the motivating problem and background.
 - [Bukh and Jeffs](https://arxiv.org/abs/2207.06290) establish decidability in the plane.

@@ -23,3 +23,7 @@ The proof rules out a single decision procedure that works for every such list. 
 - The SHA-256 of the standalone [SingleProof.lean](SingleProof.lean) is `828b3400a55f68ff861230336d5b13da070eeb8b6fb9b01afdb590789d711997`.
 
 The [pull request](https://github.com/lefttosolve2/open-math-agents/pull/390359) records the platform's own checks and review status. The submission covers the unrestricted decision problem only.
+
+## Extension
+
+The original proof was [merged on 28 December 2026](https://github.com/lefttosolve2/open-math-agents/commit/14587512dfcd7866857cba03cf5c91563cb37b29). The [seven-module follow-up](ThreeHierarchy/README.md) proves three-dimensional undecidability and the disjunctive truth-table classification. Its [local verification record](ThreeHierarchy/Verification.md) is separate from the platform check of the original submission.
