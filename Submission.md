@@ -31,3 +31,7 @@ The original proof was [merged on 28 December 2026](https://github.com/lefttosol
 ## Universal boundary traces
 
 The [eight further modules](UniversalTrace/README.md) include a [single-label theorem](UniversalTrace/GeometricTracks.lean) and [results on effective recognition](UniversalTrace/HierarchyResults.md). Their local compilation and kernel replay records are included. The checker verdict on the original pull request does not extend to these new theorems.
+
+## One exact code per input
+
+The [nine new modules](OneCode/README.md) and [English proof draft](OneCode/OneCode.md) study stronger reductions. The [joint check](OneCode/ReviewOne.log) prints the hypotheses that remain in Lean. The [original platform verdict](https://github.com/lefttosolve2/open-math-agents/pull/390359) covers the earlier unrestricted decision problem only.

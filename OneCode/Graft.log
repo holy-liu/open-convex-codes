@@ -1,0 +1,3 @@
+'Graft.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graft.computable_mock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Graft.initial' depends on axioms: [propext, Classical.choice, Quot.sound]

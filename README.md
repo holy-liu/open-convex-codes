@@ -4,13 +4,21 @@
 
 A point gives a word by listing all the sets that contain it. A realization must produce exactly the prescribed words. We include the empty word in every input. The known decidability result in the plane is due to [Bukh and Jeffs](https://arxiv.org/abs/2207.06290).
 
+## One exact code per input
+
+[English proof draft](OneCode/OneCode.md) · [Nine Lean modules](OneCode/README.md) · [Theorem statements and axioms](OneCode/ReviewOne.log) · [Download the package](OneCode.zip)
+
+The draft proposes computable many-one completeness at $\Sigma^0_2$ for ordinary recognition and at $\Sigma^0_3$ for recognition by computably enumerable open sets, in every fixed dimension at least three and in unrestricted dimension.
+
+The Lean development selects a single joint word set, reduces membership to bounded tests and real quantifiers, and proves that seven pairs of sign labels determine a common scale under calibration. **Both full many-one classifications still have formal gaps.** The [remaining arguments](OneCode/OneCode.md#9-audit-boundary) concern rational choices, the decision procedure for real formulas and computability of the geometric constructions. For the exact hypotheses see [ExactRequest.single](OneCode/ExactRequest.lean) and [DenseOrbit.conditional](OneCode/DenseOrbit.lean).
+
 ## One label with a universal boundary trace
 
 [English proof](UniversalTrace/UniversalTrace.md) · [Lean theorem](UniversalTrace/GeometricTracks.lean) · [Hierarchy results](UniversalTrace/HierarchyResults.md) · [Reproduction](UniversalTrace/README.md) · [Download](UniversalTrace.zip)
 
 There is a finite exact code realizable in dimension three with a distinguished label. In **every** finite-dimensional realization, a quadratic projective curve approaches the boundary of that label. One sequence of samples along the curve separates every disjoint pair of computably enumerable sets by restricting to an arithmetic progression of sample indices. The label and the geometric sampling ratio are fixed in advance. The curve can depend on the realization.
 
-This statement concerns a single code. The many-one reduction proved in the new package targets finite templates, where some words are compulsory and others are optional. Producing one exact code computably for each input remains a separate problem. For realizations by computably enumerable open sets the package proves the $\Sigma^0_3$ upper bound. The matching completeness theorem concerns effective runs on a fixed board.
+This statement concerns a single code. The many-one reduction in the boundary-trace package targets finite templates, where some words are compulsory and others are optional. Producing one exact code computably for each input remains a separate problem. For realizations by computably enumerable open sets the package proves the $\Sigma^0_3$ upper bound. The matching completeness theorem concerns effective runs on a fixed board.
 
 ## The classification in Lean
 

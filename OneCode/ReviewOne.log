@@ -1,0 +1,36 @@
+ExactRequest.single {P : ℕ → Prop} (u : MultipleRows.Plan P) (s : GridCode.Board.Size u.k) (S : GridCode.Pen.TestSet)
+  [Fintype u.A] (hr : GridCode.Board.Ready s S) (ha : GridCode.Pen.Anchors S s.m s.n) :
+  ∃ D R p N A,
+    have C := ExactRequest.code u s S D R p N A;
+    have F := fun x => ExactRequest.emit (u.fixedSpec s S) (MultipleRows.request p x) (C x);
+    (∀ (x : ℕ), (P x ↔ GridCode.Board.target (F x)) ∧ ∀ d ≥ 3, P x ↔ GridCode.Board.fixed d (F x)) ∧
+      ((ComputablePred fun z =>
+          ExactRequest.parse (FullImage.B (ExactRequest.J' u) (ExactRequest.T' u) S) GridCode.Board.Slot
+              (MultipleRows.request p z.1) z.2 ∈
+            C z.1) →
+        Computable F)
+LastTest.decision {J T : Type} {k : J → ℕ} {r : GridCode.Board.Rules J T} (s : GridCode.Board.Size k)
+  (S : GridCode.Pen.TestSet) (i : J) (f : GridCode.Board.Slice.Tri → GridCode.Pen.Large) [Finite J] [Finite T] (e n : ℕ)
+  (a : GridCode.Board.Run k r) (c : ℕ → T) (eq : ∀ m ≤ LocalReadout.budget n, a.val m = c m)
+  (A : Set (FullImage.Outer J T S)) (w : FullImage.Joint J T S e) :
+  w ∈ FullImage.candidate s S i f A e n a ↔
+    (∀ (M : ℝ), ∃ t, M ≤ t ∧ ∃ x ∈ FullImage.box f n, LastTest.finiteWord s S i f e n c t x = w) ∨
+      w ∈ FullImage.lift S e '' A
+Seven.seven {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E] {S : GridCode.Pen.TestSet}
+  {d : GridCode.Pen.Instrument E} (pr : GridCode.Pen.Device.Profiles d S) (c : Seven.Layout S) {m n : ℕ}
+  (l : GridCode.Pen.Lifts d S m n) {p : E} (hp : p ∈ d.U (GridCode.Pen.test GridCode.Pen.W) true) :
+  ∃! q, Seven.constraints d p q
+DenseOrbit.conditional {S : GridCode.Pen.TestSet} (u : EffectiveBoard.Kit) {s : GridCode.Board.Size u.k} [Fintype u.T]
+  (R : GridCode.Board.Ready s S)
+  (focus : ∀ (i : GridCode.Pen.Shift), GridCode.Pen.Focused S i.tt i.ww (i.rr s.m) (i.qq s.n))
+  {D : GridCode.Board.Slice.Dirs} {r : ℝ} (chart : TransferCE.Chart u.law s S 0 u.bad D r)
+  (lists : TransferCE.listable u s S D r) (ce : TransferCE.enumerable u s S D r)
+  (points :
+    ∀ (d e : ℕ) (v : GridCode.Board.Drawing (TransferCE.spec u s S) e (TransferCE.RSpace d)),
+      TransferCE.baseCE v → ∃ Q, DenseOrbit.Atlas u v Q) :
+  (∀ d ≥ 3, TransferCE.Many (CEBalls.effective d)) ∧ TransferCE.Many fun z => ∃ d, CEBalls.effective d z
+'ExactRequest.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LastTest.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DenseOrbit.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeometricTracks.universal_progressions' depends on axioms: [propext, Classical.choice, Quot.sound]

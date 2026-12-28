@@ -1,0 +1,3 @@
+'RigidRead.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RigidRead.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RigidRead.finite_pin' depends on axioms: [propext, Classical.choice, Quot.sound]

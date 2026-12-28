@@ -1,0 +1,3 @@
+'CrossReadout.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossReadout.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrossReadout.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
