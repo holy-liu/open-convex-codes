@@ -1,0 +1,4 @@
+'OrbitRead.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRead.universal_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRead.not_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRead.forcedGate' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -27,3 +27,7 @@ The [pull request](https://github.com/lefttosolve2/open-math-agents/pull/390359)
 ## Extension
 
 The original proof was [merged on 28 December 2026](https://github.com/lefttosolve2/open-math-agents/commit/14587512dfcd7866857cba03cf5c91563cb37b29). The [seven-module follow-up](ThreeHierarchy/README.md) proves three-dimensional undecidability and the disjunctive truth-table classification. Its [local verification record](ThreeHierarchy/Verification.md) is separate from the platform check of the original submission.
+
+## Universal boundary traces
+
+The [eight further modules](UniversalTrace/README.md) include a [single-label theorem](UniversalTrace/GeometricTracks.lean) and [results on effective recognition](UniversalTrace/HierarchyResults.md). Their local compilation and kernel replay records are included. The checker verdict on the original pull request does not extend to these new theorems.

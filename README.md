@@ -4,6 +4,14 @@
 
 A point gives a word by listing all the sets that contain it. A realization must produce exactly the prescribed words. We include the empty word in every input. The known decidability result in the plane is due to [Bukh and Jeffs](https://arxiv.org/abs/2207.06290).
 
+## One label with a universal boundary trace
+
+[English proof](UniversalTrace/UniversalTrace.md) · [Lean theorem](UniversalTrace/GeometricTracks.lean) · [Hierarchy results](UniversalTrace/HierarchyResults.md) · [Reproduction](UniversalTrace/README.md) · [Download](UniversalTrace.zip)
+
+There is a finite exact code realizable in dimension three with a distinguished label. In **every** finite-dimensional realization, a quadratic projective curve approaches the boundary of that label. One sequence of samples along the curve separates every disjoint pair of computably enumerable sets by restricting to an arithmetic progression of sample indices. The label and the geometric sampling ratio are fixed in advance. The curve can depend on the realization.
+
+This statement concerns a single code. The many-one reduction proved in the new package targets finite templates, where some words are compulsory and others are optional. Producing one exact code computably for each input remains a separate problem. For realizations by computably enumerable open sets the package proves the $\Sigma^0_3$ upper bound. The matching completeness theorem concerns effective runs on a fixed board.
+
 ## The classification in Lean
 
 [Read the proof](ThreeHierarchy/ProofGuide.md) · [Inspect the statements](ThreeHierarchy/Statements.lean) · [Check the seven modules](ThreeHierarchy/README.md) · [Download the proof package](ThreeHierarchy.zip)
@@ -49,7 +57,7 @@ The modular and standalone files define the same declarations. Compile them sepa
 
 ## Scope of the manuscript
 
-The [23-page manuscript](OpenConvexCodes.pdf) uses a different calibration and computation. The newer Lean development establishes the fixed-dimension undecidability and non-enumerability claims and the disjunctive classification. The manuscript's stronger single-instance many-one reductions, claims on definability and results on effective presentations remain outside the verified scope.
+The [23-page manuscript](OpenConvexCodes.pdf) uses a different calibration and computation. The newer Lean development establishes the fixed-dimension undecidability and non-enumerability claims and the disjunctive classification. The manuscript's stronger single-instance many-one reductions, claims on definability and full classification of effective presentations remain outside the verified scope.
 
 See the [manuscript notes](Manuscript.md) for the proposed stronger results, reproduction instructions for the finite tests, and a page-by-page guide. [Markdown](Undecidability.md) and [Typst](OpenConvexCodes.typ) sources are provided.
 

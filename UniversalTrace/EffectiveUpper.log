@@ -1,0 +1,4 @@
+'CEBalls.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CEBalls.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CEBalls.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CEBalls.forget' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'GridCode.Tape.Effective.TrackedGraph.of_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.Effective.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.Effective.valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.Effective.alarms' depends on axioms: [propext, Classical.choice, Quot.sound]
