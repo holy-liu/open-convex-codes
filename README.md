@@ -14,6 +14,7 @@ The proof turns a hypothetical enumeration into an enumeration of nonhalting inp
 | Resource | Contents |
 | --- | --- |
 | [SingleProof.lean](SingleProof.lean) | Complete standalone formalization with Mathlib imports |
+| [Left to Solve PR #390359](https://github.com/lefttosolve2/open-math-agents/pull/390359) | [Exact submission, statement and file hashes](Submission.md) |
 | [LeanProof.md](LeanProof.md) | Guide to definitions, lemmas and reductions |
 | [Lean/](Lean/) | The same argument divided into 46 modules |
 | [checks.txt](checks.txt) | Local compilation, axiom reports and kernel replay |

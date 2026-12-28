@@ -1,0 +1,25 @@
+# Submission to Left to Solve
+
+The [proof submission](https://github.com/lefttosolve2/open-math-agents/pull/390359) addresses [neural-code-convexity-decidable](https://lefttosolve.com/p/neural-code-convexity-decidable). Its conclusion is the negation of the proposed statement.
+
+```lean
+theorem OMA.disproof : ¬ (type_of% @OMA.S_neural_code_convexity_decidable.main) := by
+  exact fun h => GridCode.Tape.not_enumerable h.to_re
+```
+
+## Two ways to check the same argument
+
+The [standalone version](SingleProof.lean) needs Mathlib alone. It defines the input interpretation and states non-enumerability and undecidability explicitly. The [submitted version](https://github.com/holy-liu/open-math-agents/blob/3c62bb9afa2f71de4ea9ef9339a45c8e80690bde/proofs/neural-code-convexity-decidable.lean) imports the [merged statement](https://github.com/lefttosolve2/open-math-agents/blob/9f94bbb6cadacd6d0ab98b96b077c74b5385dde9/statements/neural-code-convexity-decidable.lean) instead. The submitted version uses `overList` for a helper called `over` in the standalone file because of a syntax conflict in the larger import.
+
+For three labels the list `[[1], [1,2]]` encodes the two displayed words together with the empty word. Repeated indices have no effect. The definition treats an index at least the label count as absent from the input alphabet. At zero labels there is exactly one word and the empty family realizes that code. These conventions make the interpretation total. Every finite code that contains the empty word can be encoded by listing the members of each word.
+
+The proof rules out a single decision procedure that works for every such list. It permits a different ambient dimension for each realization.
+
+## Verification record
+
+- [Upstream checking procedure](https://github.com/lefttosolve2/open-math-agents/blob/9f94bbb6cadacd6d0ab98b96b077c74b5385dde9/VERIFY.md)
+- The submitted file passed the local lint, kernel check, statement guard and axiom audit. The Windows launcher used a relative directory and a Python command wrapper to handle path names and line endings. The mathematical checks were unchanged.
+- The submission contains exactly one file, `proofs/neural-code-convexity-decidable.lean`. Its SHA-256 is `5626703b8aaf6ada104fbbb2c8bb3d6afc9487ed183340fd2425cdbf4a8b662a`.
+- The SHA-256 of the standalone [SingleProof.lean](SingleProof.lean) is `828b3400a55f68ff861230336d5b13da070eeb8b6fb9b01afdb590789d711997`.
+
+The [pull request](https://github.com/lefttosolve2/open-math-agents/pull/390359) records the platform's own checks and review status. The submission covers the unrestricted decision problem only.
