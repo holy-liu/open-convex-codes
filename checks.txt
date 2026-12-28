@@ -1,0 +1,123 @@
+Lean 4.33.1
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Run in this order in Lean with the current directory and matching Mathlib on LEAN_PATH.
+
+lean -j 3 -DwarningAsError=true -o GridCone.olean GridCone.lean
+'GridCode.cone_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Pass.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o GridTrace.olean GridTrace.lean
+'GridCode.Seed.walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Seed.dilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Seed.tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o GridPull.olean GridPull.lean
+'GridCode.Avoid.grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o GridTile.olean GridTile.lean
+'GridCode.Extract.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o GridModel.olean GridModel.lean
+'GridCode.Model.one_color' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Model.relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o GridOpen.olean GridOpen.lean
+'GridCode.Model.openColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Model.convexColor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Model.openE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Model.convexE' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenBase.olean PenBase.lean
+lean -j 3 -DwarningAsError=true -o PenLines.olean PenLines.lean
+lean -j 3 -DwarningAsError=true -o PenExtrema.olean PenExtrema.lean
+'GridCode.Pen.Lines.pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenFlat.olean PenFlat.lean
+lean -j 3 -DwarningAsError=true -o PenSigns.olean PenSigns.lean
+lean -j 3 -DwarningAsError=true -o PenTriangle.olean PenTriangle.lean
+'GridCode.Pen.Signs.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenRank.olean PenRank.lean
+'GridCode.Pen.Signs.rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Pen.Signs.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenSource.olean PenSource.lean
+lean -j 3 -DwarningAsError=true -o PenProfiles.olean PenProfiles.lean
+'GridCode.Pen.Device.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenScale.olean PenScale.lean
+lean -j 3 -DwarningAsError=true -o PenAdd.olean PenAdd.lean
+'GridCode.Pen.calibratePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenCalibrate.olean PenCalibrate.lean
+'GridCode.Pen.calibrate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenCoordinates.olean PenCoordinates.lean
+lean -j 3 -DwarningAsError=true -o PenFocus.olean PenFocus.lean
+'GridCode.Pen.focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenLift.olean PenLift.lean
+'GridCode.Pen.Shift.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o PenFrame.olean PenFrame.lean
+'GridCode.Pen.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Pen.seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o WideModel.olean WideModel.lean
+'GridCode.Model.thin_relay' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o WidePlane.olean WidePlane.lean
+lean -j 3 -DwarningAsError=true -o WideStep.olean WideStep.lean
+lean -j 3 -DwarningAsError=true -o WidePanel.olean WidePanel.lean
+'GridCode.Board.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.Models.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.Models.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardState.olean BoardState.lean
+lean -j 3 -DwarningAsError=true -o BoardLogic.olean BoardLogic.lean
+'GridCode.Board.Clean.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.Clean.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardWorld.olean BoardWorld.lean
+'GridCode.Board.World.partialRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardSpec.olean BoardSpec.lean
+'GridCode.Board.draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardDecode.olean BoardDecode.lean
+'GridCode.Board.Drawing.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.Drawing.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardRead.olean BoardRead.lean
+'GridCode.Board.Drawing.weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardCode.olean BoardCode.lean
+'GridCode.Board.model_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.list_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardSerial.olean BoardSerial.lean
+'GridCode.Board.Drawing.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.compliant.model' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardCheck.olean BoardCheck.lean
+'GridCode.Board.Check.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o BoardEnumerate.olean BoardEnumerate.lean
+'GridCode.Board.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeBasic.olean TapeBasic.lean
+lean -j 3 -DwarningAsError=true -o TapeEquality.olean TapeEquality.lean
+'GridCode.Tape.Force.succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeProject.olean TapeProject.lean
+'GridCode.Tape.Force.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeIterate.olean TapeIterate.lean
+'GridCode.Tape.Force.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeGraph.olean TapeGraph.lean
+'GridCode.Tape.Graph.comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapePrim.olean TapePrim.lean
+'GridCode.Tape.Graph.of_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeHalt.olean TapeHalt.lean
+'GridCode.Tape.on_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.not_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeAxes.olean TapeAxes.lean
+'GridCode.Tape.point_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.addr_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o TapeBridge.olean TapeBridge.lean
+'GridCode.Tape.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.not_enumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean -j 3 -DwarningAsError=true -o ConvexUndecidable.olean ConvexUndecidable.lean
+'OMA.S_neural_code_convexity_decidable.not_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_neural_code_convexity_decidable.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+lean -j 3 -DwarningAsError=true -o SingleProof.olean SingleProof.lean
+'OMA.S_neural_code_convexity_decidable.not_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_neural_code_convexity_decidable.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+leanchecker --verbose SingleProof
+replaying SingleProof
+leanchecker exit 0
+
+
+python -B audit.py
+PASS. Exact rank and sign tests for 170 pencils and 94 calibrated rows.
+Labels 822 chart [2, 4, 8, 1] cube radius 2903
+PASS. 2159 strict sign and seed witnesses with integer representatives.
+PASS. Witness words and the empty word satisfy the finite conditions.
+PASS. Common approach rays for all four centers.
+PASS. 120 additional exact tile and boundary probes.
+These finite checks do not assert realizability of the witness sublist.
+The proof for all real points and all dimensions is in the manuscript.
