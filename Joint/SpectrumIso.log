@@ -1,0 +1,6 @@
+'SpectrumIndex.full_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.reversible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.all_oracles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.oracle_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.oracle_isomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.literal_oracle_isomorphisms' depends on axioms: [propext, Classical.choice, Quot.sound]

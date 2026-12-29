@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Reversible changes of dimension for every oracle
+
+[English proof](Joint/OracleIsomorphism.md) · [Recovering indices](Joint/DistinctUnion.lean) · [Simultaneous bijections](Joint/SpectrumIso.lean)
+
+For any two fixed dimensions at least three, or with either dimension unrestricted, there is a primitive recursive bijection of finite presentations preserving ordinary and effective realizability and **every oracle answer at once**. The maps compose coherently and have primitive recursive inverses. There is also a version for incidence classes under relabeling and removal of redundant rows and columns.
+
 ## Classification of realization spectra
 
 [English proof](Joint/RealizationSpectra.md) · [Classification and uniform transformation](Joint/SpectrumIndex.lean) · [Oracle construction](Joint/BallSchedule.lean)
