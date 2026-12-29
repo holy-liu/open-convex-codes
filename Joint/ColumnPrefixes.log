@@ -1,0 +1,4 @@
+'ColumnPath.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColumnPath.long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ColumnPath.projected' depends on axioms: [propext, Quot.sound]
+'ColumnPath.path_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

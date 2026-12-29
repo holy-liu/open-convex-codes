@@ -154,7 +154,13 @@ MODULES = [
   "RoofReadout",
   "EvenMarks",
   "FiniteCopies",
-  "EvenCompiler"
+  "EvenCompiler",
+  "CodeBuilder",
+  "ColumnReader",
+  "ColumnPrefixes",
+  "UnionCompiler",
+  "PrimitiveMotion",
+  "PrimitiveUnion"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

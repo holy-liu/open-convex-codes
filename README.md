@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## One exact code for a countable union
+
+[English proof](Joint/CountableUnion.md) · [Program transformation](Joint/ColumnReader.lean) · [Full spectrum](Joint/UnionCompiler.lean) · [Primitive recursion](Joint/PrimitiveUnion.lean)
+
+Given one index for a sequence of uniformly effectively closed sets of binary sequences, a primitive recursive function produces one finite code. For every oracle and in every dimension at least three, relative realizability is equivalent to computing a member of the union. The same output works for ordinary and effective realizations. The full theoretical list is far too large for routine expansion.
+
 ## Exact codes for an eventual condition on paths
 
 [English proof](Joint/EvenTail.md) · [Compiled theorem](Joint/EvenCompiler.lean) · [Local mark](Joint/EvenMarks.lean) · [Repeated coordinates](Joint/FiniteCopies.lean)

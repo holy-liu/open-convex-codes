@@ -1,0 +1,6 @@
+'TracePR.moving_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TracePR.idle_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TracePR.template_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TracePR.moving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenCompiler.generate_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UnionCompiler.generate_pr' depends on axioms: [propext, Classical.choice, Quot.sound]

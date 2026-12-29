@@ -1,0 +1,8 @@
+'CodeBuilder.collector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.transfer_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.collect_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.everySecond_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.run_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CodeBuilder.scan_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
