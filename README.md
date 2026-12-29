@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Primitive recursive embeddings for both recognition problems
+
+[English proof](Joint/PrimitivePair.md) · [Strict growth after reduction](Joint/PrimitivePair.lean) · [Dimension as input](Joint/RecognitionMode.lean) · [Build instructions](Joint/README.md)
+
+Every pair $B\subseteq A$ with $A\in\Sigma^0_2$ and $B\in\Sigma^0_3$ is represented by a primitive recursive family of exact tables. In every dimension at least three the ordinary answer is $A$ and the effective answer is $B$. The reduced widths increase strictly. The range up to incidence equivalence and a decoder are primitive recursive. The proof uses existential choices of fixed data for the ordinary component.
+
 ## A recognizable family with complete effective recognition
 
 [English proof](Joint/GeometricFamily.md) · [Pair classification](Joint/PairClassification.lean) · [Geometric family](Joint/GeometricFamily.lean) · [Run and verify](Joint/README.md)

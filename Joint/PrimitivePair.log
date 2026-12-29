@@ -1,0 +1,8 @@
+'JoinedFamily.right_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.combine_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.lift_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JoinedFamily.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]

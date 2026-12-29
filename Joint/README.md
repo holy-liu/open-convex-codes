@@ -14,6 +14,10 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Simultaneous recognition in arbitrary tables
+
+The [primitive recursive pair theorem](PrimitivePair.md) characterizes all possible answer pairs on unrestricted tables by $\Sigma^0_2$ ordinary and $\Sigma^0_3$ effective predicates with the latter contained in the former. The outputs have strictly increasing reduced width and a primitive recursive decoder on equivalent presentations. [Dimension as an input](RecognitionMode.lean) gives one expanding embedding for the two questions across all source dimensions.
+
 ## Recognition within the output family
 
 The [pair classification](GeometricFamily.md) describes exactly which ordinary and effective answers can be encoded inside the outputs of the recoverable compiler, including equivalent presentations. It also gives a single primitive recursively recognizable subfamily whose members all admit ordinary realizations. Effective recognition is still $\Sigma^0_3$-complete on this subfamily, simultaneously in every dimension at least three. See [IncreasingIndices](IncreasingIndices.lean), [PairClassification](PairClassification.lean) and [GeometricFamily](GeometricFamily.lean).
@@ -65,7 +69,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 122 proof modules in this directory, their compilation and kernel replay logs, and 454 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 127 proof modules in this directory, their compilation and kernel replay logs, and 481 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -74,7 +78,7 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 286 modules from sources in a temporary directory, one at a time. It replays all 122 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 299 modules from sources in a temporary directory, one at a time. It replays all 127 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 

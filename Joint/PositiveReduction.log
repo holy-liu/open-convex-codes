@@ -1,0 +1,2 @@
+'BoundedField.ordinaryProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.ordinary_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

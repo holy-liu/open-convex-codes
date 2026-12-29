@@ -1,0 +1,4 @@
+'BoundedField.Test.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.slot' depends on axioms: [propext, Classical.choice, Quot.sound]

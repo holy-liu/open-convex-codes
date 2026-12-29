@@ -128,7 +128,12 @@ MODULES = [
   "OrbitRecognition",
   "IncreasingIndices",
   "PairClassification",
-  "GeometricFamily"
+  "GeometricFamily",
+  "VariableTests",
+  "PrimitiveWords",
+  "PositiveReduction",
+  "PrimitivePair",
+  "RecognitionMode"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

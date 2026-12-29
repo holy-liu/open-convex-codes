@@ -1,0 +1,6 @@
+'BoundedField.mainLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.slotLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.compareWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.serialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.machine' depends on axioms: [propext, Classical.choice, Quot.sound]
