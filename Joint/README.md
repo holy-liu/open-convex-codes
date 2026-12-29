@@ -14,6 +14,10 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Recognition within the output family
+
+The [pair classification](GeometricFamily.md) describes exactly which ordinary and effective answers can be encoded inside the outputs of the recoverable compiler, including equivalent presentations. It also gives a single primitive recursively recognizable subfamily whose members all admit ordinary realizations. Effective recognition is still $\Sigma^0_3$-complete on this subfamily, simultaneously in every dimension at least three. See [IncreasingIndices](IncreasingIndices.lean), [PairClassification](PairClassification.lean) and [GeometricFamily](GeometricFamily.lean).
+
 ## Start with a finite example
 
 The [recorded preview](QuickCode.log) is JSON Lines. Run `python check_examples.py` to check its six outputs and the shared full-interface cases against their saved values. This check uses Python's standard library. To build just the preview from sources, work in this directory with Lean 4.33.1 and the Mathlib revision pinned in [lakefile.toml](lakefile.toml).
@@ -61,7 +65,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 119 proof modules in this directory, their compilation and kernel replay logs, and 426 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 122 proof modules in this directory, their compilation and kernel replay logs, and 454 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -70,8 +74,8 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 283 modules from sources in a temporary directory, one at a time. It replays all 119 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 286 modules from sources in a temporary directory, one at a time. It replays all 122 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
-[Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. A separate clean build is an additional test.
+[Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 
 These are research drafts. Lean verifies the formal statements relative to their definitions. The checks do not establish priority or peer review.

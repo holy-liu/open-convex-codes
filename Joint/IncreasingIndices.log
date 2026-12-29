@@ -1,0 +1,7 @@
+'InputFamily.mono_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.indexing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.gate_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.gate_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InputFamily.gated_indices' depends on axioms: [propext, Classical.choice, Quot.sound]

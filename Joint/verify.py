@@ -125,7 +125,10 @@ MODULES = [
   "IdentityBlock",
   "SlotGrowth",
   "RecoverableCompiler",
-  "OrbitRecognition"
+  "OrbitRecognition",
+  "IncreasingIndices",
+  "PairClassification",
+  "GeometricFamily"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

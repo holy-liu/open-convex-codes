@@ -2,6 +2,14 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## A recognizable family with complete effective recognition
+
+[English proof](Joint/GeometricFamily.md) · [Pair classification](Joint/PairClassification.lean) · [Geometric family](Joint/GeometricFamily.lean) · [Run and verify](Joint/README.md)
+
+One fixed primitive recursively recognizable family consists entirely of ordinarily realizable codes in dimension three. Within the family, effective recognition is $\Sigma^0_3$-complete and lack of an effective realization is $\Pi^0_3$-complete. This holds for every fixed dimension at least three and without a dimension bound. The reductions are primitive recursive, with inequivalent outputs on distinct inputs.
+
+On the larger family of outputs of the recoverable compiler, a computable map can represent the ordinary and effective answers $A,B$ simultaneously exactly when $A$ is co-c.e., $B$ is $\Sigma^0_3$ and $B\subseteq A$. The [unrestricted classification](RealDecision/PairedRecognition.lean) allows general $\Sigma^0_2$ ordinary answers.
+
 ## An executable compiler with a recoverable variant
 
 [Generation theorem](Joint/Generation.md) · [Primitive recursion](Joint/Primitive.md) · [Row and column estimates](Joint/SlotWindow.md) · [Recovery after relabeling](Joint/Recovery.md) · [Run and verify](Joint/README.md) · [Archive](Joint.zip)
