@@ -1,0 +1,2 @@
+'RelayReduction.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.read_model' depends on axioms: [propext, Classical.choice, Quot.sound]

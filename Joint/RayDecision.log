@@ -1,0 +1,3 @@
+'RayDecision.stops_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RayDecision.cutoff_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RayDecision.least_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]

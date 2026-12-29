@@ -1,0 +1,3 @@
+'RelayReduction.computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

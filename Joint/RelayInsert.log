@@ -1,0 +1,2 @@
+'RelayBoard.Layout.placed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Extension.same' depends on axioms: [propext, Classical.choice, Quot.sound]

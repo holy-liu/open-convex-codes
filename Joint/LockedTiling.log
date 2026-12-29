@@ -1,0 +1,2 @@
+'PrefixMachine.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.blank_step' depends on axioms: [propext, Classical.choice, Quot.sound]

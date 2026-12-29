@@ -1,0 +1,3 @@
+'PrefixMachine.Exact.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.Exact.seek' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.consistency' depends on axioms: [propext, Classical.choice, Quot.sound]

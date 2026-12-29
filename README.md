@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Joint exterior certificates and a fixed machine
+
+[English proof](Joint/Joint.md) · [Lean guide](Joint/README.md) · [Exact exterior](Joint/EffectiveExterior.lean) · [Concrete output theorem](Joint/ExplicitSpectrum.lean) · [Archive](Joint.zip) · [SHA-256](Joint.zip.sha256)
+
+A relay board permits a finite test of all exterior words. One extension realizes all the accepted words while keeping any prescribed finite prefix. The [uniform spectrum theorem for this board](Joint/RawSpectrum.lean) works for every input, including an empty class. The release also gives an explicit path machine and [executable real tests](Joint/ArithmeticTests.lean). Its concrete incidence-list theorem still takes a calibrated chart, a stability proof and a faithful printout.
+
 ## Stopping times and recoding
 
 [Research note](Stopping/Stopping.md) · [Eight Lean modules and a finite prefix demo](Stopping/README.md) · [Archive](Stopping.zip) · [SHA-256](Stopping.zip.sha256)

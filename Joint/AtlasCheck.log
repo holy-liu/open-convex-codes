@@ -1,0 +1,1 @@
+'LocalGuard.Atlas.check' depends on axioms: [propext, Classical.choice, Quot.sound]

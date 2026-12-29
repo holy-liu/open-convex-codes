@@ -1,0 +1,2 @@
+'ExactBoard.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'RelayBoard.feasible_of_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.feasible_iff_tables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.realise' depends on axioms: [propext, Classical.choice, Quot.sound]

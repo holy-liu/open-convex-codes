@@ -1,0 +1,2 @@
+'ExteriorGeometry.check_hue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExteriorGeometry.check_thin' depends on axioms: [propext, Classical.choice, Quot.sound]

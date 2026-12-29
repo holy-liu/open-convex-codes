@@ -1,0 +1,3 @@
+'PrefixMachine.Visible.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.Visible.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.Visible.fast' depends on axioms: [propext, Classical.choice, Quot.sound]

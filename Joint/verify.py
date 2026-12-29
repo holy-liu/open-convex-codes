@@ -1,0 +1,214 @@
+"""Verify the proof bundle using only its source files and pinned dependencies."""
+from pathlib import Path
+import ast, hashlib, io, os, re, shutil, subprocess, sys, tempfile, zipfile
+
+ROOT = Path(__file__).resolve().parent
+GEN = "98b19a759258e3ea732b78891ba5051c451f4510dd5b7784e5f4816f15dee5c9"
+UNI = "99e3e28d684cbbc50bea6bb1499230d56c753ec2349eca31250187ba31d8659a"
+MATHLIB = "0df444a360eaa60ab8c11dca51a86af692955474"
+MODULES = [
+  "RelayBoard",
+  "RelayLayout",
+  "RelayFinite",
+  "RelayShift",
+  "RelayInsert",
+  "RelayRealise",
+  "RelayPalette",
+  "RelayProgression",
+  "RelayCover",
+  "RelayObservation",
+  "ActiveStrip",
+  "ProjectionBounds",
+  "ProjectionPairs",
+  "PanelTest",
+  "JointWitness",
+  "JointExterior",
+  "JointProgram",
+  "RayCore",
+  "RayReport",
+  "RayDecision",
+  "JointStopping",
+  "EffectiveExterior",
+  "SheetOrbit",
+  "SheetRigidity",
+  "RelayReadout",
+  "RelayInterior",
+  "JointGenerator",
+  "JointSpectrum",
+  "WordGuards",
+  "DelayedMock",
+  "LiftSegment",
+  "AtlasCheck",
+  "GuardedOrbit",
+  "GuardedRigidity",
+  "IdleAtlas",
+  "RawReadout",
+  "RawSpectrum",
+  "PrefixLanguage",
+  "ForcedArithmetic",
+  "ForcedComputation",
+  "PrefixExclusion",
+  "ExactComputation",
+  "PrefixPorts",
+  "CoordinateRegister",
+  "RegisterUnique",
+  "PrefixTiles",
+  "CoherentTable",
+  "LockedTiling",
+  "ExplicitAxes",
+  "ThresholdLock",
+  "PrefixBridge",
+  "VisibleEvaluation",
+  "OrbitSequence",
+  "GeometricRoutes",
+  "ExplicitReadout",
+  "ExplicitAtlas",
+  "PhysicalLabels",
+  "ExplicitSpectrum",
+  "SignTree",
+  "ExecutableQuery",
+  "ExecutableSigns",
+  "ExecutableProjection",
+  "ExecutableRay",
+  "ArithmeticTerms",
+  "ArithmeticTests"
+]
+DEMOS = {}
+ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
+
+
+def require(condition, message):
+    if not condition:
+        raise RuntimeError(str(message))
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def read(path):
+    return path.read_text(encoding="utf-8-sig")
+
+
+def audit(d):
+    reports, lines = 0, 0
+    for mod in MODULES:
+        src = read(d / (mod + ".lean"))
+        lines += len(src.splitlines())
+        # This is a distribution sanity check. Lean checks the proofs.
+        code = re.sub(r"/-.*?-/|--[^\n]*", "", src, flags=re.S)
+        require(not re.search(r"\b(sorry|admit|axiom|unsafe|native_decide)\b", code), mod)
+        log = read(d / (mod + ".log"))
+        replay = read(d / (mod + ".replay")).strip()
+        require(replay == "replaying " + mod, mod + " replay")
+        require(not re.search("sorryAx|error:|warning:", log), mod + " diagnostics")
+        names = re.findall(r"^#print axioms (\S+)", code, re.M)
+        entries = re.findall(r"^'([^']+)' (?:depends on axioms: \[([^\]]*)\]|does not depend on any axioms)", log, re.M)
+        require(len(names) == len(entries), (mod, names, entries))
+        for query, (name, axioms) in zip(names, entries):
+            require(name == query or name.endswith("." + query), (mod, query, name))
+            require(not axioms or set(axioms.split(", ")) <= ALLOWED, (mod, name, axioms))
+        require(names or mod in {"RayCore"}, mod + " missing report")
+        reports += len(names)
+    print(f"{len(MODULES)} proof modules, {lines} lines, {reports} axiom reports, all replay logs present.")
+
+
+def unpack(data, expected, d):
+    require(digest(data) == expected, "Unexpected dependency archive")
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        require(z.testzip() is None, "Damaged dependency archive")
+        index = {Path(name).name: name for name in z.namelist()}
+        script = ast.parse(z.read(index["verify.py"]).decode("utf-8-sig"))
+        modules = next(ast.literal_eval(s.value) for s in script.body if
+                       isinstance(s, ast.Assign) and any(isinstance(t, ast.Name)
+                       and t.id == "MODULES" for t in s.targets))
+        for m in modules:
+            require(re.fullmatch(r"[A-Za-z0-9_]+", m), m)
+            name = m + ".lean"
+            require(not (d / name).exists(), "Duplicate dependency " + m)
+            (d / name).write_bytes(z.read(index[name]))
+        more = z.read(index["UniformSpectrum.zip"]) if "UniformSpectrum.zip" in index else None
+        return modules, more
+
+
+def plan(d):
+    gen, base = unpack((ROOT / "Generator.zip").read_bytes(), GEN, d)
+    uni, _ = unpack(base, UNI, d)
+    pool = uni + gen + MODULES
+    require(len(set(pool)) == len(pool), "Module name collision")
+    for m in MODULES:
+        name = m + ".lean"
+        (d / name).write_bytes((ROOT / name).read_bytes())
+    order, seen, active = [], set(), set()
+
+    def visit(m):
+        if m in seen or m.split(".")[0] in {"Mathlib", "Lean", "Batteries", "Std", "Init"}:
+            return
+        require(m in pool, "Missing module " + m)
+        require(m not in active, "Cycle at " + m)
+        active.add(m)
+        for dep in re.findall(r"^import\s+(\S+)", read(d / (m + ".lean")), re.M):
+            visit(dep)
+        order.append(m)
+        seen.add(m)
+        active.remove(m)
+
+    for m in MODULES:
+        visit(m)
+    print(f"Both dependency pins match. Fresh build plan contains {len(order)} modules.")
+    return order
+
+
+def build(d, order):
+    require("4.33.1" in subprocess.check_output(["lean", "--version"], text=True), "Lean version")
+    lib = ROOT / ".lake" / "packages" / "mathlib"
+    if (lib / ".git").exists():
+        rev = subprocess.check_output(["git", "-C", str(lib), "rev-parse", "HEAD"], text=True)
+        require(rev.strip() == MATHLIB, "Mathlib revision")
+    env = os.environ.copy()
+    paths = [str(Path(p).resolve()) for p in env.get("LEAN_PATH", "").split(os.pathsep) if p]
+    own = {ROOT, ROOT / ".lake" / "build" / "lib" / "lean"}
+    env["LEAN_PATH"] = os.pathsep.join([str(d)] + [p for p in paths if Path(p) not in own])
+    env["LEAN_NUM_THREADS"] = "1"
+
+    def run(cmd, log):
+        with (d / log).open("wb") as out:
+            r = subprocess.run(cmd, cwd=d, env=env, stdout=out, stderr=subprocess.STDOUT)
+        if r.returncode:
+            raise RuntimeError(str(cmd) + "\n" + read(d / log)[:4000])
+
+    for i, m in enumerate(order, 1):
+        print(f"[{i}/{len(order)}] {m}", flush=True)
+        run(["lean", "-j1", "-DwarningAsError=true", "-o", m + ".olean", m + ".lean"], m + ".log")
+        if m in MODULES or "--replay-base" in sys.argv:
+            run(["leanchecker", "--verbose", m], m + ".replay")
+            require(read(d / (m + ".replay")).strip() == "replaying " + m, m)
+    audit(d)
+    for name, args in DEMOS.items():
+        shutil.copyfile(ROOT / (name + ".lean"), d / (name + ".lean"))
+        run(["lean", "-j1", "-DwarningAsError=true", "--run", name + ".lean"] + args, name + ".log")
+        require(read(d / (name + ".log")) == read(ROOT / (name + ".log")), name + " output")
+    if "--keep" in sys.argv:
+        dst = ROOT / ".lake" / "build" / "lib" / "lean"
+        dst.mkdir(parents=True, exist_ok=True)
+        for m in order:
+            shutil.copyfile(d / (m + ".olean"), dst / (m + ".olean"))
+    print("Fresh build, replay and demo checks passed.")
+
+
+def main():
+    for line in read(ROOT / "SHA256SUMS").splitlines():
+        want, name = line.split("  ", 1)
+        require(Path(name).name == name, name)
+        require(digest((ROOT / name).read_bytes()) == want, name)
+    audit(ROOT)
+    with tempfile.TemporaryDirectory(prefix="convex-joint-") as td:
+        d = Path(td)
+        order = plan(d)
+        if "--hashes-only" not in sys.argv:
+            build(d, order)
+
+
+if __name__ == "__main__":
+    main()
+

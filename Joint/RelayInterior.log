@@ -1,0 +1,3 @@
+'RelayReduction.known_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.interior_test' depends on axioms: [propext, Classical.choice, Quot.sound]

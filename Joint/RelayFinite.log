@@ -1,0 +1,2 @@
+'RelayBoard.agree_of_linked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.agree_iff_table' depends on axioms: [propext, Classical.choice, Quot.sound]

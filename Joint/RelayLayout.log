@@ -1,0 +1,2 @@
+'RelayBoard.Layout.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.main_goal' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'RelayReduction.from_raw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.raw_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.raw_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]

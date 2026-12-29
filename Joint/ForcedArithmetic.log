@@ -1,0 +1,2 @@
+'PrefixMachine.Forced.pair' depends on axioms: [propext, Quot.sound]
+'PrefixMachine.Forced.branches' depends on axioms: [propext, Quot.sound]

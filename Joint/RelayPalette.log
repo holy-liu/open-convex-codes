@@ -1,0 +1,3 @@
+'RelayBoard.Extension.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.main_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.project_visible' depends on axioms: [propext, Classical.choice, Quot.sound]

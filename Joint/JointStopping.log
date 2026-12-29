@@ -1,0 +1,3 @@
+'RayDecision.stop_computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Programs.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Programs.table_decidable' depends on axioms: [propext, Classical.choice, Quot.sound]

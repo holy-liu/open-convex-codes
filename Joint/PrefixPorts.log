@@ -1,0 +1,2 @@
+'PrefixMachine.supported' depends on axioms: [propext]
+'PrefixMachine.universal' depends on axioms: [propext]

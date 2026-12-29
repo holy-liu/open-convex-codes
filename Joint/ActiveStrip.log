@@ -1,0 +1,2 @@
+'ExteriorGeometry.active.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExteriorGeometry.active.limit' depends on axioms: [propext, Classical.choice, Quot.sound]

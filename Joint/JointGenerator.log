@@ -1,0 +1,2 @@
+'RelayReduction.generate_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayReduction.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
