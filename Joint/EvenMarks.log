@@ -1,0 +1,4 @@
+'PrefixMachine.EvenTail.flag_ok' depends on axioms: [propext]
+'PrefixMachine.EvenTail.flag_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.EvenTail.flag_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.EvenTail.follows' depends on axioms: [propext, Classical.choice, Quot.sound]

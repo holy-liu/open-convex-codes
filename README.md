@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Exact codes for an eventual condition on paths
+
+[English proof](Joint/EvenTail.md) · [Compiled theorem](Joint/EvenCompiler.lean) · [Local mark](Joint/EvenMarks.lean) · [Repeated coordinates](Joint/FiniteCopies.lean)
+
+The input is a program forbidding binary prefixes. Ask for a path that avoids the forbidden prefixes and has only finitely many true even bits. The second condition can discard limit paths. A single executable construction gives the ordinary, effective and relative realization tests in all dimensions for these witnesses. The proof allows arbitrarily late last marks.
+
 ## Recovering a tail condition from a single code
 
 [English proof](Joint/MovingTable.md) · [Emission](Joint/MovingImage.lean) · [Local checks](Joint/RoofAtlas.lean) · [Readout](Joint/RoofReadout.lean)

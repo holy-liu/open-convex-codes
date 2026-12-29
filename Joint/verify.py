@@ -151,7 +151,10 @@ MODULES = [
   "StationaryPixels",
   "MovingImage",
   "RoofAtlas",
-  "RoofReadout"
+  "RoofReadout",
+  "EvenMarks",
+  "FiniteCopies",
+  "EvenCompiler"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
