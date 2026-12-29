@@ -1,0 +1,4 @@
+'SampleAccess.samples_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleAccess.effective_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleAccess.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleAccess.forced_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

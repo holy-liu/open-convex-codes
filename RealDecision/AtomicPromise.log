@@ -1,0 +1,2 @@
+'CurveSplit.Rigid.in_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveSplit.Rigid.in_every_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]

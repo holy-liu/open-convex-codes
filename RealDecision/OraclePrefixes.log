@@ -1,0 +1,2 @@
+'PositiveInfo.initial_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.fed' depends on axioms: [propext, Classical.choice, Quot.sound]

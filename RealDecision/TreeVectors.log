@@ -1,0 +1,4 @@
+'PathCodes.mark_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.mark_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.decode_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.decode_palette' depends on axioms: [propext, Classical.choice, Quot.sound]

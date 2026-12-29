@@ -1,0 +1,2 @@
+'RealizationDegrees.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealizationDegrees.prefix_positive' depends on axioms: [propext, Classical.choice, Quot.sound]

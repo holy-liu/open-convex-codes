@@ -1,0 +1,2 @@
+'SampleAccess.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SampleAccess.supports' depends on axioms: [propext, Classical.choice, Quot.sound]

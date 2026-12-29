@@ -1,0 +1,2 @@
+'ConvexRecognition.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.diag_not_two' depends on axioms: [propext, Classical.choice, Quot.sound]

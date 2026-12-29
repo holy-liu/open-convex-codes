@@ -1,0 +1,19 @@
+'GridCode.Pen.anchors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.Drawing.extract_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.draw_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.on_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.exhaust_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.Row.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Tape.Row.backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridCode.Board.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_neural_code_convexity_decidable.fixed_sigma_two_hard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_neural_code_convexity_decidable.unrestricted_sigma_two_hard' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_neural_code_convexity_decidable.fixed_complement_not_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_neural_code_convexity_decidable.unrestricted_complement_not_RE' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,16 +1,24 @@
 # Open convex neural codes from dimension three on
 
-**Even in three dimensions, no algorithm decides whether a finite code can be realized by open convex sets.** For each fixed dimension $d \ge 3$ and with no dimension bound, neither the positive nor the negative instances are computably enumerable. Recognition is $\Sigma^0_2$-complete under **disjunctive truth-table reductions**.
+**For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
+
+[Recognition paper](RealDecision/Recognition.md) · [Realization spectra paper](RealDecision/PathSpectra.md) · [Lean proofs and reproduction instructions](RealDecision/README.md) · [Download](RealDecision.zip) · [SHA-256](RealDecision.zip.sha256)
+
+The [definitions](RealDecision/RecognitionTypes.lean) and [main theorems](RealDecision/MainTheorems.lean) give the two classifications. The [simultaneous theorem](RealDecision/PairedRecognition.lean) characterizes which pairs of predicates one computable map can encode. The new [arithmetic, evaluation and extraction proofs](RealDecision/ConvexRecognition.lean) discharge all three assumptions of the Arithmetic release.
+
+[The spectrum theorem](RealDecision/PathSpectrum.lean) associates one finite code to each nonempty effectively closed class of binary sequences. In every dimension at least three, an oracle can present a realization precisely when it computes a member of the class. This proof leaves open the construction of a uniform computable selector from indices of classes.
+
+The release adds 132 Lean proof modules. The [joint audit](RealDecision/ReviewComplete.log) displays the statements and axiom reports for 15 results. The two English manuscripts are research drafts. The original LeftToSolve decision problem and the additional local checks are documented [separately](Submission.md).
 
 A point gives a word by listing all the sets that contain it. A realization must produce exactly the prescribed words. We include the empty word in every input. The known decidability result in the plane is due to [Bukh and Jeffs](https://arxiv.org/abs/2207.06290).
 
-## Arithmetic programs and normalized readings
+## Previous release · Arithmetic programs and normalized readings
 
 [English proof note](Arithmetic/Arithmetic.md) · [Nine Lean modules](Arithmetic/README.md) · [Exact statements](Arithmetic/ReviewArithmetic.log) · [Download](Arithmetic.zip)
 
 Both recognition problems now share a single arithmetic test. The [compiler](Arithmetic/WordCompiler.lean) translates membership of an entire word into unbounded acceptance by a four-input program. The [finite observation theorem](Arithmetic/FiniteSigns.lean) gives arbitrary precision from finitely many sign constraints without a prior bound on the normalized coefficients.
 
-**Both many-one classifications remain conditional in Lean.** The [ordinary theorem](Arithmetic/ArithmeticBridge.lean) needs decidability of the arithmetic test. The [effective theorem](Arithmetic/NormalizedRead.lean) also needs projective curve evaluation and extraction of the normalized coefficients over one common field. See the [current proof boundary](Arithmetic/Arithmetic.md#6-formal-boundary).
+Both many-one classifications were conditional at this stage. The [ordinary theorem](Arithmetic/ArithmeticBridge.lean) needs decidability of the arithmetic test. The [effective theorem](Arithmetic/NormalizedRead.lean) also needs projective curve evaluation and extraction of the normalized coefficients over one common field. See the [earlier proof boundary](Arithmetic/Arithmetic.md#6-formal-boundary).
 
 ## One exact code per input
 
@@ -18,7 +26,7 @@ Both recognition problems now share a single arithmetic test. The [compiler](Ari
 
 The draft proposes computable many-one completeness at $\Sigma^0_2$ for ordinary recognition and at $\Sigma^0_3$ for recognition by computably enumerable open sets, in every fixed dimension at least three and in unrestricted dimension.
 
-The Lean development selects a single joint word set, reduces membership to bounded tests and real quantifiers, and proves that seven pairs of sign labels determine a common scale under calibration. **Both full many-one classifications still have formal gaps.** At that stage the [remaining arguments](OneCode/OneCode.md#9-audit-boundary) concerned rational choices, the decision procedure for real formulas and computability of the geometric constructions. For the exact hypotheses see [ExactRequest.single](OneCode/ExactRequest.lean) and [DenseOrbit.conditional](OneCode/DenseOrbit.lean).
+The Lean development selects a single joint word set, reduces membership to bounded tests and real quantifiers, and proves that seven pairs of sign labels determine a common scale under calibration. The full many-one classifications were still conditional in that version. At that stage the [remaining arguments](OneCode/OneCode.md#9-audit-boundary) concerned rational choices, the decision procedure for real formulas and computability of the geometric constructions. For the exact hypotheses see [ExactRequest.single](OneCode/ExactRequest.lean) and [DenseOrbit.conditional](OneCode/DenseOrbit.lean).
 
 ## One label with a universal boundary trace
 
@@ -26,9 +34,9 @@ The Lean development selects a single joint word set, reduces membership to boun
 
 There is a finite exact code realizable in dimension three with a distinguished label. In **every** finite-dimensional realization, a quadratic projective curve approaches the boundary of that label. One sequence of samples along the curve separates every disjoint pair of computably enumerable sets by restricting to an arithmetic progression of sample indices. The label and the geometric sampling ratio are fixed in advance. The curve can depend on the realization.
 
-This statement concerns a single code. The many-one reduction in the boundary-trace package targets finite templates, where some words are compulsory and others are optional. Producing one exact code computably for each input remains a separate problem. For realizations by computably enumerable open sets the package proves the $\Sigma^0_3$ upper bound. The matching completeness theorem concerns effective runs on a fixed board.
+This statement concerns a single code. The many-one reduction in the boundary-trace package targets finite templates, where some words are compulsory and others are optional. The [new release](RealDecision/README.md) supplies the reduction to one exact code per input. For realizations by computably enumerable open sets the package proves the $\Sigma^0_3$ upper bound. The matching completeness theorem concerns effective runs on a fixed board.
 
-## The classification in Lean
+## Earlier classification by disjunctive truth-table reductions
 
 [Read the proof](ThreeHierarchy/ProofGuide.md) · [Inspect the statements](ThreeHierarchy/Statements.lean) · [Check the seven modules](ThreeHierarchy/README.md) · [Download the proof package](ThreeHierarchy.zip)
 
@@ -73,7 +81,7 @@ The modular and standalone files define the same declarations. Compile them sepa
 
 ## Scope of the manuscript
 
-The [23-page manuscript](OpenConvexCodes.pdf) uses a different calibration and computation. The newer Lean development establishes the fixed-dimension undecidability and non-enumerability claims and the disjunctive classification. The manuscript's stronger single-instance many-one reductions, claims on definability and full classification of effective presentations remain outside the verified scope.
+The [23-page manuscript](OpenConvexCodes.pdf) uses a different calibration and computation. The newer Lean development establishes the fixed-dimension undecidability and non-enumerability claims and the disjunctive classification. The [new Lean proofs](RealDecision/README.md) use a separate construction for the many-one classifications. Claims specific to the original manuscript should be evaluated separately.
 
 See the [manuscript notes](Manuscript.md) for the proposed stronger results, reproduction instructions for the finite tests, and a page-by-page guide. [Markdown](Undecidability.md) and [Typst](OpenConvexCodes.typ) sources are provided.
 

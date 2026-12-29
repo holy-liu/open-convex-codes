@@ -1,0 +1,2 @@
+'RealDec.intMul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.intPow' depends on axioms: [propext, Classical.choice, Quot.sound]

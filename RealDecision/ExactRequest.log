@@ -1,0 +1,4 @@
+'ExactRequest.machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRequest.radius_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRequest.guess_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactRequest.single' depends on axioms: [propext, Classical.choice, Quot.sound]

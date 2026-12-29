@@ -1,0 +1,2 @@
+'LocalReadout.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalReadout.panel' depends on axioms: [propext, Classical.choice, Quot.sound]

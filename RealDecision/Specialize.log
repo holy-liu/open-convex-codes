@@ -1,0 +1,2 @@
+'RealDec.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.V.lift' depends on axioms: [propext, Classical.choice, Quot.sound]

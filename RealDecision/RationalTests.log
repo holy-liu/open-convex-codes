@@ -1,0 +1,2 @@
+'RealDec.V.rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.V.ball' depends on axioms: [propext, Classical.choice, Quot.sound]

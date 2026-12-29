@@ -1,0 +1,2 @@
+'PositiveInfo.Pos.ex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.Pos.re' depends on axioms: [propext, Classical.choice, Quot.sound]

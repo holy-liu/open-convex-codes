@@ -1,0 +1,2 @@
+'ExactWindows.eventual_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactWindows.one_query' depends on axioms: [propext, Classical.choice, Quot.sound]

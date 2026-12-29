@@ -1,0 +1,2 @@
+'RealDec.Pred.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Pred.choose' depends on axioms: [propext, Classical.choice, Quot.sound]

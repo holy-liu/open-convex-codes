@@ -1,0 +1,2 @@
+'NeuralCode.join_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.join_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

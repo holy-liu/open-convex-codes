@@ -1,0 +1,4 @@
+'NeuralCode.relative_completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.universal_simulation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.fixed_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.relative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

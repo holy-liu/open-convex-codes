@@ -1,0 +1,2 @@
+'CurveSplit.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveSplit.many_parts' depends on axioms: [propext, Classical.choice, Quot.sound]

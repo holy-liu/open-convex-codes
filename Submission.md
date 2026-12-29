@@ -39,3 +39,7 @@ The [nine new modules](OneCode/README.md) and [English proof draft](OneCode/OneC
 ## Arithmetic programs and normalized readings
 
 The [proof note](Arithmetic/Arithmetic.md) accompanies [nine additional Lean modules](Arithmetic/README.md). The [joint audit](Arithmetic/ReviewArithmetic.log) displays the remaining hypotheses. The [original merged proof](https://github.com/lefttosolve2/open-math-agents/pull/390359) concerns unrestricted undecidability only.
+
+## Exact recognition and realization spectra
+
+The [new package](RealDecision/README.md) adds 132 Lean modules and discharges the three outstanding computability hypotheses. The [recognition paper](RealDecision/Recognition.md) and [spectra paper](RealDecision/PathSpectra.md) explain the results. See the [joint audit](RealDecision/ReviewComplete.log) for statements and axioms. The new local checks are independent of the status of the original LeftToSolve problem.

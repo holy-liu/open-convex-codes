@@ -1,0 +1,3 @@
+'RealDec.Access.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Access.fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Access.any' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'MultipleRows.universal_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultipleRows.Plan.colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultipleRows.Plan.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MultipleRows.Plan.board' depends on axioms: [propext, Classical.choice, Quot.sound]

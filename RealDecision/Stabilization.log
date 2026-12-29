@@ -1,0 +1,3 @@
+'ExactWindows.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactWindows.window_selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactWindows.last_bit' depends on axioms: [propext, Classical.choice, Quot.sound]

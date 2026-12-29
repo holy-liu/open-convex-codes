@@ -1,0 +1,4 @@
+'NeuralCode.fixed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.no_negative_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.ordinary_oracle_cannot_refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.unrestricted_strict' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'PathCodes.System.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.System.record_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.System.repair' depends on axioms: [propext, Classical.choice, Quot.sound]

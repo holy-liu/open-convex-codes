@@ -1,0 +1,2 @@
+'PositiveInfo.Pos.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.Pos.trans' depends on axioms: [propext, Classical.choice, Quot.sound]

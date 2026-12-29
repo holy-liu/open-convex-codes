@@ -1,0 +1,2 @@
+'RowAvoidance.stabilize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RowAvoidance.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
