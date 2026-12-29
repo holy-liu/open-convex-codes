@@ -1,0 +1,2 @@
+'PairBoard.Device.activated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBoard.Device.extract' depends on axioms: [propext, Classical.choice, Quot.sound]

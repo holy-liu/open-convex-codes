@@ -1,0 +1,2 @@
+'BinaryExtension.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryExtension.inhabited' depends on axioms: [propext, Classical.choice, Quot.sound]

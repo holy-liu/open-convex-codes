@@ -1,0 +1,3 @@
+'RealDec.family_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.specialize_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.described_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

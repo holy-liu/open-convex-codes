@@ -1,0 +1,2 @@
+'ConvexRecognition.forget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.uniform_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

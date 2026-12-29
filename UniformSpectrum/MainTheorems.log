@@ -1,0 +1,6 @@
+'NeuralCode.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.simultaneous_ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.simultaneous_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

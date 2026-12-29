@@ -1,0 +1,5 @@
+'PairBoard.Device.selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBoard.Device.indexorbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBoard.Device.indexrigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.read_model' depends on axioms: [propext, Classical.choice, Quot.sound]

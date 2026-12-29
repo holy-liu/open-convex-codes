@@ -1,0 +1,4 @@
+'FieldProgram.ordinaryProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.ordinaryClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.effectiveProgram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.effectiveClassification' depends on axioms: [propext, Classical.choice, Quot.sound]

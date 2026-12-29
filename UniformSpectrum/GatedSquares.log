@@ -1,0 +1,4 @@
+'PathCodes.Indexed.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.Indexed.read_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.Indexed.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.Indexed.repair_line' depends on axioms: [propext, Classical.choice, Quot.sound]

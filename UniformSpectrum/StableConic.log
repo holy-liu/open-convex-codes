@@ -1,0 +1,2 @@
+'RealDec.Described.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Semialgebraic.stable' depends on axioms: [propext, Classical.choice, Quot.sound]

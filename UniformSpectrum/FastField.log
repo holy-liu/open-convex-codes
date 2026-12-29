@@ -1,0 +1,2 @@
+'RealDec.field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.from_field' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+Brouwer {n : ℕ+} (f : ↑(Gametheory.finiteSimplex ℝ (Fin ↑n)) → ↑(Gametheory.finiteSimplex ℝ (Fin ↑n)))
+  (hf : Continuous f) : ∃ x, f x = x
+'Brouwer' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'NeuralCode.ordinary_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.effective_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

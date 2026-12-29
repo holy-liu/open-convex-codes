@@ -43,3 +43,7 @@ The [proof note](Arithmetic/Arithmetic.md) accompanies [nine additional Lean mod
 ## Exact recognition and realization spectra
 
 The [new package](RealDecision/README.md) adds 132 Lean modules and discharges the three outstanding computability hypotheses. The [recognition paper](RealDecision/Recognition.md) and [spectra paper](RealDecision/PathSpectra.md) explain the results. See the [joint audit](RealDecision/ReviewComplete.log) for statements and axioms. The new local checks are independent of the status of the original LeftToSolve problem.
+
+## Uniform index theorem
+
+The [third paper](UniformSpectrum/Uniformity.md) accompanies [six additional modules](UniformSpectrum/README.md). See [UniformSpectrum](UniformSpectrum/UniformSpectrum.lean) for the total computable map and [SpectrumOrder](UniformSpectrum/SpectrumOrder.lean) for the lower bound. The [joint log](UniformSpectrum/ReviewUniform.log) covers 29 selected results. These are supplementary local proofs. The original platform verdict covers the merged undecidability proof.

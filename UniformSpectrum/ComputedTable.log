@@ -1,0 +1,2 @@
+'UniformCodes.exact_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]

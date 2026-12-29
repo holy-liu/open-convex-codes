@@ -1,0 +1,213 @@
+def FieldProgram.unbounded : FieldProgram.Code → Prop :=
+fun c => ∀ (M : ℝ), ∃ p, M ≤ p.1 ∧ FieldProgram.run c p [] = [1]
+def NeuralCode.Realizes : {d : ℕ} → (p : NeuralCode.Instance) → (Fin p.1 → Set (NeuralCode.Point d)) → Prop :=
+fun {d} p U =>
+  (∀ (i : Fin p.1), IsOpen (U i)) ∧
+    (∀ (i : Fin p.1), Convex ℝ (U i)) ∧
+      ∀ (W : Set (Fin p.1)), (∃ l ∈ [] :: p.2, {i | ↑i ∈ l} = W) ↔ ∃ x, ∀ (i : Fin p.1), i ∈ W ↔ x ∈ U i
+def NeuralCode.Ordinary : ℕ → NeuralCode.Instance → Prop :=
+fun d p => ∃ U, NeuralCode.Realizes p U
+def NeuralCode.Effective : ℕ → NeuralCode.Instance → Prop :=
+fun d p => ∃ c, NeuralCode.Realizes p fun i => NeuralCode.region c d ↑i
+def NeuralCode.region : Nat.Partrec.Code → (d : ℕ) → ℕ → Set (NeuralCode.Point d) :=
+fun c d i => {x | ∃ b, (c.eval (Encodable.encode (i, b))).Dom ∧ dist x (NeuralCode.center d b) < 1 / (↑b.2.2 + 1)}
+def NeuralCode.Complete2 : (NeuralCode.Instance → Prop) → Prop :=
+fun Q => NeuralCode.Sigma2 Q ∧ ∀ {α : Type} [inst : Primcodable α] (P : α → Prop), NeuralCode.Sigma2 P → P ≤₀ Q
+def NeuralCode.Complete3 : (NeuralCode.Instance → Prop) → Prop :=
+fun Q => NeuralCode.Sigma3 Q ∧ ∀ {α : Type} [inst : Primcodable α] (P : α → Prop), NeuralCode.Sigma3 P → P ≤₀ Q
+def NeuralCode.Sigma2 : {α : Type} → [Primcodable α] → (α → Prop) → Prop :=
+fun {α} [Primcodable α] P => ∃ R, ComputablePred R ∧ ∀ (x : α), P x ↔ ∃ i, ∀ (j : ℕ), R ((x, i), j)
+def NeuralCode.Sigma3 : {α : Type} → [Primcodable α] → (α → Prop) → Prop :=
+fun {α} [Primcodable α] P => ∃ R, ComputablePred R ∧ ∀ (x : α), P x ↔ ∃ i, ∀ (j : ℕ), ∃ k, R (((x, i), j), k)
+def NeuralCode.Spectrum : NeuralCode.Instance → Prop → Prop → Prop :=
+fun p A B =>
+  NeuralCode.Obstruction p ∧ ∀ (d : ℕ), (NeuralCode.Ordinary d p ↔ 3 ≤ d ∧ A) ∧ (NeuralCode.Effective d p ↔ 3 ≤ d ∧ B)
+def NeuralCode.Geometry : NeuralCode.Instance → Prop :=
+fun p =>
+  (∀ (d : ℕ), NeuralCode.Ordinary d p ↔ 3 ≤ d) ∧
+    ∀ (d : ℕ) (V : Fin p.1 → Set (NeuralCode.Point d)),
+      NeuralCode.Realizes p V → CurveSplit.DisconnectedAtoms V ∧ NeuralCode.Crossings V
+def PositiveInfo.WithOracle : (ℕ → ℕ) → ℕ → NeuralCode.Instance → Prop :=
+fun Y d p =>
+  ∃ f, TuringReducible f (PositiveInfo.answer Y) ∧ NeuralCode.Realizes p fun i => PositiveInfo.relativeRegion f d ↑i
+def NeuralCode.Branch : (List Bool → Prop) → (ℕ → Bool) → Prop :=
+fun P g => ∀ (n : ℕ), P (List.ofFn fun i => g ↑i)
+def NeuralCode.ComputesBranch : (ℕ → ℕ) → (List Bool → Prop) → Prop :=
+fun Y P => ∃ g, NeuralCode.Branch P g ∧ TuringReducible (fun n => Part.some (g n).toNat) fun n => Part.some (Y n)
+def PositiveInfo.BinaryDNR : (ℕ → ℕ) → Prop :=
+fun Y =>
+  ∃ f,
+    (∀ (i : ℕ), f i ≤ 1) ∧
+      TuringReducible (PositiveInfo.answer f) (PositiveInfo.answer Y) ∧
+        ∀ (c : Nat.Partrec.Code), f (RealDec.packN c) ∉ c.eval (RealDec.packN c)
+FieldProgram.unbounded_primitive : PrimrecPred FieldProgram.unbounded
+'FieldProgram.unbounded_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealDec.computes : SliceField.Computes RealDec.field
+'RealDec.computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealDec.extract (u : EffectiveBoard.Kit) : SliceField.Extract RealDec.field u
+'RealDec.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ConvexRecognition.both :
+  (FieldProgram.ManyTwo GridCode.Board.target ∧ ∀ d ≥ 3, FieldProgram.ManyTwo (GridCode.Board.fixed d)) ∧
+    (∀ d ≥ 3, TransferCE.Many (CEBalls.effective d)) ∧ TransferCE.Many fun z => ∃ d, CEBalls.effective d z
+'ConvexRecognition.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.both :
+  (NeuralCode.Complete2 (NeuralCode.SomeDimension NeuralCode.Ordinary) ∧
+      ∀ d ≥ 3, NeuralCode.Complete2 (NeuralCode.Ordinary d)) ∧
+    NeuralCode.Complete3 (NeuralCode.SomeDimension NeuralCode.Effective) ∧
+      ∀ d ≥ 3, NeuralCode.Complete3 (NeuralCode.Effective d)
+'NeuralCode.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.gaps :
+  (NeuralCode.PiComplete3 fun p => NeuralCode.Ordinary 3 p ∧ ¬NeuralCode.SomeDimension NeuralCode.Effective p) ∧
+    (NeuralCode.PiComplete3 fun p =>
+        NeuralCode.SomeDimension NeuralCode.Ordinary p ∧ ¬NeuralCode.SomeDimension NeuralCode.Effective p) ∧
+      ∀ d ≥ 3, NeuralCode.PiComplete3 fun p => NeuralCode.Ordinary d p ∧ ¬NeuralCode.Effective d p
+'NeuralCode.gaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.promised {P : ℕ → Prop} (p : NeuralCode.Sigma3 P) :
+  ∃ F, Computable F ∧ ∀ (x : ℕ), NeuralCode.Geometry (F x) ∧ ∀ (d : ℕ), NeuralCode.Effective d (F x) ↔ 3 ≤ d ∧ P x
+'NeuralCode.promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.simultaneous_classification {α : Type} [Primcodable α] {A B : α → Prop} :
+  (∃ F, Computable F ∧ ∀ (x : α), NeuralCode.Spectrum (F x) (A x) (B x)) ↔
+    NeuralCode.Sigma2 A ∧ NeuralCode.Sigma3 B ∧ ∀ (x : α), B x → A x
+'NeuralCode.simultaneous_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.fixed_strict {d k : ℕ} (hd : 3 ≤ d) (hk : 3 ≤ k) :
+  TuringReducible (NeuralCode.query (NeuralCode.Ordinary d)) (NeuralCode.query (NeuralCode.Effective k)) ∧
+    ¬TuringReducible (NeuralCode.query (NeuralCode.Effective k)) (NeuralCode.query (NeuralCode.Ordinary d))
+'NeuralCode.fixed_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.fixed_relative {d k : ℕ} (hd : 3 ≤ d) (hk : 3 ≤ k) :
+  NeuralCode.EnumeratedWith (NeuralCode.Ordinary d) (NeuralCode.Effective k) ∧
+    ¬∃ f,
+        TuringReducible f (NeuralCode.query (NeuralCode.Ordinary d)) ∧
+          ∀ (p : NeuralCode.Instance),
+            NeuralCode.Geometry p → ((f (Encodable.encode p)).Dom ↔ ¬NeuralCode.Effective k p)
+'NeuralCode.fixed_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.maximal_degree :
+  ∃ u,
+    NeuralCode.Geometry u ∧
+      ¬NeuralCode.SomeDimension NeuralCode.Effective u ∧
+        ∀ (Y : ℕ → ℕ),
+          (∀ (d : ℕ), PositiveInfo.WithOracle Y d u ↔ 3 ≤ d ∧ PositiveInfo.BinaryDNR Y) ∧
+            ((∃ d, PositiveInfo.WithOracle Y d u) ↔
+              ∀ (d : ℕ) (p : NeuralCode.Instance), NeuralCode.Ordinary d p → PositiveInfo.WithOracle Y d p)
+'NeuralCode.maximal_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.separation_spectrum {P T : ℕ → Prop} (p : REPred P) (t : REPred T) (dis : ∀ (j : ℕ), P j → ¬T j) :
+  ∃ q,
+    NeuralCode.Geometry q ∧ ∀ (Y : ℕ → ℕ) (d : ℕ), PositiveInfo.WithOracle Y d q ↔ 3 ≤ d ∧ NeuralCode.CanSeparate Y P T
+'NeuralCode.separation_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathCodes.closed_class {P : PathCodes.Node → Prop} (h : REPred fun L => ¬P L) (g : ∃ f, PathCodes.Path P f) :
+  ∃ q, NeuralCode.Geometry q ∧ ∀ (A : ℕ → Prop) (d : ℕ), PositiveInfo.ModelIn A d q ↔ 3 ≤ d ∧ PathCodes.HasPath A P
+'PathCodes.closed_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.path_spectrum {P : List Bool → Prop} (neg : REPred fun L => ¬P L) (ne : ∃ g, NeuralCode.Branch P g) :
+  ∃ p,
+    NeuralCode.Geometry p ∧ ∀ (Y : ℕ → ℕ) (d : ℕ), PositiveInfo.WithOracle Y d p ↔ 3 ≤ d ∧ NeuralCode.ComputesBranch Y P
+'NeuralCode.path_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+RowAvoidance.simultaneous {H W : Type} [Preorder H] [Nonempty H] [Finite W] {b : ℕ}
+  (R : H → W → RowAvoidance.supports b → Prop)
+  (lock : ∀ (q : H) (w : W) (s : RowAvoidance.supports b), R q w s → ∃ u, q ≤ u ∧ ∀ (v : H), u ≤ v → R v w s) :
+  ∃ p n,
+    ∀ (q : H),
+      p ≤ q →
+        ∀ e > n,
+          ∃ u,
+            q ≤ u ∧
+              RowAvoidance.reachable R u = RowAvoidance.reachable R p ∧
+                ∀ w ∈ RowAvoidance.reachable R p, ∃ s, R u w s ∧ e ∉ ↑s
+'RowAvoidance.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+def NeuralCode.allowedAt : ℕ → List Bool → Prop :=
+fun i L => ¬((RealDec.parseN i).eval (RealDec.packN L)).Dom
+def NeuralCode.Muchnik : (List Bool → Prop) → (List Bool → Prop) → Prop :=
+fun P Q => ∀ (g : ℕ → Bool), NeuralCode.Branch Q g → NeuralCode.ComputesBranch (fun n => (g n).toNat) P
+def NeuralCode.Easier : NeuralCode.Instance → NeuralCode.Instance → Prop :=
+fun p q => ∀ (Y : ℕ → ℕ) (d : ℕ), PositiveInfo.WithOracle Y d q → PositiveInfo.WithOracle Y d p
+def UniformCodes.Solved : PathCodes.Indexed.Family → ℕ → (ℕ → Prop) → Prop :=
+fun U e A => ∃ x, x (PathCodes.idOf []) = 1 ∧ (U.Q e).Solves x ∧ RealizationDegrees.Palette A x
+PathCodes.Indexed.family {P : ℕ → PathCodes.Node → Prop} (neg : REPred fun z => ¬P z.1 z.2) :
+  ∃ U,
+    ∀ (e : ℕ) (x : PathCodes.Vector),
+      x (PathCodes.idOf []) = 1 → ((U.Q e).Solves x ↔ PathCodes.chain (P (Nat.unpair e).1) x)
+'PathCodes.Indexed.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathCodes.Indexed.active {e : ℕ} {U : PathCodes.Indexed.Family} {A : ℕ → Prop} {x : PathCodes.Vector}
+  (p : (U.Q e).Solves x) (o : x (PathCodes.idOf []) = 1) (a : RealizationDegrees.Palette A x) :
+  ∃ C, (U.Q e).Ideal (e + 1) C ∧ RealizationDegrees.Palette A C ∧ ∀ j ≤ e, (PathCodes.Indexed.line e C j).2.1
+'PathCodes.Indexed.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+PathCodes.Indexed.repair_line {e : ℕ} {C : ℕ → PathCodes.System.Record} {U : PathCodes.Indexed.Family} {A : ℕ → Prop}
+  (v : (U.Q e).Ideal (e + 1) C) (S : Finset ℕ) (b : 6 * S.card ≤ e) :
+  ∃ D,
+    (U.Q e).Ideal (e + 1) D ∧
+      RealizationDegrees.Palette A D ∧ ∀ j ∈ S, PathCodes.Indexed.line e D j = PathCodes.Indexed.line e C j
+'PathCodes.Indexed.repair_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCodes.read_model {U : PathCodes.Indexed.Family} {A : ℕ → Prop} {u : PairBoard.Device (PathCodes.Indexed.tests U)}
+  {s : GridCode.Board.Size u.k} {S : GridCode.Pen.TestSet} {e d : ℕ} [Fintype u.T] (pr : RationalSetup.Prepared s S)
+  (C : Set (FullImage.Joint u.J u.T S e)) (h : PositiveInfo.ModelIn A d (ExactRequest.emit (u.board s S) e C)) :
+  UniformCodes.Solved U e A
+'UniformCodes.read_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCodes.choose_background {U : PathCodes.Indexed.Family} (u : PairBoard.Device (PathCodes.Indexed.tests U))
+  (s : GridCode.Board.Size u.k) (S : GridCode.Pen.TestSet) (f : GridCode.Board.Slice.Tri → GridCode.Pen.Large) :
+  ∃ p N,
+    ∀ e > N,
+      ∀ n ≥ p.low,
+        ∃ q,
+          p ≤ q ∧
+            (∀ i ≤ LocalReadout.budget n, ↑q.B i = ↑p.B i) ∧
+              ∀ w ∈ UniformCodes.alphabet u s S f p, UniformCodes.quietSet u s S f e n (↑q.B) w
+'UniformCodes.choose_background' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCodes.exact_outer {U : PathCodes.Indexed.Family} {e : ℕ} (u : PairBoard.Device (PathCodes.Indexed.tests U))
+  (s : GridCode.Board.Size u.k) (S : GridCode.Pen.TestSet) (f : GridCode.Board.Slice.Tri → GridCode.Pen.Large)
+  {p q : UniformCodes.Hist U} {N : ℕ} (ok : UniformCodes.GoodLayer u S p N e) (pq : p ≤ q)
+  (save : ∀ w ∈ UniformCodes.alphabet u s S f p, UniformCodes.quietSet u s S f e (PathCodes.Indexed.radius e) (↑q.B) w)
+  {C : ℕ → PathCodes.System.Record} (c : (U.Q e).Ideal (e + 1) C)
+  (a : UniformCodes.Enabled (UniformCodes.patch (↑q.B) e C) e) :
+  have b := UniformCodes.make u ⋯ ⋯ a;
+  FullImage.small s S 0 f b 0 '' (FullImage.box f (PathCodes.Indexed.radius e))ᶜ = UniformCodes.alphabet u s S f p
+'UniformCodes.exact_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCodes.algorithm {U : PathCodes.Indexed.Family} (u : PairBoard.Device (PathCodes.Indexed.tests U))
+  {s : GridCode.Board.Size u.k} {S : GridCode.Pen.TestSet} {D : GridCode.Board.Slice.Dirs} {R : ℝ} [Fintype u.T]
+  (q : RationalSetup.Prepared s S) (hd : D ∈ RationalSetup.pts) (hr : R ∈ RationalSetup.pts) (p : UniformCodes.Hist U) :
+  Computable (UniformCodes.output u s S D R p)
+'UniformCodes.algorithm' depends on axioms: [propext, Classical.choice, Quot.sound]
+UniformCodes.path_table {P : ℕ → List Bool → Prop} (neg : REPred fun z => ¬P z.1 z.2) :
+  ∃ F,
+    Computable F ∧
+      ∀ (x : ℕ),
+        CurveSplit.Rigid (F x) ∧
+          ∀ (A : ℕ → Prop) (d : ℕ), PositiveInfo.ModelIn A d (F x) ↔ 3 ≤ d ∧ PathCodes.HasPath A (P x)
+'UniformCodes.path_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.unrestricted_spectrum {P : ℕ → List Bool → Prop} (neg : REPred fun z => ¬P z.1 z.2) :
+  ∃ F,
+    Computable F ∧
+      ∀ (x : ℕ),
+        ((∃ g, NeuralCode.Branch (P x) g) → NeuralCode.Geometry (F x)) ∧
+          (∀ (d : ℕ), NeuralCode.Ordinary d (F x) ↔ 3 ≤ d ∧ ∃ g, NeuralCode.Branch (P x) g) ∧
+            ∀ (Y : ℕ → ℕ) (d : ℕ), PositiveInfo.WithOracle Y d (F x) ↔ 3 ≤ d ∧ NeuralCode.ComputesBranch Y (P x)
+'NeuralCode.unrestricted_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.uniform_path_spectrum :
+  ∃ F,
+    Computable F ∧
+      ∀ (i : ℕ),
+        ((∃ g, NeuralCode.Branch (NeuralCode.allowedAt i) g) → NeuralCode.Geometry (F i)) ∧
+          (∀ (d : ℕ), NeuralCode.Ordinary d (F i) ↔ 3 ≤ d ∧ ∃ g, NeuralCode.Branch (NeuralCode.allowedAt i) g) ∧
+            (∀ (d : ℕ),
+                NeuralCode.Effective d (F i) ↔
+                  3 ≤ d ∧ NeuralCode.ComputesBranch (fun x => 0) (NeuralCode.allowedAt i)) ∧
+              ∀ (Y : ℕ → ℕ) (d : ℕ),
+                PositiveInfo.WithOracle Y d (F i) ↔ 3 ≤ d ∧ NeuralCode.ComputesBranch Y (NeuralCode.allowedAt i)
+'NeuralCode.uniform_path_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.indices_of_family {P : ℕ → List Bool → Prop} (neg : REPred fun z => ¬P z.1 z.2) :
+  ∃ j, Primrec j ∧ ∀ (x : ℕ), NeuralCode.allowedAt (j x) = P x
+'NeuralCode.indices_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.index_of_class {P : List Bool → Prop} (neg : REPred fun L => ¬P L) : ∃ i, NeuralCode.allowedAt i = P
+'NeuralCode.index_of_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.uniform_order :
+  ∃ F,
+    Computable F ∧
+      (∀ (i : ℕ) (Y : ℕ → ℕ) (d : ℕ),
+          PositiveInfo.WithOracle Y d (F i) ↔ 3 ≤ d ∧ NeuralCode.ComputesBranch Y (NeuralCode.allowedAt i)) ∧
+        ∀ (i j : ℕ),
+          NeuralCode.Muchnik (NeuralCode.allowedAt i) (NeuralCode.allowedAt j) ↔ NeuralCode.Easier (F i) (F j)
+'NeuralCode.uniform_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+NeuralCode.unbounded_on_full {F : ℕ → NeuralCode.Instance} (c : Computable F)
+  (t :
+    ∀ (i : ℕ),
+      (∃ g, NeuralCode.Branch (NeuralCode.allowedAt i) g) →
+        (NeuralCode.Effective 3 (F i) ↔ NeuralCode.ComputesBranch (fun x => 0) (NeuralCode.allowedAt i)))
+  (N : ℕ) : ∃ i, (∀ (L : List Bool), NeuralCode.allowedAt i L) ∧ N < (F i).1
+'NeuralCode.unbounded_on_full' depends on axioms: [propext, Classical.choice, Quot.sound]

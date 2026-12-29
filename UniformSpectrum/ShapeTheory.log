@@ -1,0 +1,2 @@
+'RealDec.Shape.opened' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Shape.convex' depends on axioms: [propext, Classical.choice, Quot.sound]

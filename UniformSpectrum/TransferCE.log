@@ -1,0 +1,3 @@
+'TransferCE.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferCE.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferCE.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

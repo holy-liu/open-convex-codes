@@ -1,0 +1,2 @@
+'LocalSamples.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSamples.point' depends on axioms: [propext, Classical.choice, Quot.sound]

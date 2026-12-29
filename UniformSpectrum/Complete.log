@@ -1,0 +1,13 @@
+'RatTest.matrix_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RatTest.matrix_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RatTest.upper_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RatTest.upper_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_neural_code_convexity_decidable.fixed_sigma_two_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_neural_code_convexity_decidable.three_sigma_two_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OMA.S_neural_code_convexity_decidable.unrestricted_sigma_two_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

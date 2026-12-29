@@ -1,0 +1,2 @@
+'CurveSplit.Split.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveSplit.Split.common' depends on axioms: [propext, Classical.choice, Quot.sound]

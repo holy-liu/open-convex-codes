@@ -1,0 +1,3 @@
+'RealDec.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.Semialgebraic.described' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.semialgebraic_effective' depends on axioms: [propext, Classical.choice, Quot.sound]

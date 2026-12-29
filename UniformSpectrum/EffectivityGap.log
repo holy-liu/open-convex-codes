@@ -1,0 +1,6 @@
+'ConvexRecognition.promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.gap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.gap_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.gap_unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConvexRecognition.no_two_extension' depends on axioms: [propext, Classical.choice, Quot.sound]

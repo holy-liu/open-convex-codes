@@ -1,0 +1,3 @@
+'EffectiveBoard.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveBoard.Kit.from_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EffectiveBoard.Kit.hidden' depends on axioms: [propext, Classical.choice, Quot.sound]

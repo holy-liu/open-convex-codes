@@ -1,0 +1,5 @@
+'NeuralCode.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.promised' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.geometric_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.geometric_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.neither_samples_nor_trace' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'CurveSplit.Swap.off_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveSplit.Swap.accumulate' depends on axioms: [propext, Classical.choice, Quot.sound]

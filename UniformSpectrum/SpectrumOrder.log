@@ -1,0 +1,4 @@
+'NeuralCode.indices_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.index_of_class' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.uniform_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.unbounded_on_full' depends on axioms: [propext, Classical.choice, Quot.sound]

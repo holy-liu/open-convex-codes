@@ -1,0 +1,3 @@
+'PairBoard.device' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBoard.Device.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairBoard.Device.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]

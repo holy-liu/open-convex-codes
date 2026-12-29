@@ -1,0 +1,2 @@
+'RealDec.RingData.up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealDec.RingData.pol_diff' depends on axioms: [propext, Classical.choice, Quot.sound]

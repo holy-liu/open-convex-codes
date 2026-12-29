@@ -1,0 +1,2 @@
+'PathCodes.System.render_palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCodes.System.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]

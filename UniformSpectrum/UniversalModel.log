@@ -1,0 +1,3 @@
+'PositiveInfo.ChoicePower.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.universal_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.hardest' depends on axioms: [propext, Classical.choice, Quot.sound]

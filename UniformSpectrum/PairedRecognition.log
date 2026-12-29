@@ -1,0 +1,2 @@
+'NeuralCode.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.simultaneous_classification' depends on axioms: [propext, Classical.choice, Quot.sound]

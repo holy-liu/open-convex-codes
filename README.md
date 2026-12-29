@@ -2,11 +2,21 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## A uniform index theorem
+
+[Third paper](UniformSpectrum/Uniformity.md) · [Six additional Lean modules](UniformSpectrum/README.md) · [Statement and axiom audit](UniformSpectrum/ReviewUniform.log) · [Complete archive](UniformSpectrum.zip) · [SHA-256](UniformSpectrum.zip.sha256)
+
+[One total computable function](UniformSpectrum/UniformSpectrum.lean) takes any index for a list of forbidden binary prefixes to a single exact finite neural code. For every oracle and every dimension at least three, the oracle can present a realization exactly when it computes an infinite sequence avoiding all forbidden prefixes. An empty class produces a code with no ordinary realization in any dimension.
+
+[Comparison and size](UniformSpectrum/SpectrumOrder.lean) proves that the construction preserves and reflects Muchnik reducibility. Even on indices forbidding no strings, any selector satisfying the weaker computable-oracle specification on nonempty classes must use unboundedly many labels. The existence proof fixes a background, a finite exterior table and a padding constant. Extracting an executable generator remains open in this release.
+
+## Recognition and individual spectra
+
 [Recognition paper](RealDecision/Recognition.md) · [Realization spectra paper](RealDecision/PathSpectra.md) · [Lean proofs and reproduction instructions](RealDecision/README.md) · [Download](RealDecision.zip) · [SHA-256](RealDecision.zip.sha256)
 
 The [definitions](RealDecision/RecognitionTypes.lean) and [main theorems](RealDecision/MainTheorems.lean) give the two classifications. The [simultaneous theorem](RealDecision/PairedRecognition.lean) characterizes which pairs of predicates one computable map can encode. The new [arithmetic, evaluation and extraction proofs](RealDecision/ConvexRecognition.lean) discharge all three assumptions of the Arithmetic release.
 
-[The spectrum theorem](RealDecision/PathSpectrum.lean) associates one finite code to each nonempty effectively closed class of binary sequences. In every dimension at least three, an oracle can present a realization precisely when it computes a member of the class. This proof leaves open the construction of a uniform computable selector from indices of classes.
+[The spectrum theorem](RealDecision/PathSpectrum.lean) associates one finite code to each nonempty effectively closed class of binary sequences. In every dimension at least three, an oracle can present a realization precisely when it computes a member of the class. The uniform construction above resolves the remaining index question.
 
 The release adds 132 Lean proof modules. The [joint audit](RealDecision/ReviewComplete.log) displays the statements and axiom reports for 15 results. The two English manuscripts are research drafts. The original LeftToSolve decision problem and the additional local checks are documented [separately](Submission.md).
 

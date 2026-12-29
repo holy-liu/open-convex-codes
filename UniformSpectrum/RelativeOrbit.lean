@@ -1,0 +1,129 @@
+import RelativeForms
+import CurveNames
+
+/-! # Relative projective charts and uniform names along a live row
+
+A positive scale common to the four forms cancels under projection.
+The coefficients, but not that scale, are recovered from finite evidence.
+-/
+open GridCode GridCode.Board GridCode.Pen DenseOrbit SliceField
+open EffectiveBoard TransferCE RealDec
+open scoped Classical
+noncomputable section
+namespace PositiveInfo
+variable {A : ℕ → Prop}
+
+theorem quadratic (e l : ℕ) {x y z : ℝ} (a : x ∈ relativeField A)
+    (b : y ∈ relativeField A) (c : z ∈ relativeField A) :
+    Named A (fun j => x + ((Kit.index e j l:ℝ) - 1) * y +
+      ((Kit.index e j l:ℝ)^2 - 1) * z) := by
+  have v := Named.nat (A := A) (index_pr e l)
+  simpa only [sq] using ((scalar a).add ((v.sub Named.one).mul (scalar b))).add
+    (((v.mul v).sub Named.one).mul (scalar c))
+
+theorem evaluate (m e l : ℕ) (p : Vect m) (hp : p ∈ vectors (relativeField A) m)
+    (a : Vect m) (ha : a ∈ vectors (relativeField A) m)
+    (b : Vect m) (hb : b ∈ vectors (relativeField A) m)
+    (pos : ∀ j, 0 < (curve e l p a b j).2) :
+    Coordinates A (fun j => Drawing.down (curve e l p a b j)) := by
+  have s : Named A (fun j => (curve e l p a b j).2) := quadratic e l hp.2 ha.2 hb.2
+  intro i
+  have t : Named A (fun j => (curve e l p a b j).1 i) :=
+    quadratic e l (hp.1 i) (ha.1 i) (hb.1 i)
+  exact (s.inv (fun j => (pos j).ne')).mul t
+
+section
+variable {d e : ℕ} {S : TestSet} (u : Kit) {s : Size u.k}
+variable (b : Drawing (tailSpec s S u.law 0 u.bad) e (QuantCover.Lattice.Space d))
+
+structure ChartData (A : ℕ → Prop) (Q : Set (Vect d)) : Prop where
+  dense : ∀ i : Shift, DenseOn Q (fun y => i.qq s.n (project b.plain.dev y))
+  closed : ∀ i : Shift, ClosedPair Q b.plain.dev (i.rr s.m) i.ww
+  unit : ∀ i : Shift, ∀ x ∈ Q, 0 < i.tt (project b.plain.dev x) →
+    (i.tt (project b.plain.dev x))⁻¹ • x ∈ Q
+  seed : ∀ O : Set (Vect d), IsOpen O → ∀ x ∈ O, project b.plain.dev x = (1,1,1,0) →
+    ∃ y ∈ O, y ∈ Q ∧ project b.plain.dev y = (1,1,1,0)
+  evaluate : ∀ p ∈ Q, ∀ a ∈ Q, ∀ x ∈ Q, ∀ y ∈ Q, ∀ t : ℕ,
+    let v := fun j => let m := (Kit.index e j t : ℝ)
+                      p + (m-1) • (a+x) + (m^2-1) • (a+y)
+    (∀ j, 0 < (v j).2) → Coordinates A (fun j => Drawing.down (v j))
+
+theorem access (R : Ready s S)
+    (focus : ∀ i : Shift, Focused S i.tt i.ww (i.rr s.m) (i.qq s.n))
+    {Q : Set (Vect d)} (a : ChartData u b A Q) :
+    ∃ w : World s S u.law b.plain.dev b.plain.pane, w.l.frame.vy ∈ b.zone ∧
+      ∀ t, Coordinates A (fun j => Drawing.down (w.a.X (Kit.index e j t))) := by
+  obtain ⟨l,anch,v⟩ := dense_lifts focus a.dense a.closed b.plain.profiles b.plain.bright
+  have mem (i : Shift) : l.site i ∈ Q := by
+    obtain ⟨z,hz,p⟩ := v i
+    have val : i.tt (project b.plain.dev (z • l.site i)) = z := by
+      rw [show project b.plain.dev (z • l.site i) = z • project b.plain.dev (l.site i)
+        by simp [project],l.exact_site,map_smul,smul_eq_mul]
+      cases i <;> simp [Shift.tt,Shift.point]
+    have h := a.unit i _ p (val.symm ▸ hz)
+    rwa [val,inv_smul_smul₀ hz.ne'] at h
+  have op := b.plain.present.cone carrier .base
+  obtain ⟨x⟩ := Pen.seed b.plain.profiles R.xw R.yw R.z l op (b.plain.signs R)
+  obtain ⟨y,hy,qy,z⟩ := a.seed _ op.op x.p x.start
+    (show project b.plain.dev x.p = (1,1,1,0) from
+      Prod.ext x.x (Prod.ext x.y (Prod.ext x.w x.z)))
+  let start : GridCode.Seed l.frame (b.plain.pane carrier .base) :=
+    ⟨y,hy,congrArg X z,congrArg Y z,congrArg W z,congrArg Z z⟩
+  let w : World s S u.law b.plain.dev b.plain.pane := ⟨R,b.plain.present,l,start⟩
+  have center : w.l.frame.vy ∈ b.zone := b.openZone.add
+    (b.center_in (anch .base) (Or.inl rfl)) (b.center_in (anch .sy) (Or.inr rfl))
+  refine ⟨w,center,fun t => a.evaluate y qy _ (mem .base) _ (mem .sx) _ (mem .sy) t ?_⟩
+  intro j
+  have reach : Reach u.k (Kit.index e j t) := by
+    rw [← u.coordinate]
+    exact Tape.addr_reach _ _
+  exact (b.plain.present.inside _ _ (w.inside reach)).1
+
+
+end
+
+variable {m e : ℕ} {u : Kit} {s : Size u.k} {S : TestSet}
+  {b : Drawing (TransferCE.spec u s S) e (RSpace m)}
+
+theorem chartData {t : ℝ} (ht : 0 < t) (a : Axes (relativeField A) (scaled (relativeField A) m t) b.plain.dev)
+     : ChartData u b A (scaled (relativeField A) m t) := by
+  have v := scaledStable (relativeField A) m ht.ne'
+  have h := fun i => a.shifts i s.m s.n
+  refine ⟨fun i => denseOn v (h i).2.2.1,
+    fun i => pairClosed v (h i).1 (h i).2.1,
+    fun i x hx _ => v.scale ((relativeField A).inv_mem ((h i).2.2.2 x hx)) hx,start v a,?_⟩
+  rintro _ ⟨p,hp,rfl⟩ _ ⟨w,hw,rfl⟩ _ ⟨x,hx,rfl⟩ _ ⟨y,hy,rfl⟩ l
+  let q := curve e l p (w+x) (w+y)
+  let r := fun j => let n := (Kit.index e j l : ℝ)
+                    t • p + (n-1) • (t • w+t • x) + (n^2-1) • (t • w+t • y)
+  have eq (j) : r j = t • q j := by
+    simp only [r,q,curve,smul_add,smul_comm t]
+  change (∀ j, 0 < (r j).2) → Coordinates A (fun j => Drawing.down (r j))
+  intro pos
+  have good (j) : 0 < (q j).2 := by
+    have z := pos j
+    rw [eq] at z
+    exact pos_of_mul_pos_right (show 0 < t*(q j).2 from z) ht.le
+  have h0 := stable (relativeField A) m
+  have z := evaluate (A := A) m e l p hp _ (h0.add hw hx) _ (h0.add hw hy) good
+  have down : (fun j => Drawing.down (r j)) = (fun j => Drawing.down (q j)) :=
+    funext fun j => by rw [eq,unscale ht.ne']
+  rw [down]
+  exact z
+
+
+theorem orbit (pr : RationalSetup.Prepared s S) (h : Presented A b) :
+    ∃ w : World s S u.law b.plain.dev b.plain.pane, w.l.frame.vy ∈ b.zone ∧
+      ∀ t, Coordinates A (fun j => Drawing.down (w.a.X (Kit.index e j t))) := by
+  have pf := b.plain.profiles
+  obtain ⟨l⟩ := pr.ready.lifts _ _ pf b.plain.bright
+  obtain ⟨p,rp,hp⟩ := rationalPoint pf pr.layout
+  have uniq := Seven.seven pf pr.layout l hp
+  obtain ⟨q,hq⟩ := uniq.exists
+  have c := recover_table h rp uniq hq
+  obtain ⟨t,pos,axes⟩ := coefficients pf pr.layout l hp hq c
+  exact access u b pr.ready pr.focus (chartData pos axes)
+
+#print axioms orbit
+end PositiveInfo
+end

@@ -1,0 +1,2 @@
+'PositiveInfo.force_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInfo.universal_instance' depends on axioms: [propext, Classical.choice, Quot.sound]

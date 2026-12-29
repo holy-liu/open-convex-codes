@@ -1,0 +1,3 @@
+'UniformCodes.path_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.unrestricted_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.uniform_path_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
