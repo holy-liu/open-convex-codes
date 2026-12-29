@@ -1,0 +1,5 @@
+'ModeChange.undo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.roundtrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.move_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.root_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.move_pr' depends on axioms: [propext, Classical.choice, Quot.sound]

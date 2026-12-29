@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Reversible changes of dimension
+
+[English proof](Joint/Isomorphism.md) · [Coherent maps](Joint/CoherentRecognition.lean) · [Quotient isomorphisms](Joint/RecognitionIso.lean) · [Build instructions](Joint/README.md)
+
+A single primitive recursive function implements bijections between the recognition problems in any fixed dimensions at least three and the unrestricted problem. Each bijection preserves ordinary and effective recognition together. The inverse swaps the parameters. The maps compose exactly, both on literal lists and on the quotient by incidence equivalence. The result concerns existence of reversible changes of input, with fixed choices inherited from the ordinary reduction.
+
 ## Primitive recursive embeddings for both recognition problems
 
 [English proof](Joint/PrimitivePair.md) · [Strict growth after reduction](Joint/PrimitivePair.lean) · [Dimension as input](Joint/RecognitionMode.lean) · [Build instructions](Joint/README.md)

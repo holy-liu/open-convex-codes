@@ -1,0 +1,5 @@
+'ModeChange.upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.pushes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.fixed_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.root_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ModeChange.toggle' depends on axioms: [propext, Classical.choice, Quot.sound]

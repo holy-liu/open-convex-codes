@@ -133,7 +133,12 @@ MODULES = [
   "PrimitiveWords",
   "PositiveReduction",
   "PrimitivePair",
-  "RecognitionMode"
+  "RecognitionMode",
+  "CodeCanonical",
+  "AlternatingChain",
+  "InvertRecognition",
+  "CoherentRecognition",
+  "RecognitionIso"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
