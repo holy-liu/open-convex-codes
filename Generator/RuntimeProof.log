@@ -1,0 +1,8 @@
+'NC.runtime_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NC.route_eq' depends on axioms: [propext, Quot.sound]
+'NC.runtime_stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NC.runtime_negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NC.repeat_parse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NC.assemble_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NC.layer_eq' does not depend on any axioms
+'NC.padded' depends on axioms: [propext, Classical.choice, Quot.sound]

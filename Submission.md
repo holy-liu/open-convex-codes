@@ -47,3 +47,7 @@ The [new package](RealDecision/README.md) adds 132 Lean modules and discharges t
 ## Uniform index theorem
 
 The [third paper](UniformSpectrum/Uniformity.md) accompanies [six additional modules](UniformSpectrum/README.md). See [UniformSpectrum](UniformSpectrum/UniformSpectrum.lean) for the total computable map and [SpectrumOrder](UniformSpectrum/SpectrumOrder.lean) for the lower bound. The [joint log](UniformSpectrum/ReviewUniform.log) covers 29 selected results. These are supplementary local proofs. The original platform verdict covers the merged undecidability proof.
+
+## Finite observations and executable cases
+
+The [research note](Generator/Extraction.md) and [12 new modules](Generator/README.md) give a finite observation criterion, an increasing sequence of exterior tables and a [runnable Lean program](Generator/Neural.lean). [RuntimeProof](Generator/RuntimeProof.lean) verifies the executable functions. The full spectrum is computed exactly for binary safety automata. For arbitrary indices, a finite-stage rejection certifies emptiness. The general one-shot executable selector remains open. The original LeftToSolve verdict does not extend to these supplementary results.

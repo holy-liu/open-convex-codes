@@ -2,6 +2,14 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Finite observations and a runnable generator
+
+[Research note](Generator/Extraction.md) · [Run instructions](Generator/README.md) · [Standalone Lean program](Generator/Neural.lean) · [Verification](Generator/RuntimeProof.lean) · [Examples](Generator/examples.json) · [Download](Generator.zip) · [SHA-256](Generator.zip.sha256)
+
+The generator gives an exact code for a binary safety automaton. For an arbitrary program it can certify emptiness at a finite stage. A surviving stage is inconclusive. The [counterexample](Generator/StageSearch.lean) shows why this approximation can miss the oracle spectrum.
+
+The [local certificate](Generator/LocalCertificate.lean) and [exterior test](Generator/ExteriorCertificate.lean) allow every inactive row to be blank. The [increasing-table theorem](Generator/IncreasingTables.lean) bounds the number of strict updates by the number of possible compressed exterior words. It leaves the last update time unknown. The [threshold obstruction](Generator/RowBarrier.lean) concerns the abstract observation problem. Computing a final table for the fixed universal device and implementing the full unrestricted selector remain open here.
+
 ## A uniform index theorem
 
 [Third paper](UniformSpectrum/Uniformity.md) · [Six additional Lean modules](UniformSpectrum/README.md) · [Statement and axiom audit](UniformSpectrum/ReviewUniform.log) · [Complete archive](UniformSpectrum.zip) · [SHA-256](UniformSpectrum.zip.sha256)

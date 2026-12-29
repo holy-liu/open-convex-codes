@@ -1,0 +1,5 @@
+'UniformCodes.form_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.stabilized_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.chain_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]

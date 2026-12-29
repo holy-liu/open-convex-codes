@@ -1,0 +1,2 @@
+'UniformCodes.from_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.complete_cert' depends on axioms: [propext, Classical.choice, Quot.sound]

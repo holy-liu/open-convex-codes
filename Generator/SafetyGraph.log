@@ -1,0 +1,3 @@
+'NeuralCode.Generator.route_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.Generator.graph_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.Generator.graph_index' depends on axioms: [propext, Classical.choice, Quot.sound]

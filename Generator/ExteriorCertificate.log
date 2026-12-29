@@ -1,0 +1,7 @@
+'LocalSamples.colour_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSamples.reads_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.maximal_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.limit_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.relax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.relaxed_best' depends on axioms: [propext, Classical.choice, Quot.sound]

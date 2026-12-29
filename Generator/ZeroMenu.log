@@ -1,0 +1,3 @@
+'UniformCodes.menu_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'UniformCodes.option_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NeuralCode.finite_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
