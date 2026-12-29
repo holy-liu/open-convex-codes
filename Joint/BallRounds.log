@@ -1,0 +1,4 @@
+'BallNet.glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.adequate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.ordinary_grid' depends on axioms: [propext, Classical.choice, Quot.sound]

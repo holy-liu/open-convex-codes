@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Rational grids for arbitrary codes and dimensions
+
+[English proof](Joint/RationalGrids.md) · [Finite grid tests](Joint/BallGrid.lean) · [Margins](Joint/BallRounds.lean) · [Binary paths](Joint/BallPrefixes.lean)
+
+A uniform primitive recursive predicate on binary prefixes describes ordinary realizations in a specified dimension. Two natural parameters fix the meshes. Passing all rounds gives the actual open convex sets. In the converse direction a finite set of verified positive observations suffices at each step.
+
 ## One exact code for a countable union
 
 [English proof](Joint/CountableUnion.md) · [Program transformation](Joint/ColumnReader.lean) · [Full spectrum](Joint/UnionCompiler.lean) · [Primitive recursion](Joint/PrimitiveUnion.lean)

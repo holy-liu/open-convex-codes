@@ -160,7 +160,14 @@ MODULES = [
   "ColumnPrefixes",
   "UnionCompiler",
   "PrimitiveMotion",
-  "PrimitiveUnion"
+  "PrimitiveUnion",
+  "BallNets",
+  "BallMargins",
+  "BallGrid",
+  "BallRounds",
+  "BallDistances",
+  "BallChecks",
+  "BallPrefixes"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

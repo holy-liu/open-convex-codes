@@ -14,6 +14,10 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Rational grids for arbitrary inputs
+
+[The grid criterion](RationalGrids.md) works in either direction for an arbitrary input code and dimension. A primitive recursive test on finite bit strings characterizes ordinary realizability by the existence of two natural numbers and a path. The two geometric checks propagate positive marks forward, and a third check retains exact witnesses by compactness. See [the finite predicate](BallPrefixes.lean) and [the margin argument](BallRounds.lean).
+
 ## Effective countable unions
 
 [UnionCompiler.generate](UnionCompiler.lean) takes the number of one program on pairs consisting of a column and an encoded prefix. It gives **one** exact code for the union of all the indicated effectively closed classes. Ordinary, effective and relative models in dimensions at least three correspond respectively to a path in some column, a computable path in some column and an oracle-computable path in some column. [English proof](CountableUnion.md) · [Primitive recursion of the ordered output](PrimitiveUnion.lean)
@@ -89,7 +93,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 154 proof modules in this directory, their compilation and kernel replay logs, and 633 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 161 proof modules in this directory, their compilation and kernel replay logs, and 670 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -98,7 +102,7 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 326 modules from sources in a temporary directory, one at a time. It replays all 154 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 333 modules from sources in a temporary directory, one at a time. It replays all 161 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 

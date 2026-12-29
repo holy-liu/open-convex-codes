@@ -1,0 +1,4 @@
+'BallNet.grid_fine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.Valid.convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.Valid.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]

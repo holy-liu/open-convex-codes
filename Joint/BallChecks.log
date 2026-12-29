@@ -1,0 +1,4 @@
+'BallNet.extra_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.seen_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.forward_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.retain_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
