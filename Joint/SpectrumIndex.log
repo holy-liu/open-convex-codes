@@ -1,0 +1,8 @@
+'SpectrumIndex.indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.grid_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.Represents.computes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumIndex.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]

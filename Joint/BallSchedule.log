@@ -1,0 +1,7 @@
+'BallNet.Tracks.honest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.Tracks.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.latest_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.Tracks.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.record_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.oracle_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.effective_branch' depends on axioms: [propext, Classical.choice, Quot.sound]

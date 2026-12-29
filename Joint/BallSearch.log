@@ -1,0 +1,3 @@
+'BallNet.Value.graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BallNet.Value.search' depends on axioms: [propext, Quot.sound]
+'BallNet.chain' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Classification of realization spectra
+
+[English proof](Joint/RealizationSpectra.md) · [Classification and uniform transformation](Joint/SpectrumIndex.lean) · [Oracle construction](Joint/BallSchedule.lean)
+
+For any fixed dimension at least three, and also when any dimension is allowed, the possible sets of oracles that can enumerate an open convex realization are **exactly the upward Turing closures of effective $F_\sigma$ subsets of Cantor space**. One primitive recursive transformation converts any dimension and code into an index for such a set, preserving ordinary, effective and all oracle answers. It uses a fixed program obtained by an existence proof. The finite constants used in the oracle search can depend on the original model.
+
 ## Rational grids for arbitrary codes and dimensions
 
 [English proof](Joint/RationalGrids.md) · [Finite grid tests](Joint/BallGrid.lean) · [Margins](Joint/BallRounds.lean) · [Binary paths](Joint/BallPrefixes.lean)

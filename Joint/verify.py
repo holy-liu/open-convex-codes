@@ -167,7 +167,11 @@ MODULES = [
   "BallRounds",
   "BallDistances",
   "BallChecks",
-  "BallPrefixes"
+  "BallPrefixes",
+  "BallEnumeration",
+  "BallSearch",
+  "BallSchedule",
+  "SpectrumIndex"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
