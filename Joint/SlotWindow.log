@@ -1,0 +1,6 @@
+'SlotCount.address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.linear_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

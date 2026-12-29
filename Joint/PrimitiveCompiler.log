@@ -1,0 +1,7 @@
+'TracePR.Fibers.map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TracePR.Fibers.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.Primitive.blank_visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.background_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.output_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.generate_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.primitive_verified' depends on axioms: [propext, Classical.choice, Quot.sound]

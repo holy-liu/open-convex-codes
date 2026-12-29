@@ -2,6 +2,14 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## An executable compiler with a recoverable variant
+
+[Generation theorem](Joint/Generation.md) · [Primitive recursion](Joint/Primitive.md) · [Row and column estimates](Joint/SlotWindow.md) · [Recovery after relabeling](Joint/Recovery.md) · [Run and verify](Joint/README.md) · [Archive](Joint.zip)
+
+Given an index enumerating forbidden binary prefixes by halting, [the compiler](Joint/ExecutableBoard.lean) returns **one finite exact code**. Its ordinary, effective and oracle-relative realization predicates recover nonemptiness, a computable path and a path computable from the oracle, respectively, in every dimension at least three. Lower dimensions are excluded. The [primitive recursive specification](Joint/PrimitiveCompiler.lean) includes the empty input class and the forced geometry for nonempty classes.
+
+[Changing the padding](Joint/RecoverableCompiler.lean) makes the number of distinct columns strictly increasing in the input index. This gives a primitive recursive inverse even after relabeling or repeating rows and columns. [Membership in this family](Joint/OrbitRecognition.lean) up to that equivalence is primitive recursive. Both distinct row and column counts have quadratic order in the integer index. The constants are extremely large. The recorded examples exercise finite stages and certified shortcuts. No complete general-case table has been materialized.
+
 ## Uniform separation of presentations
 
 [English proof](Joint/UniformSeparation.md) · [Uniform theorem](Joint/UniversalGrowth.lean) · [Counting argument](Joint/UniformEscape.lean)
@@ -18,7 +26,7 @@ For each fixed nonempty class, even fixing the predicate on **every finite word*
 
 [English proof](Joint/Joint.md) · [Lean guide](Joint/README.md) · [Exact exterior](Joint/EffectiveExterior.lean) · [Concrete output theorem](Joint/ExplicitSpectrum.lean) · [Archive](Joint.zip) · [SHA-256](Joint.zip.sha256)
 
-A relay board permits a finite test of all exterior words. One extension realizes all the accepted words while keeping any prescribed finite prefix. The [uniform spectrum theorem for this board](Joint/RawSpectrum.lean) works for every input, including an empty class. The release also gives an explicit path machine and [executable real tests](Joint/ArithmeticTests.lean). Its concrete incidence-list theorem still takes a calibrated chart, a stability proof and a faithful printout.
+A relay board permits a finite test of all exterior words. One extension realizes all the accepted words while keeping any prescribed finite prefix. The [uniform spectrum theorem for this board](Joint/RawSpectrum.lean) works for every input, including an empty class. The release also gives an explicit path machine and [executable real tests](Joint/ArithmeticTests.lean). The [executable assembly](Joint/ExactGeneration.lean) supplies the calibrated chart, stability proof and faithful printout required by the incidence-list theorem.
 
 ## Stopping times and recoding
 
@@ -32,7 +40,7 @@ A fixed refinement of the observation device can encode halting in the final ext
 
 The generator gives an exact code for a binary safety automaton. For an arbitrary program it can certify emptiness at a finite stage. A surviving stage is inconclusive. The [counterexample](Generator/StageSearch.lean) shows why this approximation can miss the oracle spectrum.
 
-The [local certificate](Generator/LocalCertificate.lean) and [exterior test](Generator/ExteriorCertificate.lean) allow every inactive row to be blank. The [increasing-table theorem](Generator/IncreasingTables.lean) bounds the number of strict updates by the number of possible compressed exterior words. It leaves the last update time unknown. The [threshold obstruction](Generator/RowBarrier.lean) concerns the abstract observation problem. Computing a final table for the fixed universal device and implementing the full unrestricted selector remain open here.
+The [local certificate](Generator/LocalCertificate.lean) and [exterior test](Generator/ExteriorCertificate.lean) allow every inactive row to be blank. The [increasing-table theorem](Generator/IncreasingTables.lean) bounds the number of strict updates by the number of possible compressed exterior words. It leaves the last update time unknown. The [threshold obstruction](Generator/RowBarrier.lean) concerns the abstract observation problem. This stage left the final table for its fixed device undetermined. The [joint exterior construction](Joint/Joint.md) uses a different board to obtain an unrestricted selector.
 
 ## A uniform index theorem
 
@@ -40,7 +48,7 @@ The [local certificate](Generator/LocalCertificate.lean) and [exterior test](Gen
 
 [One total computable function](UniformSpectrum/UniformSpectrum.lean) takes any index for a list of forbidden binary prefixes to a single exact finite neural code. For every oracle and every dimension at least three, the oracle can present a realization exactly when it computes an infinite sequence avoiding all forbidden prefixes. An empty class produces a code with no ordinary realization in any dimension.
 
-[Comparison and size](UniformSpectrum/SpectrumOrder.lean) proves that the construction preserves and reflects Muchnik reducibility. Even on indices forbidding no strings, any selector satisfying the weaker computable-oracle specification on nonempty classes must use unboundedly many labels. The existence proof fixes a background, a finite exterior table and a padding constant. Extracting an executable generator remains open in this release.
+[Comparison and size](UniformSpectrum/SpectrumOrder.lean) proves that the construction preserves and reflects Muchnik reducibility. Even on indices forbidding no strings, any selector satisfying the weaker computable-oracle specification on nonempty classes must use unboundedly many labels. The existence proof fixes a background, a finite exterior table and a padding constant. The subsequent [compiler](Joint/Generation.md) computes these data on a relay board.
 
 ## Recognition and individual spectra
 

@@ -1,0 +1,6 @@
+'Incidence.columns_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.rows_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.pickPosition_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.tidy_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactCompiler.grows_as_requested' depends on axioms: [propext, Classical.choice, Quot.sound]

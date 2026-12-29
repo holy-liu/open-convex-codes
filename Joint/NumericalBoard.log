@@ -1,0 +1,3 @@
+'FiniteBoard.outside_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBoard.blend_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBoard.steady' depends on axioms: [propext, Classical.choice, Quot.sound]

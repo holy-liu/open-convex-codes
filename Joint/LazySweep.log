@@ -1,0 +1,5 @@
+'Sweep.mem_bind' depends on axioms: [propext, Quot.sound]
+'Sweep.mem_list' depends on axioms: [propext]
+'Sweep.le_top' depends on axioms: [propext]
+'Sweep.mem_through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sweep.tables_ok' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,5 @@
+'FaceProgram.onto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.Accurate.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.Accurate.request' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.Accurate.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.send' depends on axioms: [propext, Classical.choice, Quot.sound]

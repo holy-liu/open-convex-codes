@@ -1,6 +1,6 @@
 # Nine closed classes for an outer recursion
 
-Research draft · 30 December 2026 · Prepared for Zhipeng Liu with OpenAI Codex
+A short proof and an application to the [neural code compiler](Generation.md)
 
 ## 1. The statement depends on the encoding
 
@@ -65,6 +65,20 @@ The actual procedure uses three sound ways to certify divergence.
 2. A zero search for the first projection on $\pi(i,j)$ is impossible if $i>0$. For the second projection it is impossible if $j>0$, since the tested values are $j,j+1,\ldots$.
 3. For a composition, a bounded evaluation can supply the value of the inner program. Apply the preceding projection test to the outer program at that value. When no value has been obtained, the default 0 fails both positive-coordinate tests.
 
-The proofs of these checks and of their primitive recursiveness are in [SearchCertificates](SearchCertificates.lean).
+The proofs of these checks and of their primitive recursiveness are in [SearchCertificates](SearchCertificates.lean). The supplementary negative certificate tests all branches at finite depth with the same finite evaluation budget. Failure of this frontier rules out every infinite branch. [UniformStage](UniformStage.lean) proves primitive recursiveness of the depth-first routine via an equivalent breadth-first iteration.
 
-The lightweight [attempt](SmallCore.lean) uses these positive tests and a finite frontier test. A failed frontier rules out any path since each surviving infinite path would have passed every bounded prefix check. The inconclusive result is `none`. The scope of this note is the classification and its sufficient certificates.
+The lightweight [attempt](SmallCore.lean) first tries the positive recursion test, then the everywhere-divergent test, then the failed frontier. A certified positive result prints all proper subsets of four labels. A certified negative result prints two words on three labels. The empty word is implicit in either codebook. The remaining output, JSON `null`, records an inconclusive test. The [preview_verified theorem](ProperInput.lean) identifies a returned code with the output of `compile` at that budget, with the prescribed ordinary, effective and oracle spectra. An inconclusive preview means `compile` uses the unshortened `generate` construction. In particular, a successful finite frontier alone never justifies a positive answer.
+
+## 3. A proper nonempty example
+
+In the pinned encoding, index $9369769$ has syntax
+
+```text
+prec (comp (rfind' right) succ) (rfind' succ)
+```
+
+The step program never halts. The base diverges at 0 and 2 because the successor values 1 and 3 both have positive right coordinate. At 1 it returns zero, since $2=\pi(1,0)$. Thus $F(0)$ and $F(10)$ hold, $F(2)$ fails, and the three right-hand cylinders all occur. The exact class is the complement of $[00]$. See [index_value, certified_example and example_exact](ProperInput.lean).
+
+The [six example calls](QuickCode.log) include budgets 0 and 4 on this same input. At 0 the preview is inconclusive. At 4 the bounded inner evaluation has enough fuel to prove the positive certificate and return a four-label code. This makes the example a test of actual partial evaluation on a proper class, beyond detecting a program which forbids nothing.
+
+The [generation theorem](Generation.md) handles arbitrary programs. The precise nine-class count, and the specific integer $9369769$, apply only to the indicated representation.

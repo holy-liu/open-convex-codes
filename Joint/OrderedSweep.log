@@ -1,0 +1,5 @@
+'Sweep.collect_bind' depends on axioms: [propext]
+'Sweep.collect_span' depends on axioms: [propext, Quot.sound]
+'TraceComp.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.tables' depends on axioms: [propext, Classical.choice, Quot.sound]

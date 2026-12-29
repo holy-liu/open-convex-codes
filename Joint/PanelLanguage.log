@@ -1,0 +1,5 @@
+'FaceProgram.panel_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.ask_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.inBox_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.snap_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FaceProgram.snap_full' depends on axioms: [propext, Classical.choice, Quot.sound]

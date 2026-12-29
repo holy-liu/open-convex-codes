@@ -1,0 +1,2 @@
+'PathCheck.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.survives_pr' depends on axioms: [propext, Classical.choice, Quot.sound]

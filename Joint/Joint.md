@@ -68,6 +68,7 @@ $$
 
 When $N$ exceeds the right side, integrality gives $u d_i=v d_j$. Subtract as many copies of the common stride vector as possible while keeping every address above $q^2$. One resulting coordinate is smaller than $q^2+1+d_j$. The pairwise inequalities are unchanged, so every initial address is at most $H(q^2+1+PH)+H$. The argument applies to an arbitrary finite number of active probes.
 
+
 ## 5. A stopping test and an exact exterior
 
 For fixed bounded addresses, strides, cell readings and a proposed word, the [joint real formula](JointProgram.lean) asks for a point satisfying the measurements with the substituted addresses $m_i+t d_i$. The geometric chart is rational. Eliminate the three spatial variables. The resulting question on $t$ depends on signs of integer polynomials. For a finite list of such polynomials, one plus the maximum absolute coefficient suffices to stabilize their signs, including zero polynomials and trailing zero coefficients. [RayDecision](RayDecision.lean) also gives a computable least natural threshold for constancy on the real ray.
@@ -97,7 +98,7 @@ To hide the path in the interior, the data are exposed at matching row and lock 
 
 [SignTree](SignTree.lean) represents a computation by a tree that asks for signs of polynomials. [ExecutableProjection](ExecutableProjection.lean) eliminates a variable using sign determination and the verified polynomial queries. At a node of the resulting one-variable tree, evaluate the sign beyond the coefficient bound. Recurse into that branch and take the larger of the current and recursive thresholds. Induction shows that this pair gives a valid threshold and eventual answer. The result need not be the least threshold. [ExecutableRay](ExecutableRay.lean) proves the specification. [ArithmeticTerms](ArithmeticTerms.lean) maintains positive denominators and accounts for division at zero. [ArithmeticTests](ArithmeticTests.lean) treats an existential natural parameter by testing the eventual branch and the remaining finite interval.
 
-These algorithms establish termination and correctness without a practical time bound. A branch through three nested projections can be expensive even for a modest input. The first release of this note verifies the exterior theorem, the machine, the conditional list theorem and the real engine separately. Assembly of a fully executable instance is a further obligation.
+These algorithms establish termination and correctness without a practical time bound. A branch through three nested projections can be expensive even for a modest input. The first release of this note verifies the exterior theorem, the machine, the conditional list theorem and the real engine separately. The [subsequent generation theorem](Generation.md) supplies the calibration, common cutoff and printout by executable functions. The [primitive recursion proof](Primitive.md) concerns the exact list so obtained.
 
 ## Scope and dependencies
 

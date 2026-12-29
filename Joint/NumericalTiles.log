@@ -1,0 +1,4 @@
+'PrefixMachine.tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.board_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.count_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixMachine.ink_ok' depends on axioms: [propext, Classical.choice, Quot.sound]

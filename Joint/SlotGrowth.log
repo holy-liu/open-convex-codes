@@ -1,0 +1,4 @@
+'SlotCount.range_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.early' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlotCount.more' depends on axioms: [propext, Classical.choice, Quot.sound]

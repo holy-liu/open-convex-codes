@@ -1,0 +1,4 @@
+'Stencil.positive_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.retained_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.termination' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.built' depends on axioms: [propext, Classical.choice, Quot.sound]

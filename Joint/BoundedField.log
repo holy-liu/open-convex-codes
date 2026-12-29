@@ -1,0 +1,4 @@
+'BoundedField.Term.bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.Test.decide_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.probe_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BoundedField.inside' depends on axioms: [propext, Classical.choice, Quot.sound]

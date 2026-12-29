@@ -1,0 +1,7 @@
+'TraceComp.sum_indices' depends on axioms: [propext, Quot.sound]
+'TraceComp.product_indices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.row_indices' depends on axioms: [propext, Quot.sound]
+'TraceComp.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.layout_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceComp.label_count' depends on axioms: [propext, Classical.choice, Quot.sound]

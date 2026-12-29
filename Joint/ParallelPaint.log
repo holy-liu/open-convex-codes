@@ -1,0 +1,3 @@
+'FiniteBoard.assign_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBoard.assign_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteBoard.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

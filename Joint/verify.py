@@ -72,22 +72,62 @@ MODULES = [
   "ExecutableRay",
   "ArithmeticTerms",
   "ArithmeticTests",
+  "LazySweep",
+  "RationalWitness",
+  "ConcreteStencil",
+  "SuccessivePivots",
+  "ChartSearch",
+  "JointPatterns",
+  "RadixDirections",
+  "PerturbedChart",
+  "ConcreteCalibration",
+  "PanelLanguage",
+  "FaceTransport",
+  "FaceRenderer",
+  "LabelCatalogue",
+  "SparseLayer",
+  "ParallelPaint",
+  "LegalTemplates",
+  "NumericalBoard",
+  "NumericalTiles",
+  "ExecutableBoard",
+  "VariablePadding",
+  "ExactGeneration",
+  "OrderedSweep",
+  "OrderedLabels",
+  "CheckedScan",
+  "ComputableCompiler",
   "QuietPrograms",
+  "UniformStage",
+  "CompactCompiler",
   "PrefixGeometry",
   "NineClasses",
   "SmallCore",
   "SearchCertificates",
+  "ProperInput",
   "EveryPresentation",
   "ReduceIncidence",
   "PreserveIncidence",
   "SemanticGrowth",
+  "NormalCompiler",
   "SeparateNames",
   "CompareBooks",
   "UniformEscape",
   "UniformSwitch",
-  "UniversalGrowth"
+  "UniversalGrowth",
+  "BoundedField",
+  "PrimitiveRows",
+  "PrimitiveScan",
+  "PrimitiveCompiler",
+  "PrimitiveInterfaces",
+  "PrescribedGrowth",
+  "SlotWindow",
+  "IdentityBlock",
+  "SlotGrowth",
+  "RecoverableCompiler",
+  "OrbitRecognition"
 ]
-DEMOS = {"TestRays":[],"TestTerms":[]}
+DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
 
@@ -191,14 +231,22 @@ def build(d, order):
         if r.returncode:
             raise RuntimeError(str(cmd) + "\n" + read(d / log)[:4000])
 
+    quick = "--quick" in sys.argv
+    if quick:
+        order = ["RunCore", "QuietPrograms", "SmallCore"]
+        for m in order:
+            require((d / (m + ".lean")).is_file(), m + " absent from plan")
+
     for i, m in enumerate(order, 1):
         print(f"[{i}/{len(order)}] {m}", flush=True)
         run(["lean", "-j1", "-DwarningAsError=true", "-o", m + ".olean", m + ".lean"], m + ".log")
-        if m in MODULES or "--replay-base" in sys.argv:
+        if not quick and (m in MODULES or "--replay-base" in sys.argv):
             run(["leanchecker", "--verbose", m], m + ".replay")
             require(read(d / (m + ".replay")).strip() == "replaying " + m, m)
-    audit(d)
-    for name, args in DEMOS.items():
+    if not quick:
+        audit(d)
+    demos = {"QuickCode": DEMOS["QuickCode"]} if quick else DEMOS
+    for name, args in demos.items():
         shutil.copyfile(ROOT / (name + ".lean"), d / (name + ".lean"))
         run(["lean", "-j1", "-DwarningAsError=true", "--run", name + ".lean"] + args, name + ".log")
         require(read(d / (name + ".log")) == read(ROOT / (name + ".log")), name + " output")
@@ -207,7 +255,8 @@ def build(d, order):
         dst.mkdir(parents=True, exist_ok=True)
         for m in order:
             shutil.copyfile(d / (m + ".olean"), dst / (m + ".olean"))
-    print("Fresh build, replay and demo checks passed.")
+    print("Fresh preview build and demo passed. Full theorem checks skipped." if quick else
+          "Fresh build, replay and demo checks passed.")
 
 
 def main():
@@ -216,6 +265,7 @@ def main():
         require(Path(name).name == name, name)
         require(digest((ROOT / name).read_bytes()) == want, name)
     audit(ROOT)
+    subprocess.run([sys.executable, str(ROOT / "check_examples.py")], check=True)
     with tempfile.TemporaryDirectory(prefix="convex-joint-") as td:
         d = Path(td)
         order = plan(d)

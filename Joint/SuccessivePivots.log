@@ -1,0 +1,4 @@
+'Stencil.pivots_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.Chain.rich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.found' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]

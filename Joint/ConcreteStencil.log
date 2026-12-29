@@ -1,0 +1,7 @@
+'Stencil.has_pencil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.splice_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.cal_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.Kit.Shows.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.seven_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.frames_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stencil.prepared' depends on axioms: [propext, Classical.choice, Quot.sound]

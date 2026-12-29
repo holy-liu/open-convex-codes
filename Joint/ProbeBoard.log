@@ -1,0 +1,11 @@
+Stencil sizes before and after exact deduplication: 133841, 12684
+Radix height: 268435462
+First denominator exponents (floor log2): 168, 1359, 10891
+Small pivot test: true
+Active probes at (1,1,1), (0,0,0): true, false
+Small incidence row with 99 labels: [0]
+Tile count, floor log2: 929
+Label count at row 4, floor log2: 943
+Local key set: [1, 2, 3]
+Two-probe assignments before deduplication: 21
+Numerical padding at B=2^1000 and j=5: 534

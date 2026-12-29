@@ -56,3 +56,7 @@ $$
 The equality follows from the fibers of the surjective label map. The first inequality regards each column as a subset of the nonempty words. For the second, every actual word is the preimage of a word in the reduced table, and the empty set occurs as well. Applying Theorem 1 to the composition with reduction at bound $\max(N,2^N)$ shows that **both** $c(F(j))$ and $r(F(j))$ exceed $N$ at the same presentation. See `Incidence.semantic_growth`.
 
 [Uniform separation](UniformSeparation.md) goes further. One primitive recursive array of presentations works uniformly for all live inputs and all valid enumerable output relations. Along each sequence the reduced codes are pairwise nonisomorphic, and the number of positions permitting a small code has an explicit bound.
+
+## 4. A normalized executable
+
+[NormalCompiler](NormalCompiler.lean) defines `ExactCompiler.tidy` by applying the incidence reduction to the [general compiler](Generation.md). The result has distinct columns and no repeated rows. Each row is strictly increasing and contains only valid label indices. The theorem `total_normal` proves computability, these structural claims and the full correctness specification, including the additional geometry for live inputs. The budgeted variant `tidyAt` has the three realization spectra. The result is normalized with respect to repetition, with no claim of a canonical ordering up to permutations of labels.
