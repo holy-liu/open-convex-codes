@@ -1,0 +1,6 @@
+'PathCheck.parts_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.second_stuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.blocked_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.blocked_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.certified_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathCheck.certified_pr' depends on axioms: [propext, Classical.choice, Quot.sound]

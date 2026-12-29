@@ -1,0 +1,6 @@
+'PrefixShape.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShape.shape_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShape.lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShape.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShape.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShape.nine' depends on axioms: [propext, Classical.choice, Quot.sound]

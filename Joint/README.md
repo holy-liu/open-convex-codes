@@ -1,4 +1,6 @@
-# Joint exterior certificates and a fixed machine
+# Joint exterior certificates, path classes and presentation size
+
+[Size lower bound](PresentationCost.md) · [Nine classes](FiniteProfiles.md) · [Switching proof](EveryPresentation.lean) · [Classification proof](NineClasses.lean)
 
 [English proof](Joint.md) · [Exact exterior theorem](EffectiveExterior.lean) · [Uniform reduction](RawSpectrum.lean) · [Concrete output specification](ExplicitSpectrum.lean) · [Rebuild script](verify.py)
 
@@ -20,7 +22,7 @@ This release distinguishes existence of a computable reduction from executable a
 
 ## Reproduction
 
-The archive includes 65 new proof modules, 65 compilation logs, 65 independent replay logs and 116 declarations with printed axiom dependencies. The files were checked incrementally with Lean 4.33.1, warnings treated as errors, and replayed with Lean's `leanchecker`. The axiom reports use only subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with its correctness results in [RayReport](RayReport.lean).
+The archive includes 73 proof modules, 73 compilation logs, 73 independent replay logs and 163 declarations with printed axiom dependencies. The files were checked incrementally with Lean 4.33.1, warnings treated as errors, and replayed with Lean's `leanchecker`. The axiom reports use only subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with its correctness results in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -29,6 +31,6 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command uses Python alone. It checks saved hashes and diagnostics, validates the nested archives and constructs the import plan. It performs no theorem checking. The last command builds the 224 required modules in a fresh directory, one at a time, and replays the new modules. Add `--replay-base` to replay dependency modules as well. The optional `--keep` flag copies the resulting object files into the local Lake library. Allow substantial time and disk space.
+The first command uses Python alone. It checks saved hashes and diagnostics, validates the nested archives and constructs the import plan. It performs no theorem checking. The last command builds the 237 required modules in a fresh directory, one at a time, and replays all 73 modules in this directory. It also reruns two arithmetic examples and compares their output with [TestRays.log](TestRays.log) and [TestTerms.log](TestTerms.log). Add `--replay-base` to replay dependency modules as well. The optional `--keep` flag copies the resulting object files into the local Lake library. Allow substantial time and disk space.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the previous uniform spectrum archive with the earlier geometry, computability proofs and third-party notices. The verifier checks both archive digests before extracting Lean sources. The saved logs record the incremental checks on the development system. They do not certify a fresh build on another system.

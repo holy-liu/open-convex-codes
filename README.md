@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Index dependence and nine path classes
+
+[Size lower bound](Joint/PresentationCost.md) · [Classification](Joint/FiniteProfiles.md) · [Lean proofs and verification](Joint/README.md)
+
+For each fixed nonempty class, even fixing the predicate on **every finite word**, a uniform computable reduction must sometimes use arbitrarily many distinct labels after removing duplicate incidence columns. This already holds if it only tests existence of a computable path via effective realizability in dimension three. A separate classification gives exactly nine path sets for programs with the outer constructor `prec` in the specified encoding.
+
 ## Joint exterior certificates and a fixed machine
 
 [English proof](Joint/Joint.md) · [Lean guide](Joint/README.md) · [Exact exterior](Joint/EffectiveExterior.lean) · [Concrete output theorem](Joint/ExplicitSpectrum.lean) · [Archive](Joint.zip) · [SHA-256](Joint.zip.sha256)

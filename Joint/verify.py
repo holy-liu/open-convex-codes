@@ -71,9 +71,17 @@ MODULES = [
   "ExecutableProjection",
   "ExecutableRay",
   "ArithmeticTerms",
-  "ArithmeticTests"
+  "ArithmeticTests",
+  "QuietPrograms",
+  "PrefixGeometry",
+  "NineClasses",
+  "SmallCore",
+  "SearchCertificates",
+  "EveryPresentation",
+  "ReduceIncidence",
+  "PreserveIncidence"
 ]
-DEMOS = {}
+DEMOS = {"TestRays":[],"TestTerms":[]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
 

@@ -1,0 +1,5 @@
+'Incidence.QuotientMap.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.QuotientMap.oracle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.QuotientMap.effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.fragments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.QuotientMap.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
