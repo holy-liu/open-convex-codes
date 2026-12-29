@@ -146,7 +146,12 @@ MODULES = [
   "MovingRoof",
   "RoofSignals",
   "RoofCutoff",
-  "SafeSeeds"
+  "SafeSeeds",
+  "LimitPixels",
+  "StationaryPixels",
+  "MovingImage",
+  "RoofAtlas",
+  "RoofReadout"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

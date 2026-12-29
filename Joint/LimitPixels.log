@@ -1,0 +1,4 @@
+'RoofObservation.limit_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.outer_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.inner_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.render_active' depends on axioms: [propext, Classical.choice, Quot.sound]

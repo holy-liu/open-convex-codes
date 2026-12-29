@@ -14,6 +14,10 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Output with a tail condition
+
+The [moving table](MovingTable.md) has an [executable list of numeric rows](MovingImage.lean). A legal finite segment and an unrelated eventually clean board give the [local certificates](RoofAtlas.lean) even when the segment cannot be extended. In a realization, [one orbit](RoofReadout.lean) supplies both the relative path and the eventual absence of marked tiles.
+
 ## A moving half-space
 
 For a relay board with only finitely many marked sites, the exterior need not stabilize uniformly in both height and distance. [Two orders of eventuality](MovingRoof.md) give one exact exterior table for all sufficiently large heights, allowing the inserted finite sheets to depend on height. The test has a [computable spatial cutoff](RoofCutoff.lean) independent of the last marked address.
@@ -77,7 +81,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 140 proof modules in this directory, their compilation and kernel replay logs, and 549 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 145 proof modules in this directory, their compilation and kernel replay logs, and 573 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -86,7 +90,7 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 312 modules from sources in a temporary directory, one at a time. It replays all 140 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 317 modules from sources in a temporary directory, one at a time. It replays all 145 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 

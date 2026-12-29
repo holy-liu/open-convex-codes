@@ -1,0 +1,7 @@
+'RoofObservation.AtHeight.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.eventually_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.Print.drawing_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.Print.rigid_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.required_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.Print.necessary_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactBoard.Print.present_at' depends on axioms: [propext, Classical.choice, Quot.sound]

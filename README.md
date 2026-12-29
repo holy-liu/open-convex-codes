@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Recovering a tail condition from a single code
+
+[English proof](Joint/MovingTable.md) · [Emission](Joint/MovingImage.lean) · [Local checks](Joint/RoofAtlas.lean) · [Readout](Joint/RoofReadout.lean)
+
+The four parts of the moving table give one list of numeric rows. A local certificate handles even the case of an initial segment with no global solution. In any simultaneous realization of the prefix board, one orbit supplies the oracle path and the tail condition together.
+
 ## A moving half-space
 
 [English proof](Joint/MovingRoof.md) · [Saturation](Joint/SweepInsertions.lean) · [Executable cutoff](Joint/RoofCutoff.lean) · [Build instructions](Joint/README.md)

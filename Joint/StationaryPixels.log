@@ -1,0 +1,3 @@
+'RoofObservation.fixed_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.middle_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.inactive_ok' depends on axioms: [propext, Classical.choice, Quot.sound]

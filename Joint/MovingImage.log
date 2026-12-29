@@ -1,0 +1,6 @@
+'RoofObservation.first_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.second_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.rendered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.table_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.canvas_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
