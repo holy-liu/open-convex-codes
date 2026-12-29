@@ -1,0 +1,4 @@
+'FiniteOracle.Works.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.works_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.good_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

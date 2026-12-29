@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Oracle spectrum inclusion and equality
+
+[English proof](Joint/ComparingSpectra.md) · [Finite tests](Joint/OracleTests.lean) · [Coanalytic bounds](Joint/OracleComparison.lean)
+
+Whether every oracle capable of realizing one finite code can also realize a second is a lightface $\Pi^1_1$ predicate. The same holds for equality of the spectra. Both dimension requirements can be part of the input. The proof builds a primitive recursive tree whose infinite paths witness a failure of inclusion.
+
 ## Reversible changes of dimension for every oracle
 
 [English proof](Joint/OracleIsomorphism.md) · [Recovering indices](Joint/DistinctUnion.lean) · [Simultaneous bijections](Joint/SpectrumIso.lean)

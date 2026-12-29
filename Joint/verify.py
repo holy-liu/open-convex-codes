@@ -173,7 +173,11 @@ MODULES = [
   "BallSchedule",
   "SpectrumIndex",
   "DistinctUnion",
-  "SpectrumIso"
+  "SpectrumIso",
+  "FiniteOracle",
+  "OracleTests",
+  "BaireTree",
+  "OracleComparison"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

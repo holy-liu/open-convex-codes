@@ -1,0 +1,5 @@
+'FiniteOracle.along_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.says_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.prints_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.report_program' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteOracle.reports' depends on axioms: [propext, Classical.choice, Quot.sound]

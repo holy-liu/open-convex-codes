@@ -14,6 +14,10 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Comparing two oracle spectra
+
+[Comparison by well-founded trees](ComparingSpectra.md) proves lightface $\Pi^1_1$ upper bounds for both spectrum inclusion and spectrum equality, uniformly in the two finite inputs and their dimension requirements. The proof uses a finite conflict check on candidate oracle programs and a single Baire sequence to encode the separation of two spectra. See [the comparison theorems](OracleComparison.lean).
+
 ## One bijection for every oracle
 
 [Oracle isomorphisms](OracleIsomorphism.md) gives a common primitive recursive bijection between the recognition problems in any two dimensions at least three, including the unrestricted problem. A single map preserves the entire oracle spectrum as well as the ordinary and effective answers. The same construction works on incidence classes and between the two presentation conventions. See [the column count](DistinctUnion.lean) and [the isomorphism theorem](SpectrumIso.lean).
@@ -101,7 +105,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 167 proof modules in this directory, their compilation and kernel replay logs, and 709 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 171 proof modules in this directory, their compilation and kernel replay logs, and 728 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -110,7 +114,7 @@ lake exe cache get
 lake env python verify.py --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 339 modules from sources in a temporary directory, one at a time. It replays all 167 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 343 modules from sources in a temporary directory, one at a time. It replays all 171 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 
