@@ -1,0 +1,3 @@
+'SliceField.pairClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]

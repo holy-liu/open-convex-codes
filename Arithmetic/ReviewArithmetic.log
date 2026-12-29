@@ -1,0 +1,74 @@
+RationalSetup.prepare {J : Type} [Finite J] (k : J → ℕ) (hk : ∀ (j : J), 1 ≤ k j) : ∃ s S, RationalSetup.Prepared s S
+RationalSetup.chart {J T : Type} [Finite J] {k : J → ℕ} {r : GridCode.Board.Rules J T} (s : GridCode.Board.Size k)
+  (S : GridCode.Pen.TestSet) (i : J) (bad : T → Prop) :
+  ∃ D R, D ∈ RationalSetup.pts ∧ R ∈ RationalSetup.pts ∧ TransferCE.Chart r s S i bad D R
+FieldProgram.compile {α : Type} [Primcodable α] {J T : Type} {k : J → ℕ} {n : α → ℕ} {D : GridCode.Board.Slice.Dirs}
+  {R : ℝ} {S : GridCode.Pen.TestSet} {s : GridCode.Board.Size k} [Fintype J] [Fintype T]
+  (q : RationalSetup.Prepared s S) (hd : D ∈ RationalSetup.pts) (hr : R ∈ RationalSetup.pts) (hn : Computable n)
+  {c : α → ℕ → T} (hc : FieldProgram.Colours c) (i : J) {e : α → ℕ} (he : Computable e) {l : α → List ℕ}
+  (hl : Primrec l) {r : GridCode.Board.Rules J T} (a : α → GridCode.Board.Run k r)
+  (eq : ∀ (z : α), ∀ m ≤ LocalReadout.budget (n z), (a z).val m = c z m) (A : Set (FullImage.Outer J T S)) :
+  ∃ u,
+    Computable u ∧
+      ∀ (z : α),
+        ExactRequest.parse (FullImage.B J T S) GridCode.Board.Slot (e z) (l z) ∈
+            FullImage.candidate s S i (GridCode.Board.Slice.clip D R) A (e z) (n z) (a z) ↔
+          FieldProgram.unbounded (u z)
+FieldProgram.ordinaryClassification (h : ComputablePred FieldProgram.unbounded) :
+  FieldProgram.ManyTwo GridCode.Board.target ∧ ∀ d ≥ 3, FieldProgram.ManyTwo (GridCode.Board.fixed d)
+def FieldProgram.ManyTwo : (GridCode.Board.Input → Prop) → Prop :=
+fun Q => RatTest.LevelTwo Q ∧ ∀ (P : ℕ → Prop), GridCode.Tape.SigmaTwo P → ∃ F, Computable F ∧ ∀ (x : ℕ), P x ↔ Q (F x)
+def FieldProgram.unbounded : FieldProgram.Code → Prop :=
+fun c => ∀ (M : ℝ), ∃ p, M ≤ p.1 ∧ FieldProgram.run c p [] = [1]
+FieldProgram.nameAll {D : GridCode.Board.Slice.Dirs} {R : ℝ} {J T : Type} {k : J → ℕ} {r : GridCode.Board.Rules J T}
+  {s : GridCode.Board.Size k} {S : GridCode.Pen.TestSet} [Fintype J] [Fintype T]
+  (oracle : ComputablePred FieldProgram.unbounded) (q : RationalSetup.Prepared s S) (hd : D ∈ RationalSetup.pts)
+  (hr : R ∈ RationalSetup.pts) (a : GridCode.Board.Run k r) (ce : EffectiveBoard.Effective a.val) (i : J) (e N d : ℕ)
+  (h : 3 ≤ d) : TransferCE.named d e (FullImage.whole s S i (GridCode.Board.Slice.clip D R) e a N)
+FieldProgram.effectiveWithRecovery (u : EffectiveBoard.Kit) [Fintype u.T]
+  (oracle : ComputablePred FieldProgram.unbounded) (points : FieldProgram.Recovery u) :
+  (∀ d ≥ 3, TransferCE.Many (CEBalls.effective d)) ∧ TransferCE.Many fun z => ∃ d, CEBalls.effective d z
+SliceField.atlas {K : Subfield ℝ} {m e : ℕ} {u : EffectiveBoard.Kit} {s : GridCode.Board.Size u.k}
+  {S : GridCode.Pen.TestSet}
+  {b : GridCode.Board.Drawing (GridCode.Board.tailSpec s S u.law 0 u.bad) e (QuantCover.Lattice.Space m)} {t : ℝ}
+  (ht : 0 < t) (a : SliceField.Axes K (SliceField.scaled K m t) b.plain.dev) (compute : SliceField.Computes K) :
+  DenseOrbit.Atlas u b (SliceField.scaled K m t)
+FiniteSigns.observations {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] {d : GridCode.Pen.Instrument E} {Q : Set E}
+  [FiniteDimensional ℝ E] {S : GridCode.Pen.TestSet} (pr : GridCode.Pen.Device.Profiles d S) (lay : Seven.Layout S)
+  {m n : ℕ} (l : GridCode.Pen.Lifts d S m n) {p : E} (hp : p ∈ d.U (GridCode.Pen.test GridCode.Pen.W) true)
+  (dense : Dense Q) {ε : ℝ} (pos : 0 < ε) :
+  ∃ F,
+    (∃ z, z.2.2.2 p = 1 ∧ ∀ o ∈ F, FiniteSigns.check o z) ∧
+      ∀ (x y : FiniteSigns.Forms E),
+        x.2.2.2 p = 1 →
+          y.2.2.2 p = 1 → (∀ o ∈ F, FiniteSigns.check o x) → (∀ o ∈ F, FiniteSigns.check o y) → dist x y < ε
+def SliceField.Computes : Subfield ℝ → Prop :=
+fun K =>
+  ∀ (m e l : ℕ),
+    ∀ p ∈ SliceField.vectors K m,
+      ∀ a ∈ SliceField.vectors K m,
+        ∀ b ∈ SliceField.vectors K m,
+          (∀ (j : ℕ), 0 < (SliceField.curve e l p a b j).2) →
+            OrbitRead.computablePoints fun j => GridCode.Board.Drawing.down (SliceField.curve e l p a b j)
+def SliceField.Extract : Subfield ℝ → EffectiveBoard.Kit → Prop :=
+fun K u =>
+  ∀ (s : GridCode.Board.Size u.k) (S : GridCode.Pen.TestSet),
+    RationalSetup.Prepared s S →
+      ∀ (m e : ℕ) (b : GridCode.Board.Drawing (TransferCE.spec u s S) e (TransferCE.RSpace m)),
+        TransferCE.baseCE b →
+          ∀ p ∈ SliceField.vectors ⊥ m,
+            p ∈ b.plain.dev.U (GridCode.Pen.test GridCode.Pen.W) true →
+              (∃! q, Seven.constraints b.plain.dev p q) →
+                ∀ (q : Seven.Quad (TransferCE.RSpace m × ℝ)), Seven.constraints b.plain.dev p q → SliceField.table K q
+SliceField.classification {K : Subfield ℝ} (oracle : ComputablePred FieldProgram.unbounded) (u : EffectiveBoard.Kit)
+  [Fintype u.T] (compute : SliceField.Computes K) (get : SliceField.Extract K u) :
+  (FieldProgram.ManyTwo GridCode.Board.target ∧ ∀ d ≥ 3, FieldProgram.ManyTwo (GridCode.Board.fixed d)) ∧
+    (∀ d ≥ 3, TransferCE.Many (CEBalls.effective d)) ∧ TransferCE.Many fun z => ∃ d, CEBalls.effective d z
+'RationalSetup.singleQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.ordinaryClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.nameAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.effectiveWithRecovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiniteSigns.observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

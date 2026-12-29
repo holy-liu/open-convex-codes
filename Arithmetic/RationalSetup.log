@@ -1,0 +1,3 @@
+'RationalSetup.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSetup.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RationalSetup.singleQ' depends on axioms: [propext, Classical.choice, Quot.sound]

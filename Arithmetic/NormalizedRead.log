@@ -1,0 +1,3 @@
+'SliceField.coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SliceField.classification' depends on axioms: [propext, Classical.choice, Quot.sound]

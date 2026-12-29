@@ -4,13 +4,21 @@
 
 A point gives a word by listing all the sets that contain it. A realization must produce exactly the prescribed words. We include the empty word in every input. The known decidability result in the plane is due to [Bukh and Jeffs](https://arxiv.org/abs/2207.06290).
 
+## Arithmetic programs and normalized readings
+
+[English proof note](Arithmetic/Arithmetic.md) · [Nine Lean modules](Arithmetic/README.md) · [Exact statements](Arithmetic/ReviewArithmetic.log) · [Download](Arithmetic.zip)
+
+Both recognition problems now share a single arithmetic test. The [compiler](Arithmetic/WordCompiler.lean) translates membership of an entire word into unbounded acceptance by a four-input program. The [finite observation theorem](Arithmetic/FiniteSigns.lean) gives arbitrary precision from finitely many sign constraints without a prior bound on the normalized coefficients.
+
+**Both many-one classifications remain conditional in Lean.** The [ordinary theorem](Arithmetic/ArithmeticBridge.lean) needs decidability of the arithmetic test. The [effective theorem](Arithmetic/NormalizedRead.lean) also needs projective curve evaluation and extraction of the normalized coefficients over one common field. See the [current proof boundary](Arithmetic/Arithmetic.md#6-formal-boundary).
+
 ## One exact code per input
 
 [English proof draft](OneCode/OneCode.md) · [Nine Lean modules](OneCode/README.md) · [Theorem statements and axioms](OneCode/ReviewOne.log) · [Download the package](OneCode.zip)
 
 The draft proposes computable many-one completeness at $\Sigma^0_2$ for ordinary recognition and at $\Sigma^0_3$ for recognition by computably enumerable open sets, in every fixed dimension at least three and in unrestricted dimension.
 
-The Lean development selects a single joint word set, reduces membership to bounded tests and real quantifiers, and proves that seven pairs of sign labels determine a common scale under calibration. **Both full many-one classifications still have formal gaps.** The [remaining arguments](OneCode/OneCode.md#9-audit-boundary) concern rational choices, the decision procedure for real formulas and computability of the geometric constructions. For the exact hypotheses see [ExactRequest.single](OneCode/ExactRequest.lean) and [DenseOrbit.conditional](OneCode/DenseOrbit.lean).
+The Lean development selects a single joint word set, reduces membership to bounded tests and real quantifiers, and proves that seven pairs of sign labels determine a common scale under calibration. **Both full many-one classifications still have formal gaps.** At that stage the [remaining arguments](OneCode/OneCode.md#9-audit-boundary) concerned rational choices, the decision procedure for real formulas and computability of the geometric constructions. For the exact hypotheses see [ExactRequest.single](OneCode/ExactRequest.lean) and [DenseOrbit.conditional](OneCode/DenseOrbit.lean).
 
 ## One label with a universal boundary trace
 

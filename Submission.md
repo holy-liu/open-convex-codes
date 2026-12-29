@@ -35,3 +35,7 @@ The [eight further modules](UniversalTrace/README.md) include a [single-label th
 ## One exact code per input
 
 The [nine new modules](OneCode/README.md) and [English proof draft](OneCode/OneCode.md) study stronger reductions. The [joint check](OneCode/ReviewOne.log) prints the hypotheses that remain in Lean. The [original platform verdict](https://github.com/lefttosolve2/open-math-agents/pull/390359) covers the earlier unrestricted decision problem only.
+
+## Arithmetic programs and normalized readings
+
+The [proof note](Arithmetic/Arithmetic.md) accompanies [nine additional Lean modules](Arithmetic/README.md). The [joint audit](Arithmetic/ReviewArithmetic.log) displays the remaining hypotheses. The [original merged proof](https://github.com/lefttosolve2/open-math-agents/pull/390359) concerns unrestricted undecidability only.

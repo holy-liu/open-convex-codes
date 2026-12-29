@@ -1,0 +1,3 @@
+'FieldProgram.mainLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.slotLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FieldProgram.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
