@@ -1,0 +1,8 @@
+'RelayBoard.Quiet.CleanFrom.put' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.later' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.filter_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.read_smaller' depends on axioms: [propext]
+'RelayBoard.Quiet.quiet_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.Fits.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.insert_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Quiet.fits_iff_tables' depends on axioms: [propext, Classical.choice, Quot.sound]

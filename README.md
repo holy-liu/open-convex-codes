@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## A moving half-space
+
+[English proof](Joint/MovingRoof.md) · [Saturation](Joint/SweepInsertions.lean) · [Executable cutoff](Joint/RoofCutoff.lean) · [Build instructions](Joint/README.md)
+
+Two orders of eventuality give a finite exterior test for relay boards with only finitely many marked sites. The result needs no known bound on the final marked address. One can preserve an arbitrary finite initial segment and the reachable component while making all exterior readings occur together at any sufficiently large height.
+
 ## Reversible changes of dimension
 
 [English proof](Joint/Isomorphism.md) · [Coherent maps](Joint/CoherentRecognition.lean) · [Quotient isomorphisms](Joint/RecognitionIso.lean) · [Build instructions](Joint/README.md)

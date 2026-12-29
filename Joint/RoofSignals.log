@@ -1,0 +1,6 @@
+'RoofObservation.gate_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.along_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.hasWord_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.gate_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.group_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.compiled' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+'TailLimits.first_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailLimits.last_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailLimits.early_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.by_record' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.cutoff_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RoofObservation.stable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'TailLimits.Direction.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.upper' depends on axioms: [propext, Classical.choice, Quot.sound]

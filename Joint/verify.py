@@ -138,7 +138,15 @@ MODULES = [
   "AlternatingChain",
   "InvertRecognition",
   "CoherentRecognition",
-  "RecognitionIso"
+  "RecognitionIso",
+  "QuietInsertions",
+  "SweepLimits",
+  "SweepInsertions",
+  "DoubleLimit",
+  "MovingRoof",
+  "RoofSignals",
+  "RoofCutoff",
+  "SafeSeeds"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

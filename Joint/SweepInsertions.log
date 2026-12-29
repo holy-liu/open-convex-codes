@@ -1,0 +1,4 @@
+'RelayBoard.Sweep.early_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.late_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.saturate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RelayBoard.Sweep.bounded_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
