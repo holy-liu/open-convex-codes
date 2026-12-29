@@ -1,0 +1,6 @@
+delay 0 2 11  accepted node
+delay 0 2 111  rejected node
+tag 0 0000 11  accepted node
+tag 0 0000 1111  rejected node
+tag 0 0000 0000  accepted node
+tag 0 0000 00001  rejected node

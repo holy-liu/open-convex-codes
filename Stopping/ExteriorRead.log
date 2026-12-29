@@ -1,0 +1,2 @@
+'ExteriorRead.detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExteriorRead.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

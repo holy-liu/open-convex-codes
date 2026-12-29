@@ -1,0 +1,5 @@
+'Interleaved.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interleaved.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interleaved.enumerable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interleaved.uniform_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Interleaved.avoid_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'PrefixShift.paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShift.spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShift.avoid_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrefixShift.two_signals' depends on axioms: [propext, Classical.choice, Quot.sound]

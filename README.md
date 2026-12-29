@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Stopping times and recoding
+
+[Research note](Stopping/Stopping.md) · [Eight Lean modules and a finite prefix demo](Stopping/README.md) · [Archive](Stopping.zip) · [SHA-256](Stopping.zip.sha256)
+
+A fixed refinement of the observation device can encode halting in the final exterior table even when every input presents the same nonempty closed class. A second refinement can detect whether a specified infinite sequence is excluded. These obstructions concern the prescribed images of those devices. They leave room for a different construction that preserves the same oracle spectrum. [Interleaved](Stopping/Interleaved.lean) gives a uniform recoding that avoids a uniformly computable list of sequences.
+
 ## Finite observations and a runnable generator
 
 [Research note](Generator/Extraction.md) · [Run instructions](Generator/README.md) · [Standalone Lean program](Generator/Neural.lean) · [Verification](Generator/RuntimeProof.lean) · [Examples](Generator/examples.json) · [Download](Generator.zip) · [SHA-256](Generator.zip.sha256)
