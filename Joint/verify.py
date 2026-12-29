@@ -79,7 +79,13 @@ MODULES = [
   "SearchCertificates",
   "EveryPresentation",
   "ReduceIncidence",
-  "PreserveIncidence"
+  "PreserveIncidence",
+  "SemanticGrowth",
+  "SeparateNames",
+  "CompareBooks",
+  "UniformEscape",
+  "UniformSwitch",
+  "UniversalGrowth"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

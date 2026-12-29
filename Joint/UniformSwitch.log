@@ -1,0 +1,6 @@
+'NameFamily.index_of_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NameFamily.pick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NameFamily.plans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NameFamily.reroute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NameFamily.controller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NameFamily.universal' depends on axioms: [propext, Classical.choice, Quot.sound]

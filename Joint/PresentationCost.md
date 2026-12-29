@@ -42,3 +42,17 @@ An instance $p=(m,L)$ has labels $0,\ldots,m-1$. Each listed word denotes the su
 Indeed, pulling a realization back along $f$ duplicates the corresponding open sets and pulls its membership patterns back. In the other direction, points cannot separate equivalent labels, so those labels have identical open sets in every realization. Choosing one label in each fiber factors the realizing family through $f$. The finite reindexings preserve enumerations of rational balls. For geometry, any nonempty old atom has a word which is a preimage, and that atom agrees with the corresponding reduced atom. The two distinct labels in a crossing have witnesses separating their sets and therefore survive as distinct labels. See [QuotientMap.factor, oracle and geometry](PreserveIncidence.lean). $\square$
 
 Consequently Theorem 1 applies also to the computable composition of reduction with $F$. Large outputs cannot be explained solely by duplicate columns.
+
+## 3. Both sides of the incidence matrix must grow
+
+For a code $p$, let $c(p)$ count distinct incidence columns and let $r(p)$ count distinct nonempty words. These numbers ignore the order and multiplicity of the listed words. The implicit empty word distinguishes no columns. The [semantic counting lemmas](SemanticGrowth.lean) give
+
+$$
+\operatorname{labels}(\operatorname{reduce}(p))=c(p),
+\qquad c(p)\le 2^{r(p)},
+\qquad r(p)+1\le 2^{c(p)}.
+$$
+
+The equality follows from the fibers of the surjective label map. The first inequality regards each column as a subset of the nonempty words. For the second, every actual word is the preimage of a word in the reduced table, and the empty set occurs as well. Applying Theorem 1 to the composition with reduction at bound $\max(N,2^N)$ shows that **both** $c(F(j))$ and $r(F(j))$ exceed $N$ at the same presentation. See `Incidence.semantic_growth`.
+
+[Uniform separation](UniformSeparation.md) goes further. One primitive recursive array of presentations works uniformly for all live inputs and all valid enumerable output relations. Along each sequence the reduced codes are pairwise nonisomorphic, and the number of positions permitting a small code has an explicit bound.

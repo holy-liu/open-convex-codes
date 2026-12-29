@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Uniform separation of presentations
+
+[English proof](Joint/UniformSeparation.md) · [Uniform theorem](Joint/UniversalGrowth.lean) · [Counting argument](Joint/UniformEscape.lean)
+
+One primitive recursive function of a procedure index, a live path index and a position gives a sequence of presentations with exactly the same allowed words. Across distinct positions all possible answers are inequivalent under relabeling after reducing duplicate columns. At most $2(k+1)2^{2^k}$ positions admit an answer with at most $k$ distinct columns or at most $k$ nonempty words. This holds even for enumerable output relations with many answers, provided they are total and correct on the nonempty inputs for the single effective realization question in dimension three.
+
 ## Index dependence and nine path classes
 
 [Size lower bound](Joint/PresentationCost.md) · [Classification](Joint/FiniteProfiles.md) · [Lean proofs and verification](Joint/README.md)

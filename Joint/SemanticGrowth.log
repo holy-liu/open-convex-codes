@@ -1,0 +1,6 @@
+'Incidence.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.cap_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.cap_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.semantic_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.row_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.unique_columns' depends on axioms: [propext, Classical.choice, Quot.sound]

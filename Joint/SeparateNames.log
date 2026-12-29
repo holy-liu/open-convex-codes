@@ -1,0 +1,5 @@
+'PathSplice.self_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathSplice.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathSplice.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathSplice.split_certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathSplice.graph_re' depends on axioms: [propext, Classical.choice, Quot.sound]

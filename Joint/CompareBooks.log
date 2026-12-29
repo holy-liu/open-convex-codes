@@ -1,0 +1,7 @@
+'Incidence.Comparison.test_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.Comparison.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.similar_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.similar_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.QuotientMap.injective' depends on axioms: [propext, Quot.sound]
+'Incidence.Similar.symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Incidence.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
