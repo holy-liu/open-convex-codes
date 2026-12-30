@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Separating paths from an oracle spectrum
+
+[English proof](Joint/SeparatingPaths.md) · [Finite obstructions](Joint/OracleBarrier.lean) · [Separation theorem](Joint/LimitBranches.lean)
+
+Given a task with no effective realization, we construct an effective $G_\delta$ class of noncomputable oracles outside its spectrum. The class is nonempty exactly when the input tree on natural numbers has a branch. The construction gives an intermediate result toward the lower bound for comparing finite codes.
+
 ## Oracle spectrum inclusion and equality
 
 [English proof](Joint/ComparingSpectra.md) · [Finite tests](Joint/OracleTests.lean) · [Coanalytic bounds](Joint/OracleComparison.lean)

@@ -1,0 +1,6 @@
+'SplittingMap.exists_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.Approaches.finite' depends on axioms: [propext, Quot.sound]
+'SplittingMap.stem_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.Tracks.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.Splits.tracks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.Tracks.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

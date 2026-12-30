@@ -177,7 +177,11 @@ MODULES = [
   "FiniteOracle",
   "OracleTests",
   "BaireTree",
-  "OracleComparison"
+  "OracleComparison",
+  "OracleBarrier",
+  "BarrierLimit",
+  "SplittingMap",
+  "LimitBranches"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

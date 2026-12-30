@@ -1,0 +1,4 @@
+'OracleBarrier.task_excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.Possible.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.Possible.computable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.ExcludesZero.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'OracleBarrier.first_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.converges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.attempt_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OracleBarrier.diagonal_escapes' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'SplittingMap.follows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.gate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.at_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.matrix_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SplittingMap.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
