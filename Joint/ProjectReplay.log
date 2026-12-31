@@ -453,4 +453,13 @@ verified OutletSides 11 0
 verified OutletModel 16 0
 verified OutletBudget 17 0
 verified OutletBound 16 0
-verified 407 modules, 12404 safe entries, 48 unsafe or partial entries
+verified TraceSend 14 0
+verified TraceMass 3 0
+verified TraceMeet 12 0
+verified TraceShift 3 0
+verified TracePair 15 0
+verified TraceOutput 2 0
+verified TraceModel 3 0
+verified TraceBudget 11 0
+verified TraceBound 16 0
+verified 416 modules, 12483 safe entries, 48 unsafe or partial entries

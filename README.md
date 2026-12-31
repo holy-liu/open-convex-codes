@@ -2,6 +2,12 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Intersections detected on selected labels
+
+[English paper](Joint/Trace.md) · [Rates and selection](Joint/TraceBound.lean) · [Realization theorem](Joint/TraceBudget.lean) · [Counting](Joint/TraceMass.lean)
+
+Call an ordered pair of words $A,B$ defective when they are contained in a common word but $A\cap B$ is missing. Choose $e$ labels meeting $A\setminus B$ for every such pair. The local intersection bound below extends to these codes at a cost of a factor $2^e$. In both planar models, $2^{o(n)}$ words and $e=o(n)$ give an upper bound of $2^{n+o(n)}$ on the total number of inequalities. This includes codes with $o(n)$ defective pairs, under the same word count condition.
+
 ## Branching and local intersection closure
 
 [English paper](Joint/Outlet.md) · [Quantitative results](Joint/OutletBound.lean) · [Geometric construction](Joint/OutletModel.lean) · [Support counting](Joint/OutletVolume.lean)

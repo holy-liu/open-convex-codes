@@ -1,0 +1,3 @@
+'TraceCut.room_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.paired' depends on axioms: [propext, Classical.choice, Quot.sound]

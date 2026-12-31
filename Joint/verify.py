@@ -241,7 +241,16 @@ MODULES = [
   "OutletSides",
   "OutletModel",
   "OutletBudget",
-  "OutletBound"
+  "OutletBound",
+  "TraceSend",
+  "TraceMass",
+  "TraceMeet",
+  "TraceShift",
+  "TracePair",
+  "TraceOutput",
+  "TraceModel",
+  "TraceBudget",
+  "TraceBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

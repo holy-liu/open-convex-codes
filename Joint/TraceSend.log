@@ -1,0 +1,2 @@
+'TraceCut.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.offer' depends on axioms: [propext, Classical.choice, Quot.sound]

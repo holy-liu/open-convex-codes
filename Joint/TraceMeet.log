@@ -1,0 +1,3 @@
+'TraceCut.all_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.tests.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.combine_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]

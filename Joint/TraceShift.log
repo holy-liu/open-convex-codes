@@ -1,0 +1,3 @@
+'TraceCut.protected_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.stalled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TraceCut.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
