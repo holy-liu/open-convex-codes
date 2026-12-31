@@ -1,0 +1,6 @@
+'Width.set_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.cost_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.open_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.closed_control' depends on axioms: [propext, Classical.choice, Quot.sound]

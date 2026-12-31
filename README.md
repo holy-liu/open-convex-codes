@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## How local overlap changes the planar bound
+
+[English paper](Joint/Width.md) · [Main theorems](Joint/WidthDepth.lean) · [Local counting](Joint/WidthRows.lean)
+
+Suppose that every word has at most $d$ labels. In either planar convex model the following total budget of affine inequalities suffices whenever the code is realizable in that model.
+
+$$
+n\left[8+12(2n+4n^2)(d+1)\right]4^d.
+$$
+
+This is cubic for fixed depth. In particular, $2d\le n+o(n)$ gives a uniform $2^{n+o(n)}$ bound. The Lean theorem `Width.half_depth` includes the sublinear error estimate. The universal base-two question remains open.
+
 ## Smaller budgets for both planar models
 
 [English paper](Joint/Four.md) · [Combined theorem](Joint/FourBound.lean) · [Counting argument](Joint/FourCount.lean) · [Closed model](Joint/ClosedTotal.lean)

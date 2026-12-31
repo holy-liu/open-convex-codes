@@ -1,0 +1,7 @@
+'Width.mark_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.row_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.band_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.word_in_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.count_one' depends on axioms: [propext, Classical.choice, Quot.sound]

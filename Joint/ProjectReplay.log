@@ -424,4 +424,8 @@ verified ClosedTotal 24 0
 verified ClosedOrder 12 0
 verified FourCount 35 0
 verified FourBound 18 0
-verified 378 modules, 11843 safe entries, 48 unsafe or partial entries
+verified WidthCharge 40 0
+verified WidthRows 23 0
+verified WidthGrid 23 0
+verified WidthDepth 37 0
+verified 382 modules, 11966 safe entries, 48 unsafe or partial entries

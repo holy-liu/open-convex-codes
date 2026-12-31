@@ -212,7 +212,11 @@ MODULES = [
   "ClosedTotal",
   "ClosedOrder",
   "FourCount",
-  "FourBound"
+  "FourBound",
+  "WidthCharge",
+  "WidthRows",
+  "WidthGrid",
+  "WidthDepth"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

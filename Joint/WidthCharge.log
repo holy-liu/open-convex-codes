@@ -1,0 +1,5 @@
+'Width.sharp_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.slab' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.pool_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Width.antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
