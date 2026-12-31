@@ -418,4 +418,10 @@ verified ExpLower 24 0
 verified ExpSandwich 23 0
 verified ExpTotal 30 0
 verified ExpSharp 13 0
-verified 372 modules, 11727 safe entries, 48 unsafe or partial entries
+verified ClosedAxis 9 0
+verified ClosedWalls 18 0
+verified ClosedTotal 24 0
+verified ClosedOrder 12 0
+verified FourCount 35 0
+verified FourBound 18 0
+verified 378 modules, 11843 safe entries, 48 unsafe or partial entries

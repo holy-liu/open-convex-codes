@@ -1,0 +1,3 @@
+'CompactSweep.describe_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.subdivide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.close_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

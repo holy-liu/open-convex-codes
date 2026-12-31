@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Smaller budgets for both planar models
+
+[English paper](Joint/Four.md) · [Combined theorem](Joint/FourBound.lean) · [Counting argument](Joint/FourCount.lean) · [Closed model](Joint/ClosedTotal.lean)
+
+For either planar open or planar closed convex codes, let $S(n)$ be the least universal total budget of strict or weak affine inequalities for bounded polygonal realizations with $n$ labels. The code includes the empty word. Then
+
+$$
+2^n\le(2S(n)+1)(2n+1),\qquad S(n)\le34n\,4^n.
+$$
+
+The upper bound improves the earlier base-six estimate below. The proof counts an exceptional label and four states per label, using the fact that a word witness can stop an extension only when at most one painted label belongs to that word. The closed construction includes empty sets, points and segments. The optimal exponential base is still open.
+
 ## Single exponential size in the plane
 
 [English paper](Joint/Exponential.md) · [Total upper bound](Joint/ExpTotal.lean) · [Two-sided theorem](Joint/ExpSharp.lean) · [Counting argument](Joint/ExpCharge.lean)

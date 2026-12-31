@@ -1,0 +1,7 @@
+'Four.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.open_contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.closed_contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.simplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.open_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.closed_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.two_models' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Four.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Four.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]

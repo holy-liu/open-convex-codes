@@ -206,7 +206,13 @@ MODULES = [
   "ExpLower",
   "ExpSandwich",
   "ExpTotal",
-  "ExpSharp"
+  "ExpSharp",
+  "ClosedAxis",
+  "ClosedWalls",
+  "ClosedTotal",
+  "ClosedOrder",
+  "FourCount",
+  "FourBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

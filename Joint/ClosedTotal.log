@@ -1,0 +1,5 @@
+'CompactSweep.match_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.compact_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.total_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

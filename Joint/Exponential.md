@@ -4,6 +4,8 @@
 
 **Abstract.** Let $C$ be the exact code of $n$ open convex sets in the plane and suppose $\varnothing\in C$. We construct a realization with bounded open polygonal regions using at most $20\cdot6^n$ strict affine inequalities in total. The input regions may be unbounded. For bounded inputs each output region can be chosen inside the corresponding input region. Conversely a presentation by $S$ inequalities in total has at most $(2S+1)(2n+1)$ words. The full code occurs, so worst-case size is $2^{\Theta(n)}$. The main step counts exposed points for all subfamilies at once. Each label has three possible states. Storing one bit on each present label makes a map between subfamilies injective.
 
+**Subsequent improvement.** [Counting outside witness words](Four.md) refines the argument to give a total bound of $34n\,4^n$ for the open model and extends it to the closed model.
+
 ## 1. Statement and comparison
 
 The word at $z$ in a family $U$ is $\{i:z\in U_i\}$. Its code consists of all such words over the entire plane, including words witnessed only on boundaries. We count distinct words, writing $m=|C|$. The Lean input lists the labels and words, with the empty word implicit. The realization must witness that word as well. This condition matters for unbounded inputs.

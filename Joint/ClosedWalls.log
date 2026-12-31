@@ -1,0 +1,2 @@
+'CompactSweep.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CompactSweep.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
