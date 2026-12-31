@@ -1,0 +1,4 @@
+'Flank.prepare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.thin' depends on axioms: [propext, Classical.choice, Quot.sound]

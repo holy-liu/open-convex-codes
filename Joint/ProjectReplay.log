@@ -479,4 +479,17 @@ verified ColumnPair 11 0
 verified ColumnModel 5 0
 verified ColumnBudget 13 0
 verified ColumnBound 20 0
-verified 433 modules, 12661 safe entries, 48 unsafe or partial entries
+verified FlankCuts 12 0
+verified FlankLift 5 0
+verified FlankTransfer 8 0
+verified FlankRead 28 0
+verified FlankLand 22 0
+verified FlankMail 26 0
+verified FlankPrice 29 0
+verified FlankRoutes 11 0
+verified FlankVolume 7 0
+verified FlankCount 15 0
+verified FlankModel 14 0
+verified FlankBudget 18 0
+verified FlankBound 23 0
+verified 446 modules, 12879 safe entries, 48 unsafe or partial entries

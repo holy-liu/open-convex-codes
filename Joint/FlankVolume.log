@@ -1,0 +1,7 @@
+'Flank.all_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.group_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.together' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.markers' depends on axioms: [propext, Classical.choice, Quot.sound]

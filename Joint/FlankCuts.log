@@ -1,0 +1,7 @@
+'Flank.side.ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.dip.to_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.dip.along_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.recut' depends on axioms: [propext, Classical.choice, Quot.sound]

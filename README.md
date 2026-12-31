@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Weighted counts using the two directions of escape
+
+[English paper](Joint/Flank.md) · [Explicit exponents](Joint/FlankBound.lean) · [Realizations](Joint/FlankBudget.lean) · [Counting](Joint/FlankRoutes.lean) · [Geometry](Joint/FlankLift.lean)
+
+Suppose the words contained in each maximal word are closed under intersection. Let $d\le n$ bound the number of distinct membership columns within any word, or simply the maximum number of simultaneously present labels. Put $t=d-\lfloor\log_3(2^d)\rfloor$ and $\varphi=(1+\sqrt5)/2$. The total polygonal cost in either planar model is at most
+
+$$
+282000\,n^{10}\,2^d\left\lceil\varphi^t\right\rceil.
+$$
+
+For $d=n$ this gives a base of $2.38869728\ldots$ up to polynomial factors. If $250d\le199n$, a bound of $2^{n+o(n)}$ follows. With the selected-comparisons condition and at most $z$ selected columns per word, the cost bound holds with $\left\lceil(5/3)^t(9/5)^z\right\rceil$ in place of the golden-ratio factor. The unrestricted upper base remains three in these estimates.
+
 ## Distinct membership columns within one word
 
 [English paper](Joint/Columns.md) · [Main bounds](Joint/ColumnBound.lean) · [Realizations](Joint/ColumnBudget.lean) · [Local geometry](Joint/ColumnGeometry.lean)

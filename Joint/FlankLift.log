@@ -1,0 +1,5 @@
+'Flank.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.trace_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.approved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.stalled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.fork' depends on axioms: [propext, Classical.choice, Quot.sound]

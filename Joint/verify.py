@@ -267,7 +267,20 @@ MODULES = [
   "ColumnPair",
   "ColumnModel",
   "ColumnBudget",
-  "ColumnBound"
+  "ColumnBound",
+  "FlankCuts",
+  "FlankLift",
+  "FlankTransfer",
+  "FlankRead",
+  "FlankLand",
+  "FlankMail",
+  "FlankPrice",
+  "FlankRoutes",
+  "FlankVolume",
+  "FlankCount",
+  "FlankModel",
+  "FlankBudget",
+  "FlankBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

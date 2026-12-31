@@ -1,0 +1,5 @@
+'Flank.same_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.side.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.dip.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Flank.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
