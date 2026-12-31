@@ -470,4 +470,13 @@ verified ReachModel 3 0
 verified ReachBudget 14 0
 verified ReachScale 7 0
 verified ReachBound 15 0
-verified 424 modules, 12570 safe entries, 48 unsafe or partial entries
+verified ColumnWords 19 0
+verified ColumnLift 5 0
+verified ColumnTransfer 7 0
+verified ColumnGeometry 5 0
+verified ColumnCount 6 0
+verified ColumnPair 11 0
+verified ColumnModel 5 0
+verified ColumnBudget 13 0
+verified ColumnBound 20 0
+verified 433 modules, 12661 safe entries, 48 unsafe or partial entries

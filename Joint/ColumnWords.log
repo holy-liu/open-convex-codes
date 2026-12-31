@@ -1,0 +1,5 @@
+'Columns.same_bit' does not depend on any axioms
+'Columns.pick_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.words_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.name_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

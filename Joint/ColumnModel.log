@@ -1,0 +1,2 @@
+'Columns.pair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.thin' depends on axioms: [propext, Classical.choice, Quot.sound]

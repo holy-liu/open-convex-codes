@@ -1,0 +1,3 @@
+'Columns.in_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.one_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Columns.all_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

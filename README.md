@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Distinct membership columns within one word
+
+[English paper](Joint/Columns.md) · [Main bounds](Joint/ColumnBound.lean) · [Realizations](Joint/ColumnBudget.lean) · [Local geometry](Joint/ColumnGeometry.lean)
+
+For each word $M$, form the membership matrix of all codewords contained in $M$, using only labels in $M$. Let $r$ bound the number of distinct columns of every such matrix. Equal columns may identify different labels in different matrices. The total number of polygonal inequalities needed in either planar model is at most
+
+$$
+836\,n^4\,3^r .
+$$
+
+With selected comparisons, the local overlap theorem below also holds with $r$ in place of $d$ and with $z$ counting distinct columns contributed by the selected labels within each word. This gives two sufficient conditions for the target rate $2^{n+o(n)}$. The first is $3^r\le2^{n+o(n)}$. The second is $204r+149z\le149(n+o(n))$ with the selected-comparisons hypothesis. The number of columns may equal $n$, so the unrestricted base remains at most three.
+
 ## Local overlap and selected comparisons
 
 [English paper](Joint/Reach.md) · [Main bounds](Joint/ReachBound.lean) · [Geometry](Joint/ReachBudget.lean) · [Local counting](Joint/ReachCount.lean)

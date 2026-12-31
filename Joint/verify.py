@@ -258,7 +258,16 @@ MODULES = [
   "ReachModel",
   "ReachBudget",
   "ReachScale",
-  "ReachBound"
+  "ReachBound",
+  "ColumnWords",
+  "ColumnLift",
+  "ColumnTransfer",
+  "ColumnGeometry",
+  "ColumnCount",
+  "ColumnPair",
+  "ColumnModel",
+  "ColumnBudget",
+  "ColumnBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
