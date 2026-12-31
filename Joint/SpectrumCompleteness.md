@@ -139,6 +139,6 @@ The index of the joined problem is strictly increasing as a function of the nume
 | Classification of fixed right targets | `SpectrumOrder.boundary`, `many_one_boundary`, `exact_boundary` |
 | Recovery and uniform quantifier order | `SpectrumOrder.compile_recoverable`, `universal_comparison` |
 
-The formalization starts from the recursive tree definition of the lightface class. It does not include a proof of Kleene normal form from a separate syntax of second-order formulas. The reduction is a proof of existence of primitive recursive functions on finite presentations. It supplies no practical size bound for printing their outputs. No claim is made here about completeness for a fixed left mode below three, closed convex realizations or uniform Medvedev reductions.
+The formalization starts from the recursive tree definition of the lightface class. It does not include a proof of Kleene normal form from a separate syntax of second-order formulas. The reduction is a proof of existence of primitive recursive functions on finite presentations. It supplies no practical size bound for printing their outputs. The [planar results](Planar.md) address dimension two, including mixed comparisons. Closed convex realizations and uniform Medvedev reductions lie outside the scope of this proof.
 
 See the [verification guide](README.md#full-verification) for the pinned sources, the individual axiom reports and the [combined kernel replay](ProjectReplay.log). These checks concern the stated Lean definitions. The draft has no independent peer review or claim of priority.

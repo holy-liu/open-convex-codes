@@ -187,7 +187,17 @@ MODULES = [
   "SpectrumReduction",
   "SpectrumCompleteness",
   "SpectrumBoundary",
-  "SpectrumUniversal"
+  "SpectrumUniversal",
+  "PlaneField",
+  "PlaneDecision",
+  "PlaneCode",
+  "SweepAxis",
+  "SweepStrip",
+  "SweepOrder",
+  "SweepLines",
+  "SweepPlane",
+  "PlaneComparison",
+  "SweepSlices"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

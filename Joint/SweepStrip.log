@@ -1,0 +1,2 @@
+'SweepAxis.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.describe' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -399,4 +399,14 @@ verified SpectrumReduction 34 0
 verified SpectrumCompleteness 16 0
 verified SpectrumBoundary 33 0
 verified SpectrumUniversal 7 0
-verified 353 modules, 11194 safe entries, 48 unsafe or partial entries
+verified PlaneField 35 0
+verified PlaneDecision 31 0
+verified PlaneCode 32 0
+verified SweepAxis 9 0
+verified SweepStrip 39 0
+verified SweepOrder 28 0
+verified SweepLines 76 0
+verified SweepPlane 17 0
+verified PlaneComparison 40 0
+verified SweepSlices 26 0
+verified 363 modules, 11527 safe entries, 48 unsafe or partial entries

@@ -2,6 +2,8 @@
 
 The [matching lower bounds and fixed-target classification](SpectrumCompleteness.md) use the upper bounds proved here.
 
+The [planar comparison theorem](Planar.md) gives primitive recursive decisions for two planar inputs and treats comparisons where just one input is planar.
+
 ## A uniform upper bound
 
 For a task $p$ let $S(p)$ be the set of total oracles $Y:\mathbb N\to\mathbb N$ relative to which its open convex realization can be enumerated by rational balls. The task specifies a finite code and either a fixed dimension or permission to use any finite dimension. Comparing tasks allows two different dimension requirements.

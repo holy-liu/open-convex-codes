@@ -1,0 +1,4 @@
+'SweepAxis.local_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.subdivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.match_slice' depends on axioms: [propext, Classical.choice, Quot.sound]

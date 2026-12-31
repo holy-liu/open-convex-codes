@@ -1,6 +1,14 @@
-# Open convex neural codes from dimension three on
+# Open convex neural codes and realization spectra
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
+
+## The planar case
+
+[English paper](Joint/Planar.md) · [Prescribed vertical sections](Joint/SweepSlices.lean) · [Polygonal realization](Joint/SweepPlane.lean) · [Effective witnesses](Joint/PlaneCode.lean) · [Comparison theorems](Joint/PlaneComparison.lean)
+
+**In dimension two, ordinary recognition, effective recognition, spectrum inclusion and spectrum equality are primitive recursive.** A planar spectrum is either empty or full. If the other input may have arbitrary dimension, the direction of inclusion determines whether the comparison is many-one equivalent to effective recognition or ordinary nonrealizability. Equality has the degree of their disjoint sum.
+
+[Bukh and Jeffs](https://doi.org/10.1137/22M1511187) proved planar decidability. Our Lean proof uses vertical interpolation. For bounded families it preserves the exact sections on finitely many prescribed vertical lines and the collection of all vertical codes while shrinking the regions to polygonal subsets. Ordinary recognition also covers unbounded open regions.
 
 ## Completeness of spectrum inclusion and equality
 

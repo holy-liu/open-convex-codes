@@ -1,0 +1,5 @@
+'PlaneField.reify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneField.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneField.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneField.sample_name' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneField.witness' depends on axioms: [propext, Classical.choice, Quot.sound]

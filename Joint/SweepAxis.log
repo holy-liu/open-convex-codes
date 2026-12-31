@@ -1,0 +1,2 @@
+'SweepAxis.bounded_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.neighbours' depends on axioms: [propext, Classical.choice, Quot.sound]

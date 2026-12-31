@@ -1,0 +1,5 @@
+'SweepAxis.compact_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.whole_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SweepAxis.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneCode.vertical_preservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PlaneCode.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
