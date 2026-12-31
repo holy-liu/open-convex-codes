@@ -197,7 +197,16 @@ MODULES = [
   "SweepLines",
   "SweepPlane",
   "PlaneComparison",
-  "SweepSlices"
+  "SweepSlices",
+  "ExpCharge",
+  "ExpRaise",
+  "ExpCorners",
+  "ExpTransfer",
+  "ExpFinal",
+  "ExpLower",
+  "ExpSandwich",
+  "ExpTotal",
+  "ExpSharp"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

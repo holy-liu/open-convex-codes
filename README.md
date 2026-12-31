@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Single exponential size in the plane
+
+[English paper](Joint/Exponential.md) · [Total upper bound](Joint/ExpTotal.lean) · [Two-sided theorem](Joint/ExpSharp.lean) · [Counting argument](Joint/ExpCharge.lean)
+
+For an exact planar open convex code with $n$ labels and $m$ words, including the empty word, bounded polygon interiors suffice with at most
+
+$$
+6n+2\cdot3^n(m+2n+4n^2)\le 20\cdot6^n
+$$
+
+strict affine inequalities **in total**. For bounded inputs the polygons can be chosen with interiors inside the respective input regions. A presentation using $s$ inequalities has at most $(2s+1)(2n+1)$ words, including boundary words. Since the full code occurs, the worst-case total size is $2^{\Theta(n)}$. The exact base remains open. This improves the [Bukh–Jeffs factorial upper bound for open realizations](https://arxiv.org/pdf/2207.06290#page=2). The formal metric counts inequalities. The paper explains the passage to polygon vertices.
+
 ## The planar case
 
 [English paper](Joint/Planar.md) · [Prescribed vertical sections](Joint/SweepSlices.lean) · [Polygonal realization](Joint/SweepPlane.lean) · [Effective witnesses](Joint/PlaneCode.lean) · [Comparison theorems](Joint/PlaneComparison.lean)

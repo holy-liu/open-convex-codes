@@ -1,0 +1,4 @@
+'ExpSweep.straight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.brackets' depends on axioms: [propext, Classical.choice, Quot.sound]

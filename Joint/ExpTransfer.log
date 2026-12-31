@@ -1,0 +1,2 @@
+'ExpSweep.protect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.sound' depends on axioms: [propext, Classical.choice, Quot.sound]

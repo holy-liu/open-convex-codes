@@ -1,0 +1,3 @@
+'ExpLower.exists_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpLower.full_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpLower.exponential_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]

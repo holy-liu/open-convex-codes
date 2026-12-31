@@ -1,0 +1,5 @@
+'ExpSweep.count_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.per_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.contained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.total_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpSweep.total' depends on axioms: [propext, Classical.choice, Quot.sound]

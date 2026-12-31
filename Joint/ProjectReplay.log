@@ -409,4 +409,13 @@ verified SweepLines 76 0
 verified SweepPlane 17 0
 verified PlaneComparison 40 0
 verified SweepSlices 26 0
-verified 363 modules, 11527 safe entries, 48 unsafe or partial entries
+verified ExpCharge 47 0
+verified ExpRaise 16 0
+verified ExpCorners 11 0
+verified ExpTransfer 24 0
+verified ExpFinal 12 0
+verified ExpLower 24 0
+verified ExpSandwich 23 0
+verified ExpTotal 30 0
+verified ExpSharp 13 0
+verified 372 modules, 11727 safe entries, 48 unsafe or partial entries
