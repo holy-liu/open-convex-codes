@@ -428,4 +428,9 @@ verified WidthCharge 40 0
 verified WidthRows 23 0
 verified WidthGrid 23 0
 verified WidthDepth 37 0
-verified 382 modules, 11966 safe entries, 48 unsafe or partial entries
+verified RestoreData 46 0
+verified RestoreLines 22 0
+verified RestoreBands 14 0
+verified RestoreGrid 10 0
+verified RestoreBound 20 0
+verified 387 modules, 12078 safe entries, 48 unsafe or partial entries

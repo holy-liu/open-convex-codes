@@ -1,0 +1,4 @@
+'Restore.extend_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.stays_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.enlarge_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.corner_cover' depends on axioms: [propext, Classical.choice, Quot.sound]

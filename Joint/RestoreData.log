@@ -1,0 +1,6 @@
+'Restore.base_kink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.base_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.choose_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.flat_shifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.tie_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restore.samples' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## A base-three bound for both planar models
+
+[English paper](Joint/Restore.md) · [Main theorems](Joint/RestoreBound.lean) · [Perturbation](Joint/RestoreData.lean) · [Counting](Joint/RestoreBands.lean)
+
+A code with $n$ labels, $m$ words and maximum word size $d$ admits the following total budget of affine inequalities in either planar convex model in which it is realizable.
+
+$$
+n\big[8+12m+12(2n+4n^2)(2+3^d)\big].
+$$
+
+The universal upper bound is $236n^3\,3^n$. If $3^d\le 2^{n+o(n)}$, the total cost is at most $2^{n+o(n)}$. In particular this applies when $100d\le63n$. The argument restores witness orders after counting the preliminary corners, so the number of words enters additively. The universal base-two bound remains open here.
+
 ## How local overlap changes the planar bound
 
 [English paper](Joint/Width.md) · [Main theorems](Joint/WidthDepth.lean) · [Local counting](Joint/WidthRows.lean)
