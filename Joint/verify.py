@@ -181,7 +181,13 @@ MODULES = [
   "OracleBarrier",
   "BarrierLimit",
   "SplittingMap",
-  "LimitBranches"
+  "LimitBranches",
+  "WitnessColumns",
+  "BinaryEnvelope",
+  "SpectrumReduction",
+  "SpectrumCompleteness",
+  "SpectrumBoundary",
+  "SpectrumUniversal"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
@@ -269,6 +275,21 @@ def plan(d):
     return order
 
 
+def check_project_replay(path, order):
+    lines = read(path).splitlines()
+    verified = [line.split() for line in lines[:-1] if line.startswith("verified ")]
+    excluded = [line for line in lines[:-1] if line.startswith("excluded ")]
+    require([row[1] for row in verified] == order, "Project replay order")
+    require(len(verified) + len(excluded) == len(lines) - 1, "Replay diagnostics")
+    require(all(line.endswith("._unsafe_rec") for line in excluded), "Unexpected exclusions")
+    safe = sum(int(row[2]) for row in verified)
+    skip = sum(int(row[3]) for row in verified)
+    require(skip == len(excluded), "Incomplete exclusion log")
+    expected = f"verified {len(order)} modules, {safe} safe entries, {skip} unsafe or partial entries"
+    require(lines[-1] == expected, "Project replay summary")
+    print(path.name, expected)
+
+
 def build(d, order):
     require("4.33.1" in subprocess.check_output(["lean", "--version"], text=True), "Lean version")
     lib = ROOT / ".lake" / "packages" / "mathlib"
@@ -301,6 +322,11 @@ def build(d, order):
             require(read(d / (m + ".replay")).strip() == "replaying " + m, m)
     if not quick:
         audit(d)
+        if "--project-replay" in sys.argv:
+            shutil.copyfile(ROOT / "ReplayProject.lean", d / "ReplayProject.lean")
+            run(["lean", "-j1", "-DwarningAsError=true", "--run", "ReplayProject.lean"] + order,
+                "ProjectReplay.log")
+            check_project_replay(d / "ProjectReplay.log", order)
     demos = {"QuickCode": DEMOS["QuickCode"]} if quick else DEMOS
     for name, args in demos.items():
         shutil.copyfile(ROOT / (name + ".lean"), d / (name + ".lean"))
@@ -325,6 +351,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix="convex-joint-") as td:
         d = Path(td)
         order = plan(d)
+        check_project_replay(ROOT / "ProjectReplay.log", order)
         if "--hashes-only" not in sys.argv:
             build(d, order)
 

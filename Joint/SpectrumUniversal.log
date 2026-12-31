@@ -1,0 +1,3 @@
+'SpectrumOrder.indexedTest_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.compile_recoverable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.universal_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,13 +2,23 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Completeness of spectrum inclusion and equality
+
+[English paper](Joint/SpectrumCompleteness.md) · [Main theorems](Joint/SpectrumCompleteness.lean) · [Fixed targets](Joint/SpectrumBoundary.lean) · [Universal reduction](Joint/SpectrumUniversal.lean)
+
+**Spectrum inclusion and spectrum equality are lightface $\Pi^1_1$-complete** for any two fixed dimensions at least three and for the unrestricted problem. Each comparison stays complete with a fixed right task exactly when its spectrum is nonempty and proper. A single primitive recursive reduction witnesses both lower bounds. It has a primitive recursive inverse on its image even up to incidence equivalence.
+
+The argument adapts [Cole and Simpson's Theorem 5.7](https://sgslogic.net/t20/papers/masshyp.pdf#page=12) to finite open convex codes. The [binary coding lemma](Joint/BinaryEnvelope.lean) and [geometric reduction](Joint/SpectrumReduction.lean) connect separation in Baire space with the finite comparison problems.
+
+[Run the verification](Joint/README.md#full-verification) · [Kernel replay](Joint/ProjectReplay.log) · [Sources and logs](Joint.zip)
+
 ## Separating paths from an oracle spectrum
 
 [English proof](Joint/SeparatingPaths.md) · [Finite obstructions](Joint/OracleBarrier.lean) · [Separation theorem](Joint/LimitBranches.lean)
 
-Given a task with no effective realization, we construct an effective $G_\delta$ class of noncomputable oracles outside its spectrum. The class is nonempty exactly when the input tree on natural numbers has a branch. The construction gives an intermediate result toward the lower bound for comparing finite codes.
+Given a task with no effective realization, we construct an effective $G_\delta$ class of noncomputable oracles outside its spectrum. The class is nonempty exactly when the input tree on natural numbers has a branch. The construction is the separation step in the completeness proof above.
 
-## Oracle spectrum inclusion and equality
+## Upper bounds for oracle spectrum comparison
 
 [English proof](Joint/ComparingSpectra.md) · [Finite tests](Joint/OracleTests.lean) · [Coanalytic bounds](Joint/OracleComparison.lean)
 

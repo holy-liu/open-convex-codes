@@ -1,0 +1,7 @@
+'BinaryEnvelope.shows_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.path_of_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.tree_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.encode_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.compactify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryEnvelope.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]

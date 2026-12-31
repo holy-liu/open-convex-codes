@@ -1,0 +1,8 @@
+'BaireTree.MComplete.not_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.plain_coanalytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.empty_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.full_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.non_effective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.many_one_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.exact_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

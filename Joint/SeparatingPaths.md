@@ -20,7 +20,7 @@ $$
 
 For the geometric application, use the [uniform arithmetic description](ComparingSpectra.md) of the oracle spectrum. A computable oracle permitting a realization would give a realization relative to the zero oracle by transitivity, hence an effective one. The relevant Lean statements are `OracleBarrier.task_excludes`, `FiniteOracle.uniform`, `SplittingMap.matrix_pr` and `SplittingMap.separation`.
 
-The output here is a class of sequences of natural numbers. To prove a matching lower bound for comparison of **finite codes**, one must still pass to a suitable binary class and construct the finite comparison instance with the required spectrum.
+The output here is a class of sequences of natural numbers. The [completeness proof](SpectrumCompleteness.md) converts it to a binary class and constructs a single finite code for the comparison.
 
 ## A finite obstruction for each program
 

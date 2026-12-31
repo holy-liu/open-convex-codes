@@ -1,0 +1,7 @@
+'SpectrumOrder.reduce_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.complete_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.proper_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.complete_tasks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.fixed_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BaireTree.Complete.many_one' depends on axioms: [propext, Classical.choice, Quot.sound]

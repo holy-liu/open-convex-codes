@@ -1,0 +1,7 @@
+'SpectrumOrder.join_pr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.compile_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.enlarged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.no_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.extends_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SpectrumOrder.uniform_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,402 @@
+verified SignJumps 51 0
+verified SignIndex 29 0
+verified SignSamples 23 0
+verified SignedPR 26 0
+verified SignAccess 60 0
+excluded PolyLists RealDec.RingData.pol._unsafe_rec
+verified PolyLists 45 1
+verified AccessLoop 12 0
+verified PolySize 22 0
+verified IndexAlgorithm 20 0
+verified IndexAccess 20 0
+verified SignRealizable 7 0
+verified RealElim 11 0
+verified FracAccess 46 0
+verified RationalTests 39 0
+verified Three 1329 0
+verified FieldProgram 88 0
+verified ProgramAccess 51 0
+verified RigidRead 13 0
+verified Seven 11 0
+verified Locality 9 0
+verified CrossReadout 55 0
+excluded SimplexFixedPoint mk_subseq._unsafe_rec
+verified SimplexFixedPoint 304 1
+verified Cover 44 0
+verified Tables 84 0
+verified Hierarchy 74 0
+excluded Complete RatTest.tuples._unsafe_rec
+verified Complete 138 1
+verified TrackedTape 50 0
+verified Stabilization 5 0
+verified Compiler 3 0
+verified MultipleRows 106 0
+verified FullImage 22 0
+verified Statements 10 0
+verified EffectiveUpper 62 0
+verified BinaryExtension 40 0
+verified EffectiveBoard 133 0
+excluded Graft Graft.clones._unsafe_rec
+verified Graft 74 1
+verified ExactRequest 27 0
+verified OrbitRead 30 0
+verified TransferCE 16 0
+verified RationalSetup 72 0
+verified LastTest 50 0
+verified WordCompiler 40 0
+verified DenseOrbit 22 0
+verified ArithmeticBridge 12 0
+verified OrdinaryComplete 10 0
+verified FiniteElim 1 0
+verified FastNames 16 0
+verified VectorNames 11 0
+verified SliceField 48 0
+verified RationalVectors 17 0
+verified Promise 20 0
+verified PositiveInfo 25 0
+verified PositiveClosure 10 0
+verified FastField 15 0
+verified PositiveNames 7 0
+verified PositiveField 17 0
+verified DenseSamples 7 0
+verified SupportTest 17 0
+verified SampleBalls 4 0
+verified BallCompiler 18 0
+verified OpenLabels 14 0
+verified NormalizedRead 9 0
+verified FiniteSigns 82 0
+verified Observations 8 0
+verified FormBounds 28 0
+verified ExtractForms 6 0
+verified CurveNames 3 0
+verified ConvexRecognition 3 0
+verified Simultaneous 4 0
+verified EffectivityGap 9 0
+verified SampleEquiv 16 0
+verified RecognitionTypes 17 0
+verified RelativeOpen 11 0
+verified FinitePalette 12 0
+verified RelayBoard 44 0
+verified RelayLayout 81 0
+verified RelayFinite 49 0
+verified RelayShift 23 0
+verified RelayInsert 37 0
+verified RelayRealise 12 0
+verified PaletteOps 10 0
+verified RelayPalette 11 0
+verified RelayProgression 21 0
+verified RelayCover 29 0
+verified RelayObservation 41 0
+verified PairBoard 101 0
+verified PairDecode 14 0
+verified PairReadings 7 0
+verified MainTheorems 10 0
+verified FramePlane 12 0
+verified AffineSection 2 0
+verified SensorSplit 5 0
+verified CurveSplit 5 0
+verified ComponentGaps 2 0
+verified ConicLimit 14 0
+verified Barriers 4 0
+verified PairedCones 17 0
+verified ExcludedLevel 3 0
+verified Fragmentation 15 0
+verified BoardCopies 1 0
+verified ExactAtoms 7 0
+verified AtomDrawing 3 0
+verified GeometricPromise 4 0
+verified AtomicPromise 6 0
+verified SignedWitness 9 0
+verified Specialize 4 0
+verified RealLanguage 37 0
+verified ShapeTheory 16 0
+verified SpecializedModel 5 0
+verified SemialgebraicModel 20 0
+verified EventualSigns 5 0
+verified AnalyticSigns 22 0
+verified ArcSigns 6 0
+verified SwapArc 7 0
+verified BasedGauge 22 0
+verified BoundaryAccumulation 3 0
+verified GeometryTheorems 10 0
+verified PairGeometry 3 0
+verified RelativeForms 6 0
+verified RelativeOrbit 16 0
+verified PairOrbit 18 0
+verified PanelBalls 6 0
+verified RelativePanels 2 0
+verified RelativeSerialize 2 0
+verified UniversalInstance 3 0
+verified SpecifiedLimits 2 0
+verified Thresholds 11 0
+verified ThresholdOpen 8 0
+verified ThresholdTest 14 0
+verified BinarySeparator 3 0
+excluded BinaryBranch PositiveInfo.history._unsafe_rec
+verified BinaryBranch 18 1
+verified CoherentChoice 5 0
+verified UniversalModel 8 0
+verified PairTransfer 8 0
+verified SingleCell 7 0
+verified BoundedImage 3 0
+verified RepairRepresentation 2 0
+verified BinaryPaths 16 0
+verified SquareBalance 58 0
+verified TreeVectors 16 0
+verified TreeEquations 16 0
+verified SquareRecords 42 0
+verified SquareTests 9 0
+verified SquareRepair 21 0
+verified SquareDecode 6 0
+verified SquareAccess 17 0
+verified ClosedClass 7 0
+verified LevelClosure 9 0
+verified PartialGraph 10 0
+verified GraphRecursion 12 0
+verified OracleGraph 6 0
+verified GraphEvidence 16 0
+excluded OraclePrefixes PositiveInfo.initial._unsafe_rec
+verified OraclePrefixes 22 1
+verified GraphCriterion 8 0
+verified OracleModels 8 0
+verified PathSpectrum 9 0
+verified RowAvoidance 7 0
+verified GatedSquares 62 0
+verified IndexedReadout 50 0
+verified ExteriorRows 61 0
+verified ComputedTable 20 0
+verified BinaryDNR 11 0
+verified OracleThreshold 5 0
+verified UniformSpectrum 22 0
+verified SpectrumOrder 33 0
+verified FrozenRoot 16 0
+verified LocalCertificate 29 0
+verified ZeroMenu 16 0
+verified ExteriorCertificate 42 0
+verified ActiveStrip 60 0
+verified ProjectionBounds 7 0
+verified ProjectionPairs 11 0
+verified PanelTest 17 0
+verified JointWitness 31 0
+verified JointExterior 10 0
+verified JointProgram 18 0
+verified RayCore 6 0
+verified RayReport 20 0
+verified RayDecision 15 0
+verified JointStopping 49 0
+verified EffectiveExterior 4 0
+verified SheetOrbit 18 0
+verified SheetRigidity 21 0
+verified RelayReadout 17 0
+verified RelayInterior 12 0
+verified JointGenerator 12 0
+verified JointSpectrum 11 0
+verified WordGuards 18 0
+verified DelayedMock 14 0
+verified LiftSegment 3 0
+verified AtlasCheck 24 0
+verified GuardedOrbit 7 0
+verified GuardedRigidity 2 0
+verified IdleAtlas 1 0
+verified RawReadout 7 0
+verified RawSpectrum 5 0
+verified PrefixLanguage 101 0
+verified ForcedArithmetic 16 0
+verified ForcedComputation 17 0
+excluded PrefixExclusion PrefixMachine.word._unsafe_rec
+verified PrefixExclusion 22 1
+verified ExactComputation 57 0
+verified PrefixPorts 51 0
+verified CoordinateRegister 50 0
+verified RegisterUnique 7 0
+verified PrefixTiles 55 0
+verified CoherentTable 39 0
+verified LockedTiling 17 0
+verified ExplicitAxes 27 0
+verified ThresholdLock 14 0
+verified PrefixBridge 26 0
+verified VisibleEvaluation 15 0
+verified OrbitSequence 18 0
+verified GeometricRoutes 25 0
+verified ExplicitReadout 22 0
+verified ExplicitAtlas 27 0
+verified PhysicalLabels 33 0
+verified ExplicitSpectrum 5 0
+excluded SignTree RealEngine.Tree.run._unsafe_rec
+excluded SignTree RealEngine.Tree.bind._unsafe_rec
+excluded SignTree RealEngine.Tree.any._unsafe_rec
+excluded SignTree RealEngine.Tree.all._unsafe_rec
+verified SignTree 94 4
+excluded ExecutableQuery RealEngine.size._unsafe_rec
+excluded ExecutableQuery RealEngine.Ops.iterate._unsafe_rec
+verified ExecutableQuery 53 2
+excluded ExecutableSigns RealEngine.Ops.product._unsafe_rec
+excluded ExecutableSigns RealEngine.Ops.count._unsafe_rec
+verified ExecutableSigns 33 2
+excluded ExecutableProjection RealEngine.Ops.walk._unsafe_rec
+excluded ExecutableProjection RealEngine.lookup._unsafe_rec
+verified ExecutableProjection 51 2
+excluded ExecutableRay RealEngine.future._unsafe_rec
+verified ExecutableRay 35 1
+excluded ArithmeticTerms RealEngine.E.val._unsafe_rec
+excluded ArithmeticTerms RealEngine.E.compile._unsafe_rec
+verified ArithmeticTerms 131 2
+verified ArithmeticTests 61 0
+excluded LazySweep Sweep.all._unsafe_rec
+excluded LazySweep Sweep.fold._unsafe_rec
+excluded LazySweep Sweep.any._unsafe_rec
+excluded LazySweep Sweep.tables._unsafe_rec
+excluded LazySweep Sweep.Has._unsafe_rec
+excluded LazySweep Sweep.ofList._unsafe_rec
+excluded LazySweep Sweep.bind._unsafe_rec
+excluded LazySweep Sweep.top._unsafe_rec
+excluded LazySweep Sweep.span._unsafe_rec
+verified LazySweep 186 9
+verified RationalWitness 23 0
+excluded ConcreteStencil Stencil.Kit.times._unsafe_rec
+verified ConcreteStencil 177 1
+verified SuccessivePivots 35 0
+excluded ChartSearch FiniteWalk.someOf._unsafe_rec
+excluded ChartSearch FiniteWalk.enumerate._unsafe_rec
+excluded ChartSearch FiniteWalk.every._unsafe_rec
+verified ChartSearch 183 3
+excluded JointPatterns RealEngine.scan._unsafe_rec
+excluded JointPatterns RealEngine.horizon._unsafe_rec
+verified JointPatterns 35 2
+excluded RadixDirections Stencil.Nudge.offsetAll._unsafe_rec
+excluded RadixDirections Stencil.Radix.shift._unsafe_rec
+excluded RadixDirections Stencil.Radix.limit._unsafe_rec
+verified RadixDirections 112 3
+verified PerturbedChart 28 0
+verified ConcreteCalibration 27 0
+verified PanelLanguage 246 0
+verified FaceTransport 70 0
+verified FaceRenderer 32 0
+verified LabelCatalogue 55 0
+verified SparseLayer 115 0
+excluded ParallelPaint FiniteBoard.assign._unsafe_rec
+verified ParallelPaint 33 1
+verified LegalTemplates 52 0
+verified NumericalBoard 15 0
+excluded NumericalTiles PrefixMachine.count._unsafe_rec
+verified NumericalTiles 44 1
+verified ExecutableBoard 19 0
+verified VariablePadding 2 0
+verified ExactGeneration 25 0
+verified OrderedSweep 24 0
+verified OrderedLabels 29 0
+verified CheckedScan 19 0
+verified ComputableCompiler 11 0
+verified QuietPrograms 18 0
+excluded RunCore NC.viable._unsafe_rec
+excluded RunCore NC.search._unsafe_rec
+verified RunCore 28 2
+verified ExecutableCodes 23 0
+excluded StageSearch NeuralCode.Generator.search._unsafe_rec
+verified StageSearch 36 1
+excluded SafetyGraph NeuralCode.Generator.viable._unsafe_rec
+verified SafetyGraph 35 1
+verified RuntimeProof 36 0
+verified UniformStage 14 0
+verified CompactCompiler 20 0
+verified PrefixGeometry 39 0
+verified NineClasses 42 0
+verified SmallCore 9 0
+verified SearchCertificates 21 0
+verified ProperInput 34 0
+verified EveryPresentation 51 0
+verified ReduceIncidence 44 0
+verified PreserveIncidence 10 0
+verified SemanticGrowth 15 0
+verified NormalCompiler 12 0
+verified SeparateNames 17 0
+verified CompareBooks 20 0
+verified UniformEscape 35 0
+verified UniformSwitch 38 0
+verified UniversalGrowth 17 0
+verified BoundedField 55 0
+verified PrimitiveRows 14 0
+verified PrimitiveScan 17 0
+verified PrimitiveCompiler 23 0
+verified PrimitiveInterfaces 10 0
+verified PrescribedGrowth 17 0
+verified SlotWindow 31 0
+verified IdentityBlock 28 0
+verified SlotGrowth 21 0
+verified RecoverableCompiler 35 0
+verified OrbitRecognition 20 0
+verified IncreasingIndices 23 0
+verified PairClassification 28 0
+verified GeometricFamily 21 0
+verified VariableTests 37 0
+verified PrimitiveWords 11 0
+verified OrdinaryPositive 3 0
+verified PositiveReduction 4 0
+verified DisjointWords 18 0
+verified DisjointModels 11 0
+verified OpenCubes 16 0
+verified EffectiveCubes 5 0
+verified DisjointUnion 7 0
+verified UnionGeometry 6 0
+verified PairedRecognition 8 0
+verified PrimitivePair 19 0
+verified RecognitionMode 48 0
+verified CodeCanonical 43 0
+verified AlternatingChain 47 0
+verified InvertRecognition 18 0
+verified CoherentRecognition 23 0
+verified RecognitionIso 22 0
+verified QuietInsertions 28 0
+verified SweepLimits 41 0
+verified SweepInsertions 24 0
+excluded DoubleLimit RealEngine.DoubleLimit.simulate._unsafe_rec
+verified DoubleLimit 40 1
+verified MovingRoof 38 0
+verified RoofSignals 38 0
+verified RoofCutoff 19 0
+verified SafeSeeds 20 0
+verified LimitPixels 20 0
+verified StationaryPixels 14 0
+verified MovingImage 25 0
+verified RoofAtlas 47 0
+verified RoofReadout 14 0
+verified EvenMarks 24 0
+verified FiniteCopies 18 0
+verified EvenCompiler 23 0
+verified CodeBuilder 50 0
+excluded ColumnReader CodeBuilder.cut._unsafe_rec
+excluded ColumnReader CodeBuilder.stride._unsafe_rec
+verified ColumnReader 68 2
+verified ColumnPrefixes 33 0
+verified UnionCompiler 38 0
+verified PrimitiveMotion 13 0
+verified PrimitiveUnion 14 0
+verified BallNets 44 0
+verified BallMargins 26 0
+verified BallGrid 19 0
+verified BallRounds 12 0
+verified BallDistances 22 0
+verified BallChecks 8 0
+verified BallPrefixes 27 0
+verified BallEnumeration 20 0
+verified BallSearch 11 0
+verified BallSchedule 21 0
+verified SpectrumIndex 30 0
+verified DistinctUnion 24 0
+verified SpectrumIso 23 0
+verified FiniteOracle 37 0
+verified OracleTests 22 0
+verified BaireTree 28 0
+verified OracleComparison 42 0
+verified OracleBarrier 22 0
+verified BarrierLimit 23 0
+verified SplittingMap 29 0
+excluded LimitBranches SplittingMap.recover._unsafe_rec
+verified LimitBranches 34 1
+verified WitnessColumns 16 0
+verified BinaryEnvelope 60 0
+verified SpectrumReduction 34 0
+verified SpectrumCompleteness 16 0
+verified SpectrumBoundary 33 0
+verified SpectrumUniversal 7 0
+verified 353 modules, 11194 safe entries, 48 unsafe or partial entries
