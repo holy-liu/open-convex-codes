@@ -1,0 +1,4 @@
+'Reach.max_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.max_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.simplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.trade' depends on axioms: [propext, Classical.choice, Quot.sound]

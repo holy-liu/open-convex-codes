@@ -250,7 +250,15 @@ MODULES = [
   "TraceOutput",
   "TraceModel",
   "TraceBudget",
-  "TraceBound"
+  "TraceBound",
+  "ReachRestrict",
+  "ReachCount",
+  "ReachWords",
+  "ReachStart",
+  "ReachModel",
+  "ReachBudget",
+  "ReachScale",
+  "ReachBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

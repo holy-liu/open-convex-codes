@@ -462,4 +462,12 @@ verified TraceOutput 2 0
 verified TraceModel 3 0
 verified TraceBudget 11 0
 verified TraceBound 16 0
-verified 416 modules, 12483 safe entries, 48 unsafe or partial entries
+verified ReachRestrict 12 0
+verified ReachCount 13 0
+verified ReachWords 19 0
+verified ReachStart 4 0
+verified ReachModel 3 0
+verified ReachBudget 14 0
+verified ReachScale 7 0
+verified ReachBound 15 0
+verified 424 modules, 12570 safe entries, 48 unsafe or partial entries

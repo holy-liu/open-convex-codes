@@ -1,0 +1,4 @@
+'Reach.outside_dip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.include_corner' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Reach.n_probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.packet_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.packet_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.pack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.name_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

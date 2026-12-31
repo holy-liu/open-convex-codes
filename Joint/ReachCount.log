@@ -1,0 +1,5 @@
+'Reach.cap_from_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.group_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.in_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.one_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.all_labels' depends on axioms: [propext, Classical.choice, Quot.sound]

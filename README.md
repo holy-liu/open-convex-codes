@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Local overlap and selected comparisons
+
+[English paper](Joint/Reach.md) · [Main bounds](Joint/ReachBound.lean) · [Geometry](Joint/ReachBudget.lean) · [Local counting](Joint/ReachCount.lean)
+
+Let $d$ bound the number of labels present at any point. Choose a set $E$ hitting $A\setminus B$ for every defective ordered pair as defined below. Let $z$ bound the number of these chosen labels in any one word. Both planar models admit an upper bound of
+
+$$
+123000\,n^{10}\,2^{d+(d-\lfloor\log_3(2^d)\rfloor)+z}
+$$
+
+for $d\le n$. Thus $204d+149z\le149(n+o(n))$ suffices for a bound of $2^{n+o(n)}$. In particular, under local intersection closure one may take $z=0$, and a maximum overlap of $73\%$ of the labels suffices. The general depth estimate of order $3^d$ up to polynomial and word-count terms remains available without these hypotheses.
+
 ## Intersections detected on selected labels
 
 [English paper](Joint/Trace.md) · [Rates and selection](Joint/TraceBound.lean) · [Realization theorem](Joint/TraceBudget.lean) · [Counting](Joint/TraceMass.lean)

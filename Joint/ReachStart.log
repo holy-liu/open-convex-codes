@@ -1,0 +1,2 @@
+'Reach.setup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reach.mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
