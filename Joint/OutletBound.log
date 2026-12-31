@@ -1,0 +1,7 @@
+'Outlet.simplify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.trade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.discount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.sublinear_words' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -2,6 +2,18 @@
 
 **For every fixed dimension at least three, and with no dimension bound, ordinary recognition is $\Sigma^0_2$-complete and effective recognition is $\Sigma^0_3$-complete under computable many-one reductions.** Each reduction outputs one finite code. An effective realization has one program enumerating rational open balls tagged with the labels of the open convex sets.
 
+## Branching and local intersection closure
+
+[English paper](Joint/Outlet.md) · [Quantitative results](Joint/OutletBound.lean) · [Geometric construction](Joint/OutletModel.lean) · [Support counting](Joint/OutletVolume.lean)
+
+Assume the words contained in each maximal word are closed under intersection. For either planar model in which the code is realizable, the total number of affine inequalities needed is at most
+
+$$
+13628\,n^6\,2^{n+(n-\lfloor\log_3(2^n)\rfloor)}.
+$$
+
+This gives an exponential base of about 2.58304 up to a polynomial factor. Under the same local hypothesis, $2^{o(n)}$ words suffice for an upper bound of $2^{n+o(n)}$, with no restriction on maximum word size. The unrestricted base-three estimate below still applies without the local hypothesis.
+
 ## A base-three bound for both planar models
 
 [English paper](Joint/Restore.md) · [Main theorems](Joint/RestoreBound.lean) · [Perturbation](Joint/RestoreData.lean) · [Counting](Joint/RestoreBands.lean)

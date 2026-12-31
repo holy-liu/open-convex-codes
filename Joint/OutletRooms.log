@@ -1,0 +1,4 @@
+'Outlet.room_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.pins.row_keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.permit_rooms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.initial_permit' depends on axioms: [propext, Classical.choice, Quot.sound]

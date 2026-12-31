@@ -433,4 +433,24 @@ verified RestoreLines 22 0
 verified RestoreBands 14 0
 verified RestoreGrid 10 0
 verified RestoreBound 20 0
-verified 387 modules, 12078 safe entries, 48 unsafe or partial entries
+verified OutletRoute 20 0
+verified OutletVolume 24 0
+verified OutletMax 24 0
+verified OutletLocal 27 0
+verified OutletShift 9 0
+verified OutletMeet 22 0
+verified OutletCuts 10 0
+verified OutletPins 14 0
+verified OutletRooms 16 0
+verified OutletGuide 11 0
+verified OutletPair 17 0
+verified OutletStart 18 0
+verified OutletProfile 20 0
+verified OutletBlend 22 0
+verified OutletOutput 3 0
+verified OutletContact 9 0
+verified OutletSides 11 0
+verified OutletModel 16 0
+verified OutletBudget 17 0
+verified OutletBound 16 0
+verified 407 modules, 12404 safe entries, 48 unsafe or partial entries

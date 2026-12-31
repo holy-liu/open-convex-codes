@@ -1,0 +1,4 @@
+'Outlet.compress_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.touch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.interior_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.contact_line' depends on axioms: [propext, Classical.choice, Quot.sound]

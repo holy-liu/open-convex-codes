@@ -1,0 +1,3 @@
+'Outlet.three_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.make_pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.pins.kept' depends on axioms: [propext, Classical.choice, Quot.sound]

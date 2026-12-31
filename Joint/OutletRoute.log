@@ -1,0 +1,3 @@
+'Outlet.emit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

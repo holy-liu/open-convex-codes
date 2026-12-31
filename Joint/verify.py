@@ -221,7 +221,27 @@ MODULES = [
   "RestoreLines",
   "RestoreBands",
   "RestoreGrid",
-  "RestoreBound"
+  "RestoreBound",
+  "OutletRoute",
+  "OutletVolume",
+  "OutletMax",
+  "OutletLocal",
+  "OutletShift",
+  "OutletMeet",
+  "OutletCuts",
+  "OutletPins",
+  "OutletRooms",
+  "OutletGuide",
+  "OutletPair",
+  "OutletStart",
+  "OutletProfile",
+  "OutletBlend",
+  "OutletOutput",
+  "OutletContact",
+  "OutletSides",
+  "OutletModel",
+  "OutletBudget",
+  "OutletBound"
 ]
 DEMOS = {"TestRays":[],"TestTerms":[],"ProbeBoard":["demo"],"QuickCode":["demo"],"FullCode":["demo"]}
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

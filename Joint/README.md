@@ -14,6 +14,18 @@ The input $j$ is a natural number decoded by Mathlib as a partial recursive prog
 
 The theorem also forces fragmented atoms and nonsemianalytic crossings in realizations of the general output. [A second compiler](RecoverableCompiler.lean) normalizes the rows and columns and makes the input recoverable even after relabeling.
 
+## Branching and local intersection closure
+
+[English paper](Outlet.md) · [Quantitative results](OutletBound.lean) · [Geometric construction](OutletModel.lean) · [Support counting](OutletVolume.lean)
+
+Assume the words contained in each maximal word are closed under intersection. For either planar model in which the code is realizable, the total number of affine inequalities needed is at most
+
+$$
+13628\,n^6\,2^{n+(n-\lfloor\log_3(2^n)\rfloor)}.
+$$
+
+This gives an exponential base of about 2.58304 up to a polynomial factor. Under the same local hypothesis, $2^{o(n)}$ words suffice for an upper bound of $2^{n+o(n)}$, with no restriction on maximum word size. The unrestricted base-three estimate below still applies without the local hypothesis.
+
 ## A base-three bound for both planar models
 
 [English paper](Restore.md) · [Main theorems](RestoreBound.lean) · [Perturbation](RestoreData.lean) · [Counting](RestoreBands.lean)
@@ -173,7 +185,7 @@ lake env lean -j1 --run FullCode.lean try 9369769 4
 
 ## Full verification
 
-This snapshot contains 215 proof modules in this directory, their compilation and kernel replay logs, and 936 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
+This snapshot contains 235 proof modules in this directory, their compilation and kernel replay logs, and 1015 axiom reports. The incremental checks used `lean -j1 -DwarningAsError=true` and `leanchecker --verbose` on each module. The printed dependencies are all subsets of `propext`, `Classical.choice` and `Quot.sound`. [RayCore](RayCore.lean) contains definitions, with the correctness statements in [RayReport](RayReport.lean).
 
 ```sh
 python verify.py --hashes-only
@@ -182,9 +194,9 @@ lake exe cache get
 lake env python verify.py --project-replay --keep
 ```
 
-The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 387 modules from sources in a temporary directory, one at a time. It replays all 215 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The `--project-replay` flag performs an additional sequential kernel replay of all 387 modules. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
+The first command checks hashes, saved diagnostics and example outputs, validates the nested archives, and constructs the build plan. It does no theorem checking. The last command compiles the required 407 modules from sources in a temporary directory, one at a time. It replays all 235 proof modules from this directory, reruns five demos, and compares their outputs. Add `--replay-base` to replay the dependency modules as well. The `--project-replay` flag performs an additional sequential kernel replay of all 407 modules. The optional `--keep` saves object files to the local Lake library. Allow substantial time, memory and disk space.
 
-The [combined log](ProjectReplay.log) records 12,078 safe entries from a sequential replay of the incremental objects. The [driver](ReplayProject.lean) begins with Mathlib and `Std.Data.HashSet.Lemmas`, rejects project axioms and direct placeholder references, then replays project declarations in dependency order. It lists 48 compiler-generated `._unsafe_rec` helpers separately. They are excluded from the safe count. The driver uses Lean metaprogramming and is separate from the proof modules. The saved replay and the individual checks are distinct from a clean source rebuild.
+The [combined log](ProjectReplay.log) records 12,404 safe entries from a sequential replay of the incremental objects. The [driver](ReplayProject.lean) begins with Mathlib and `Std.Data.HashSet.Lemmas`, rejects project axioms and direct placeholder references, then replays project declarations in dependency order. It lists 48 compiler-generated `._unsafe_rec` helpers separately. They are excluded from the safe count. The driver uses Lean metaprogramming and is separate from the proof modules. The saved replay and the individual checks are distinct from a clean source rebuild.
 
 [Mathlib](lakefile.toml) is pinned to `0df444a360eaa60ab8c11dca51a86af692955474`. [Generator.zip](Generator.zip) embeds the earlier uniform spectrum archive with the underlying geometry, computability proofs and third-party notices. The verifier checks both archive digests. The logs record the original per-module checks. The three-module preview was additionally built from a clean extraction of the initial compiler archive at commit `73a112e`. The broader clean build is separate from the saved incremental logs.
 

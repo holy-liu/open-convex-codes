@@ -1,0 +1,3 @@
+'Outlet.interpolate_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.Profile.negative' depends on axioms: [propext, Classical.choice, Quot.sound]

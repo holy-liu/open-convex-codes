@@ -1,0 +1,5 @@
+'Outlet.recognize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.close_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.shield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.cross_near' depends on axioms: [propext, Classical.choice, Quot.sound]

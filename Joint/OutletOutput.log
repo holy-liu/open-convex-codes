@@ -1,0 +1,3 @@
+'Outlet.safe_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.tip_order_pins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.kept_pins' depends on axioms: [propext, Classical.choice, Quot.sound]

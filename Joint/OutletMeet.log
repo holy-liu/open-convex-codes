@@ -1,0 +1,3 @@
+'Outlet.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.read_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.license_inter' depends on axioms: [propext, Classical.choice, Quot.sound]

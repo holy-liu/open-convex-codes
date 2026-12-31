@@ -1,0 +1,5 @@
+'Outlet.violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.recut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.raise_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.stalled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.fork' depends on axioms: [propext, Classical.choice, Quot.sound]

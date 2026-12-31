@@ -1,0 +1,4 @@
+'Outlet.relate_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.relate_close_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.combine' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'Outlet.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.fill_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.flat_high' depends on axioms: [propext, Classical.choice, Quot.sound]

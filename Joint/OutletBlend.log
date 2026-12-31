@@ -1,0 +1,5 @@
+'Outlet.Profile.moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.Profile.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.gentle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.inside_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Outlet.safe_blend' depends on axioms: [propext, Classical.choice, Quot.sound]
